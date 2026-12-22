@@ -350,6 +350,34 @@
       "warning": ""
     },
     {
+      "end": "",
+      "district": "江岸区",
+      "price": null,
+      "closed": [],
+      "note": "自选散步路线。先在栈道看江滩，再找一个能同时拍到桥和城市天际线的位置。芦荻景观有季节性，11 至 12 月可重点关注。",
+      "warning": "自选路线收录日不代表开放日期。花期、通行和水位以江滩现场公告为准。",
+      "extra": "",
+      "deadline": false,
+      "kind": "户外",
+      "start": "2026-12-22",
+      "permanent": true,
+      "source": "武汉市人民政府 · 武汉长江二桥专题",
+      "url": "https://www.wuhan.gov.cn/ztzl/25zt/qiao/whzjeq/index.shtml",
+      "checked": "2026-12-22",
+      "id": "walk-hankou-riverside-reeds",
+      "title": "汉口江滩 · 沿观芦栈道拍江景",
+      "place": "汉口江滩 · 长江二桥附近观芦栈道",
+      "tags": [
+        "汉口",
+        "江滩",
+        "摄影",
+        "散步",
+        "长江",
+        "自然",
+        "芦苇"
+      ]
+    },
+    {
       "id": "walk-hanyang",
       "title": "在南岸嘴看两江交汇",
       "district": "汉阳区",
@@ -404,6 +432,34 @@
       "kind": "户外",
       "closed": [],
       "warning": ""
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "自选散步路线。沿旧车站改造的公园走到曲桥一带，看看湖中的一汀洲。适合关注城市历史和园林的人。",
+      "warning": "收录日期仅用于路线索引。通行安排请以公园现场公告为准。",
+      "extra": "",
+      "deadline": false,
+      "kind": "户外",
+      "start": "2026-12-22",
+      "permanent": true,
+      "source": "武汉市人民政府 · 武汉长江二桥专题",
+      "url": "https://www.wuhan.gov.cn/ztzl/25zt/qiao/whzjeq/index.shtml",
+      "checked": "2026-12-22",
+      "id": "walk-simeitang-railway",
+      "title": "四美塘 · 铁路旧址与湖心岛漫步",
+      "place": "四美塘文化公园 · 武汉长江二桥南岸",
+      "tags": [
+        "铁路",
+        "历史",
+        "摄影",
+        "公园",
+        "散步",
+        "亲子",
+        "长江"
+      ]
     },
     {
       "id": "sse-4818",
