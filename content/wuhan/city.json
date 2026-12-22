@@ -457,7 +457,16 @@
         "label": "武汉新天地街区",
         "source": "https://mapcarta.com/zh/W986554598",
         "precision": "area"
-      }
+      },
+      "reviews": [
+        {
+          "summary": "一位夜游访客喜欢灯光下的街区，逛甜品店和书店后还可以找地方坐下听音乐。",
+          "url": "https://you.ctrip.com/sight/wuhan145/142187.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2025-05-19"
+        }
+      ]
     },
     {
       "end": "2027-01-04T17:00",
@@ -1434,6 +1443,49 @@
           "platform": "携程点评",
           "period": "venue",
           "date": "2026-08-03"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "汉阳区",
+      "price": 80,
+      "closed": [],
+      "note": "上半场选自《天鹅湖》和《胡桃夹子》，下半场演奏柴可夫斯基第五交响曲。",
+      "warning": "部分票档曾显示缺货登记。请向场馆核实余票、入场条件和曲目。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-hubei-new-year-20270101",
+      "title": "2027 湖北新年音乐会 · 圣彼得堡爱乐乐团",
+      "kind": "演出",
+      "start": "2027-01-01T19:30",
+      "place": "武汉琴台音乐厅",
+      "from_price": true,
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261211/202170.shtm",
+      "tags": [
+        "古典音乐",
+        "交响乐",
+        "音乐会",
+        "元旦",
+        "室内",
+        "夜场"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.56297,
+        "lon": 114.25686,
+        "label": "武汉琴台音乐厅",
+        "source": "https://mapcarta.com/W238806974",
+        "precision": "venue"
+      },
+      "reviews": [
+        {
+          "summary": "一位经常到访的乐迷认可音乐厅的音质和现场氛围。",
+          "url": "https://you.ctrip.com/sight/wuhan145/5681503.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2021-12-21"
         }
       ]
     },
