@@ -80,6 +80,12 @@ def _auto_merge(prev, row):
             row["place"] = prev["place"]
         if prev["warning"] and not row["warning"]:
             row["warning"] = prev["warning"]
+    if row["place"] == prev["place"] and prev.get("geo"):
+        row.setdefault("geo",prev["geo"])
+    if row["title"] == prev["title"] and row["place"] == prev["place"]:
+        for key in ("poster","reviews"):
+            if key in prev:
+                row.setdefault(key,prev[key])
     return row
 
 

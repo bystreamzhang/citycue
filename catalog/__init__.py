@@ -15,7 +15,8 @@ HOST = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}")
 STAMP = re.compile(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}(?:T[0-9]{2}:[0-9]{2})?")
 REQUIRED = {"id", "title", "kind", "place", "source", "url", "start", "checked", "tags"}
 BOOL_KEYS = {"deadline", "daily", "permanent", "from_price"}
-OPTIONAL = {"end", "district", "price", "closed", "note", "warning", "extra", "team_min", "team_max"}
+OPTIONAL = {"end", "district", "price", "closed", "note", "warning", "extra", "team_min", "team_max",
+            "geo", "poster", "reviews"}
 CITY_FIELDS = {"id", "name", "hosts", "events", "updated"}
 
 
@@ -63,6 +64,36 @@ def _url(value, hosts):
     _require(parts.scheme == "https" and parts.netloc in hosts, "来源须为已批准域名的 HTTPS 链接")
 
 
+def evidence(e, hosts, as_of):
+    """Require evidence for every enrichment. Missing data is allowed."""
+    if "geo" in e:
+        g = e["geo"]
+        _require(isinstance(g, dict) and set(g) == {"lat","lon","label","source","precision"},
+                 "坐标必须标注地点、精度与来源")
+        _require(type(g["lat"]) in (int,float) and -85 <= g["lat"] <= 85
+                 and type(g["lon"]) in (int,float) and -180 <= g["lon"] <= 180
+                 and _text(g["label"],100) and g["precision"] in ("venue","area"), "地图数据无效")
+        _url(g["source"],hosts)
+    if "poster" in e:
+        p = e["poster"]
+        _require(isinstance(p,dict) and set(p)=={"url","source","credit"} and _text(p["credit"],100),
+                 "宣传图缺少署名或出处")
+        _url(p["url"],hosts)
+        _url(p["source"],hosts)
+    entries = e.get("reviews",[])
+    _require(isinstance(entries,list) and len(entries)<=3, "仅保留最多三条体验")
+    links=set()
+    for entry in entries:
+        _require(isinstance(entry,dict) and set(entry)=={"platform","url","summary","date","period"},
+                 "体验缺少来源字段")
+        _require(_text(entry["platform"],50) and _text(entry["summary"],220)
+                 and entry["period"] in ("current","previous","venue")
+                 and _date(entry["date"])<=as_of, "体验类型、日期或摘要异常")
+        _url(entry["url"],hosts)
+        _require(entry["url"] not in links, "同一体验不能重复")
+        links.add(entry["url"])
+
+
 def event(raw, hosts, as_of):
     """Validate and fill omitted optional fields, never infer prices or times."""
     _require(isinstance(raw, dict) and REQUIRED <= raw.keys(), "活动缺少必填字段")
@@ -103,6 +134,7 @@ def event(raw, hosts, as_of):
     if "team_min" in e or "team_max" in e:
         _require(all(type(e.get(k)) is int for k in ("team_min", "team_max"))
                  and 1 <= e["team_min"] <= e["team_max"], "队伍人数不符")
+    evidence(e, hosts, as_of)
     return e
 
 
@@ -140,6 +172,10 @@ def validate(data, slug):
     for i, raw in enumerate(data["events"], 1):
         try:
             row = event(raw, hosts, data["updated"])
+            if "geo" in row and slug in ("wuhan","fuzhou"):
+                lat,lon=(30.59,114.3) if slug=="wuhan" else (26.08,119.3)
+                _require(abs(row["geo"]["lat"]-lat)<1.5 and abs(row["geo"]["lon"]-lon)<1.8,
+                         "坐标明显超出城市范围")
             _require(row["id"] not in ids, "编号重复")
             key = session(row)
             _require(key not in keys, "同场活动重复")

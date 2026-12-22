@@ -1,0 +1,998 @@
+{
+  "id": "fuzhou",
+  "name": "福州",
+  "updated": "2026-12-22",
+  "hosts": [
+    "fz.bendibao.com",
+    "mapcarta.com",
+    "mp.weixin.qq.com",
+    "news.fznews.com.cn",
+    "s2.showstart.com",
+    "wlj.fuzhou.gov.cn",
+    "wlt.fujian.gov.cn",
+    "www.douban.com",
+    "www.fjsen.com",
+    "www.fuzhou.gov.cn",
+    "www.showstart.com",
+    "you.ctrip.com",
+    "zx.fuzhou.gov.cn"
+  ],
+  "withdrawn": [],
+  "events": [
+    {
+      "id": "fz-art-ceramic-2026",
+      "title": "陶瓷之间 · 萧山博物馆古陶瓷精品展",
+      "kind": "展览",
+      "start": "2026-09-25",
+      "district": "晋安区",
+      "place": "福州市博物馆 · 文博路 8 号二楼",
+      "price": 0,
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-11/05/content_32275991.htm",
+      "note": "从古陶瓷的器型和釉色看萧山的制瓷传统。二楼具体展厅请看馆内指引。",
+      "tags": [
+        "室内",
+        "亲子",
+        "文物",
+        "陶瓷",
+        "历史",
+        "博物馆",
+        "免费"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.06718,
+        "lon": 119.32128,
+        "label": "福州市博物馆",
+        "source": "https://mapcarta.com/W606130417",
+        "precision": "venue"
+      },
+      "end": "2027-01-10",
+      "closed": [
+        0
+      ],
+      "extra": "https://news.fznews.com.cn/fzyw/20260926/6ab75ef740753.shtml",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-11/05/32275991_de4a70e7-6b72-47c3-8311-f4ac3e0dccab_zsize3434919.jpg",
+        "source": "https://www.fjsen.com/zhuanti/2026-11/05/content_32275991.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      }
+    },
+    {
+      "id": "fz-art-huang-2026",
+      "title": "白驹过隙梦浮仓 · 黄昇和她的时代",
+      "kind": "展览",
+      "start": "2026-10-01",
+      "district": "鼓楼区",
+      "place": "福建博物院 · 2 号展厅",
+      "price": null,
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-11/05/content_32275994.htm",
+      "note": "以黄昇为线索了解南宋生活，可和同馆的丝路文物展一起逛。",
+      "tags": [
+        "室内",
+        "历史",
+        "文物",
+        "博物馆",
+        "南宋",
+        "服饰"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.09704,
+        "lon": 119.28203,
+        "label": "福建博物院",
+        "source": "https://mapcarta.com/W311521711",
+        "precision": "venue"
+      },
+      "end": "2027-02-21",
+      "closed": [
+        0
+      ],
+      "extra": "https://wlt.fujian.gov.cn/hdjl/wdxd/202502/t20250221_6766731.htm"
+    },
+    {
+      "id": "fz-art-silk-2026",
+      "title": "山海星途 · 宁夏与福建丝路文物精品联展",
+      "kind": "展览",
+      "start": "2026-10-01",
+      "district": "鼓楼区",
+      "place": "福建博物院 · 10 号展厅",
+      "price": null,
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294147.htm",
+      "note": "一起看陆上丝路与海上丝路留下的文物。",
+      "tags": [
+        "室内",
+        "历史",
+        "文物",
+        "博物馆",
+        "丝绸之路"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.09704,
+        "lon": 119.28203,
+        "label": "福建博物院",
+        "source": "https://mapcarta.com/W311521711",
+        "precision": "venue"
+      },
+      "end": "2027-02-21",
+      "closed": [
+        0
+      ],
+      "extra": "https://wlt.fujian.gov.cn/hdjl/wdxd/202502/t20250221_6766731.htm",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32294147_3a6bb3d2-4ee0-4ecf-bcea-6891f25176a5_zsize3435324.png",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294147.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      }
+    },
+    {
+      "id": "fz-art-lin-2026",
+      "title": "梁思成、林徽因家族文献展",
+      "kind": "展览",
+      "start": "2026-11-10",
+      "district": "鼓楼区",
+      "place": "福建博物院 · 6、7、8 号展厅",
+      "price": null,
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294150.htm",
+      "note": "从手稿、家书和建筑图纸读两家人的故事。",
+      "tags": [
+        "室内",
+        "历史",
+        "建筑",
+        "博物馆",
+        "文学"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.09704,
+        "lon": 119.28203,
+        "label": "福建博物院",
+        "source": "https://mapcarta.com/W311521711",
+        "precision": "venue"
+      },
+      "end": "2027-03-12",
+      "closed": [
+        0
+      ],
+      "extra": "https://news.fznews.com.cn/fzyw/20261115/6af91095b9529.shtml",
+      "warning": "福州晚报列出的结束日为 3 月 12 日，东南网列为 4 月 5 日。暂取较早日期，出发前请向馆方核对。"
+    },
+    {
+      "id": "fz-walk-flower",
+      "title": "花海公园 · 闽江边看季节花境",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "仓山区",
+      "place": "花海公园 · 闽江沿岸",
+      "price": 0,
+      "source": "福州市人民政府",
+      "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202609/t20260927_5376260.htm",
+      "note": "沿园路找花境和月季园。照片摄于秋季，当前花期和品种请看园方公告。",
+      "tags": [
+        "散步",
+        "摄影",
+        "免费",
+        "公园",
+        "赏花",
+        "亲子",
+        "自然"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.04388,
+        "lon": 119.34959,
+        "label": "花海公园",
+        "source": "https://mapcarta.com/zh/W466237705",
+        "precision": "area"
+      },
+      "permanent": true,
+      "extra": "https://www.fuzhou.gov.cn/zgfzhd/znhd/sylzx/csgyld/202409/t20240929_4901881.htm",
+      "poster": {
+        "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202609/W020260927322072440939.jpg",
+        "source": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202609/t20260927_5376260.htm",
+        "credit": "福州市人民政府 · 包华摄"
+      },
+      "reviews": [
+        {
+          "summary": "秋天到访的市民很喜欢清晨向日葵花田与蓝天的搭配。其他季节可能看不到同样的花。",
+          "platform": "福州市政府网 · 市民访谈",
+          "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261005_5378380.htm",
+          "date": "2026-10-05",
+          "period": "venue"
+        }
+      ]
+    },
+    {
+      "id": "fz-walk-forest",
+      "title": "福州国家森林公园 · 城北林间散步",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "晋安区",
+      "place": "福州国家森林公园 · 福飞北路 480 号",
+      "price": 0,
+      "source": "福州市文化和旅游局",
+      "url": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/wlml/202111/t20211103_4228716.htm",
+      "note": "安排一段林间慢行。免费指公园大门票，园内其他项目另计。",
+      "tags": [
+        "散步",
+        "摄影",
+        "免费",
+        "公园",
+        "徒步",
+        "自然",
+        "亲子"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.16518,
+        "lon": 119.27574,
+        "label": "福州国家森林公园",
+        "source": "https://mapcarta.com/W267927792",
+        "precision": "area"
+      },
+      "permanent": true,
+      "extra": "https://www.fuzhou.gov.cn/zwgk/jgysf/jfgs/201506/t20150616_76046.htm",
+      "reviews": [
+        {
+          "summary": "有家长觉得步道容易走，适合带孩子散步，累了可以找茶馆休息。",
+          "date": "2025-12-22",
+          "period": "venue",
+          "platform": "携程攻略",
+          "url": "https://you.ctrip.com/sight/fuzhou164/8797.html"
+        }
+      ]
+    },
+    {
+      "id": "fz-walk-old",
+      "title": "上下杭 · 三捷河边看古桥",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "台江区",
+      "place": "上下杭 · 三捷河与三通桥",
+      "price": null,
+      "source": "福州市政协 · 城市福州",
+      "url": "https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202401/t20240105_4751571.htm",
+      "note": "沿三捷河从老榕树走向三通桥，再循三通路去青年广场。",
+      "tags": [
+        "散步",
+        "摄影",
+        "夜游",
+        "历史",
+        "建筑",
+        "约会"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭",
+        "source": "https://mapcarta.com/N6263766886",
+        "precision": "area"
+      },
+      "permanent": true,
+      "reviews": [
+        {
+          "summary": "一名游客尤其喜欢亮灯后的老街，觉得河岸、小桥和古厝很适合慢慢逛。",
+          "platform": "携程攻略",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html",
+          "date": "2026-09-24",
+          "period": "venue"
+        }
+      ]
+    },
+    {
+      "id": "fz-walk-san",
+      "title": "三坊七巷 · 在坊巷里找名人故居",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "鼓楼区",
+      "place": "三坊七巷 · 南后街一带",
+      "price": null,
+      "source": "福州市文化和旅游局",
+      "url": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202409/t20240927_4900203.htm",
+      "note": "从南后街转入小巷，留意马鞍墙、老宅和故居。单独场馆的开放时段和收费各异。",
+      "tags": [
+        "散步",
+        "摄影",
+        "历史",
+        "建筑",
+        "城市漫步",
+        "美食"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷",
+        "source": "https://mapcarta.com/36863584",
+        "precision": "area"
+      },
+      "permanent": true,
+      "reviews": [
+        {
+          "summary": "游客喜欢从主街走进小巷，看屋顶的马鞍墙和老宅院，途中还能尝到肉燕和鱼丸。",
+          "platform": "携程攻略",
+          "url": "https://you.ctrip.com/sight/fuzhou164/64505.html",
+          "date": "2026-10-09",
+          "period": "venue"
+        }
+      ]
+    },
+    {
+      "id": "fz-walk-west",
+      "title": "西湖公园 · 湖畔散步与园林摄影",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "鼓楼区",
+      "place": "西湖公园 · 湖滨路 71 号",
+      "price": 0,
+      "source": "福州市人民政府",
+      "url": "https://www.fuzhou.gov.cn/zwgk/jgysf/jfgs/201506/t20150616_76046.htm",
+      "note": "沿湖散步，看古桥与园林。可和附近的福建博物院安排在同一天。",
+      "tags": [
+        "散步",
+        "摄影",
+        "免费",
+        "公园",
+        "园林",
+        "亲子"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.1022,
+        "lon": 119.2842,
+        "label": "西湖公园",
+        "source": "https://mapcarta.com/W481562223",
+        "precision": "area"
+      },
+      "permanent": true,
+      "extra": "https://www.fuzhou.gov.cn/zgfzhd/znhd/sylzx/csgyld/202409/t20240929_4901881.htm",
+      "reviews": [
+        {
+          "summary": "游客推荐顺着柳堤慢走，欣赏亭台与湖面相映的景色。",
+          "platform": "携程攻略",
+          "url": "https://you.ctrip.com/sight/fuzhou164/8799.html",
+          "date": "2026-12-01",
+          "period": "venue"
+        }
+      ]
+    },
+    {
+      "id": "fz-walk-yan",
+      "title": "烟台山 · 老洋房与山间街巷",
+      "kind": "户外",
+      "start": "2026-12-22",
+      "district": "仓山区",
+      "place": "烟台山公园 · 乐群路、梅坞路一带",
+      "price": 0,
+      "source": "福州市人民政府",
+      "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261008_5378705.htm",
+      "note": "先逛烟台山公园，再沿乐群路、梅坞路看看老建筑的拱廊和窗楣。免费指公园入场，沿途消费另计。",
+      "tags": [
+        "散步",
+        "摄影",
+        "免费",
+        "公园",
+        "历史",
+        "建筑",
+        "约会"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.04814,
+        "lon": 119.31074,
+        "label": "烟台山公园",
+        "source": "https://mapcarta.com/W1056349566",
+        "precision": "area"
+      },
+      "permanent": true,
+      "extra": "https://www.fuzhou.gov.cn/zwgk/jgysf/jfgs/201506/t20150616_76046.htm",
+      "poster": {
+        "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/W020261008359903951134.jpg",
+        "source": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261008_5378705.htm",
+        "credit": "福州市人民政府 · 林双伟摄"
+      },
+      "reviews": [
+        {
+          "summary": "走过三坊七巷又来这里的游客觉得，两处街区展现了福州截然不同的建筑风貌。",
+          "platform": "福州市政府网 · 游客访谈",
+          "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261008_5378705.htm",
+          "date": "2026-10-08",
+          "period": "venue"
+        }
+      ]
+    },
+    {
+      "id": "fz-que-20261225",
+      "title": "浸入式戏剧《雀起无声》",
+      "kind": "演出",
+      "start": "2026-12-25T19:30",
+      "district": "鼓楼区",
+      "place": "三坊七巷 · 宫巷拾捌号",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "福建人民艺术剧院演出，具体入口在宫巷。请先核对出票情况。",
+      "tags": [
+        "戏剧",
+        "沉浸式",
+        "夜场",
+        "室内"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷",
+        "source": "https://mapcarta.com/36863584",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297270_7987812c-8854-49cb-b599-6b8e2b7c430b_zsize3637720.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "reviews": [
+        {
+          "summary": "一名大学生观众说，古厝中的支线各有线索，散场后和看过其他情节的人一起复盘也很有趣。",
+          "date": "2026-10-06",
+          "period": "previous",
+          "platform": "福州市政府网 · 观众访谈",
+          "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261006_5378407.htm"
+        }
+      ]
+    },
+    {
+      "id": "fz-show-313207",
+      "title": "圣诞快乐劳伦斯 · 烛光音乐会",
+      "kind": "演出",
+      "start": "2026-12-25T19:30",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 50,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/313207",
+      "note": "烛光中听坂本龙一和久石让的经典旋律。入场须一人一票，儿童也需购票。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "音乐会",
+        "影视配乐",
+        "坂本龙一",
+        "久石让",
+        "约会"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/1019/11/30/2ad361329c114a9fb607cbf44b55450f_358_237_6885.0x0.jpg",
+        "source": "https://www.showstart.com/event/313207",
+        "credit": "秀动网"
+      }
+    },
+    {
+      "id": "fz-zexu-20261225",
+      "title": "周末戏相逢 · 儿童剧坊",
+      "kind": "演出",
+      "start": "2026-12-25T19:30",
+      "district": "鼓楼区",
+      "place": "福建博物院 · 西湖公园则徐广场",
+      "price": 0,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "由福建人民艺术剧院演出。公益广场演出，出发前留意天气和现场入场安排。",
+      "tags": [
+        "公益",
+        "免费",
+        "夜场",
+        "户外",
+        "儿童剧",
+        "亲子"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.09704,
+        "lon": 119.28203,
+        "label": "福建博物院片区",
+        "source": "https://mapcarta.com/W311521711",
+        "precision": "area"
+      },
+      "extra": "https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202612/t20261203_5399539.htm"
+    },
+    {
+      "id": "fz-athens-20261225",
+      "title": "雅典星声交响之夜",
+      "kind": "演出",
+      "start": "2026-12-25T20:00",
+      "district": "鼓楼区",
+      "place": "福建大剧院 · 音乐厅",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "福建省歌舞剧院演出。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "交响乐",
+        "音乐会"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.07671,
+        "lon": 119.30345,
+        "label": "福建大剧院",
+        "source": "https://mapcarta.com/W355056704",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-vae-20261226",
+      "title": "许嵩「安泊猜想」巡回演唱会 · 福州站",
+      "kind": "演出",
+      "start": "2026-12-26T19:00",
+      "district": "仓山区",
+      "place": "福州海峡奥体中心体育场",
+      "price": 318,
+      "from_price": true,
+      "source": "福州本地宝",
+      "url": "https://fz.bendibao.com/xiuxian/2026128/81635.shtm",
+      "note": "看台票面价 318 元起，内场票面价 1118 元起。余票和进场要求请在售票平台核实。",
+      "tags": [
+        "音乐",
+        "华语流行",
+        "演唱会",
+        "夜场",
+        "许嵩"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.02044,
+        "lon": 119.27968,
+        "label": "福州海峡奥体中心体育场",
+        "source": "https://mapcarta.com/W338329421",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-que-20261226",
+      "title": "浸入式戏剧《雀起无声》",
+      "kind": "演出",
+      "start": "2026-12-26T19:30",
+      "district": "鼓楼区",
+      "place": "三坊七巷 · 宫巷拾捌号",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "福建人民艺术剧院演出，具体入口在宫巷。请先核对出票情况。",
+      "tags": [
+        "戏剧",
+        "沉浸式",
+        "夜场",
+        "室内"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷",
+        "source": "https://mapcarta.com/36863584",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297270_7987812c-8854-49cb-b599-6b8e2b7c430b_zsize3637720.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "reviews": [
+        {
+          "summary": "一名大学生观众说，古厝中的支线各有线索，散场后和看过其他情节的人一起复盘也很有趣。",
+          "date": "2026-10-06",
+          "period": "previous",
+          "platform": "福州市政府网 · 观众访谈",
+          "url": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202610/t20261006_5378407.htm"
+        }
+      ]
+    },
+    {
+      "id": "fz-show-305114",
+      "title": "喜剧《蒋公的面子》",
+      "kind": "演出",
+      "start": "2026-12-26T19:30",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 100,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/305114",
+      "note": "三位教授面对一顿年夜饭的邀请。在两个时空里，看看他们各自的坚持与妥协。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "喜剧",
+        "话剧",
+        "戏剧",
+        "文学"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/0720/12/30/41078f0dde064f459fc843c266f4068c_1080_720_82835.0x0.jpg",
+        "source": "https://www.showstart.com/event/305114",
+        "credit": "秀动网"
+      },
+      "reviews": [
+        {
+          "summary": "曾看过北京场的观众认为，剧本在幽默中探讨知识分子的选择，表演自然。此评价对应往期演出。",
+          "platform": "豆瓣舞台剧",
+          "date": "2024-11-11",
+          "period": "previous",
+          "url": "https://www.douban.com/location/drama/20269054/collections?start=4160"
+        }
+      ]
+    },
+    {
+      "id": "fz-show-316914",
+      "title": "闽越留声 · 福建门虫合唱团专场",
+      "kind": "演出",
+      "start": "2026-12-26T19:30",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 180,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/316914",
+      "note": "福建门虫合唱团专场。票务页面列出多种多人套票，价格按单人原票档展示。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "音乐会",
+        "合唱",
+        "闽语"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/1125/11/30/775bf33c7b304790bfb70bab2192c102_1280_818_118160.0x0.jpg",
+        "source": "https://www.showstart.com/event/316914",
+        "credit": "秀动网"
+      }
+    },
+    {
+      "id": "fz-zexu-20261226",
+      "title": "周末戏相逢 · 京剧综艺专场",
+      "kind": "演出",
+      "start": "2026-12-26T19:30",
+      "district": "鼓楼区",
+      "place": "福建博物院 · 西湖公园则徐广场",
+      "price": 0,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "由福建京剧院演出。公益广场演出，出发前留意天气和现场入场安排。",
+      "tags": [
+        "公益",
+        "免费",
+        "夜场",
+        "户外",
+        "京剧",
+        "戏曲"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.09704,
+        "lon": 119.28203,
+        "label": "福建博物院片区",
+        "source": "https://mapcarta.com/W311521711",
+        "precision": "area"
+      },
+      "extra": "https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202612/t20261203_5399539.htm"
+    },
+    {
+      "id": "fz-trio-20261226",
+      "title": "福声若梦 · 福三重奏巡演福州站",
+      "kind": "演出",
+      "start": "2026-12-26T20:00",
+      "district": "鼓楼区",
+      "place": "福建大剧院 · 音乐厅",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "听单簧管、古典萨克斯和钢琴如何配合。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "室内乐",
+        "古典",
+        "音乐会"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.07671,
+        "lon": 119.30345,
+        "label": "福建大剧院",
+        "source": "https://mapcarta.com/W355056704",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-show-316546",
+      "title": "乐享即兴 · 木管五重奏音乐会",
+      "kind": "演出",
+      "start": "2026-12-27T20:00",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 30,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/316546",
+      "note": "市民音乐会系列。在五种管乐器的对话中听即兴演奏。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "音乐会",
+        "木管",
+        "室内乐",
+        "古典"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/1120/17/30/0aab38230193464280d9c920b3f36356_1312_2098_214295.0x0.jpg",
+        "source": "https://www.showstart.com/event/316546",
+        "credit": "秀动网"
+      }
+    },
+    {
+      "id": "fz-songtao-20261227",
+      "title": "松涛和鸣 · 乐启新程",
+      "kind": "演出",
+      "start": "2026-12-27T20:00",
+      "district": "鼓楼区",
+      "place": "福建大剧院 · 音乐厅",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "福建大剧院松涛合唱团的迎新年音乐会。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "合唱",
+        "音乐会",
+        "新年"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.07671,
+        "lon": 119.30345,
+        "label": "福建大剧院",
+        "source": "https://mapcarta.com/W355056704",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-show-307355",
+      "title": "维也纳之声 · 2027 新年音乐会",
+      "kind": "演出",
+      "start": "2026-12-29T20:00",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 180,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/307355",
+      "note": "海丝国际文化旅游节交流演出季节目。优惠以选座页面为准。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "音乐会",
+        "新年",
+        "交响乐",
+        "古典"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/0812/16/30/f99ed0c7c8e14a8e960b5167f46c2cb2_800_2211_309480.0x0.jpg",
+        "source": "https://www.showstart.com/event/307355",
+        "credit": "秀动网"
+      },
+      "extra": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202611/t20261127_5397574.htm"
+    },
+    {
+      "id": "fz-island-2027",
+      "title": "中洲岛元旦市集",
+      "kind": "市集",
+      "start": "2026-12-31",
+      "district": "仓山区",
+      "place": "中洲岛 · 解放大桥附近",
+      "price": null,
+      "source": "中洲之星运营管理有限公司 · 福州本地宝转载",
+      "url": "https://fz.bendibao.com/xiuxian/20261126/81514.shtm",
+      "note": "招募方向包括特色小吃、手作、茶咖和非遗体验。",
+      "tags": [
+        "文创",
+        "美食",
+        "夜游",
+        "亲子",
+        "元旦",
+        "非遗",
+        "手作"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.05109,
+        "lon": 119.30934,
+        "label": "中洲岛",
+        "source": "https://mapcarta.com/zh/W9211606",
+        "precision": "area"
+      },
+      "end": "2027-01-03",
+      "extra": "https://mp.weixin.qq.com/s/bCcSIFL4CdJyElT1Bayf9g",
+      "warning": "日期来自市集招募公告。最终举办时间和摊位以主办方公告为准。"
+    },
+    {
+      "id": "fz-symphony-20261231",
+      "title": "2027 年福建省新年交响音乐会",
+      "kind": "演出",
+      "start": "2026-12-31T20:00",
+      "district": "鼓楼区",
+      "place": "福建大剧院 · 歌剧厅",
+      "price": null,
+      "source": "福建省文化和旅游厅",
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "note": "福建省歌舞剧院在跨年夜演奏。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "交响乐",
+        "音乐会",
+        "新年",
+        "跨年"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 26.07671,
+        "lon": 119.30345,
+        "label": "福建大剧院",
+        "source": "https://mapcarta.com/W355056704",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-0528-20261231",
+      "title": "福州原创音乐剧《#0528》· 跨年夜",
+      "kind": "演出",
+      "start": "2026-12-31T21:00",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 歌剧厅",
+      "price": 80,
+      "from_price": true,
+      "source": "福州本地宝",
+      "url": "https://fz.bendibao.com/xiuxian/2026129/81640.shtm",
+      "note": "镜框版演出，预计约 135 分钟，含 15 分钟中场休息。",
+      "tags": [
+        "音乐剧",
+        "音乐",
+        "戏剧",
+        "室内",
+        "跨年",
+        "夜场"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-0528-20270101",
+      "title": "福州原创音乐剧《#0528》· 元旦午场",
+      "kind": "演出",
+      "start": "2027-01-01T15:00",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 歌剧厅",
+      "price": 80,
+      "from_price": true,
+      "source": "福州本地宝",
+      "url": "https://fz.bendibao.com/xiuxian/2026129/81640.shtm",
+      "note": "镜框版演出，预计约 135 分钟，含 15 分钟中场休息。",
+      "tags": [
+        "音乐剧",
+        "音乐",
+        "戏剧",
+        "室内",
+        "元旦"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      }
+    },
+    {
+      "id": "fz-show-317633",
+      "title": "格鲁吉亚国家爱乐乐团 · 新年音乐会",
+      "kind": "演出",
+      "start": "2027-01-03T20:00",
+      "district": "仓山区",
+      "place": "福州海峡文化艺术中心 · 南江滨东大道 1 号",
+      "price": 80,
+      "from_price": true,
+      "source": "秀动网",
+      "url": "https://www.showstart.com/event/317633",
+      "note": "元旦假期的交响音乐会。身高不足 1 米的儿童谢绝入场。",
+      "tags": [
+        "音乐",
+        "室内",
+        "夜场",
+        "音乐会",
+        "新年",
+        "交响乐",
+        "古典",
+        "元旦"
+      ],
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "福州海峡文化艺术中心",
+        "source": "https://mapcarta.com/W1547649656",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://s2.showstart.com/img/2026/1203/15/00/91e3f4848cfc4fc2b9aa91c5263e1f6f_705_399_62012.0x0.jpg",
+        "source": "https://www.showstart.com/event/317633",
+        "credit": "秀动网"
+      }
+    }
+  ]
+}

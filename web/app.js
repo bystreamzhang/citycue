@@ -9,6 +9,7 @@ const empty=()=>({interests:[],stars:[],hidden:[],watches:[],area:'不限',budge
 const now=()=>new Date(Date.now()+8*3600000).toISOString().slice(0,16);
 const modal=$('#modal'), prefix='citycue.v1.';
 const blank=()=>({mode:'forYou',q:'',tag:'',when:'不限',area:'不限',budget:-1});
+let mapOn=false,releaseMap=null;
 let c,p,E,areas,topics,clock,items,filters=blank(),limit=9,timer,draft,shareType,shareCount,sourceRows;
 const storage=new Map(),unsaved=new Set();
 function read(k){
@@ -67,7 +68,8 @@ function openCity(id){
   areas=[...new Set(['不限',...(topics.includes('光谷')?['光谷']:[]),...c.events.map(e=>e.district).filter(Boolean)])];
   p=profile();write('city',c.id);
   $('#city').innerHTML=ic('pin',16)+esc(c.name);
-  $('#hero').className=c.id==='wuhan'?'wuhan':'';
+  $('#hero').className=c.id;
+  if(location.protocol==='file:')$('#report').href='https://bystreamzhang.github.io/citycue/metrics.html';
   $('#headline').textContent='今天，'+c.name+'去哪玩？';
   $('#q').placeholder=c.id==='wuhan'?'周末光谷免费展览':'搜活动、场地或时间';
   $('#edition').textContent=c.name+'站 · 资料更新于 '+c.updated;
@@ -87,10 +89,28 @@ function dialog(title,content){
   if(!modal.open)modal.showModal();
   modal.scrollTop=0;
 }
+function picture(e){
+  const base=art(e);
+  if(!e.poster)return base;
+  const url=e.poster.local && location.protocol!=='file:'?esc(e.poster.local):safe(e.poster.url);
+  return '<div class="promo">'+base+'<img alt="'+esc(e.title)+' · 宣传图" src="'+url+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-photo="'+safe(e.poster.url)+'"></div>';
+}
+document.addEventListener('error',ev=>{
+  const img=ev.target;
+  if(!img?.dataset?.photo)return;
+  if(img.getAttribute('src')!==img.dataset.photo){img.src=img.dataset.photo;return}
+  img.remove();
+},true);
+function comments(e){
+  if(!e.reviews?.length)return '';
+  return '<section class="reviews"><h3>现场口碑 <small>公开体验摘编</small></h3>'+
+    e.reviews.map(r=>'<div><p>'+esc(r.summary)+'</p><span>'+({current:'本期活动',previous:'往届活动',venue:'场馆体验'}[r.period])+
+    ' · '+esc(r.date)+' · <a target="_blank" rel="noopener noreferrer" href="'+safe(r.url)+'">'+esc(r.platform)+' 原文</a></span></div>').join('')+'</section>';
+}
 function card(e,i){
-  const yes=p.stars.includes(e.id), msg=e.conflicts.length?'与喜欢的场次冲突':e.why.find(reason=>reason!==E.price(e));
+  const yes=p.stars.includes(e.id), msg=yes?'已喜欢':e.conflicts.length?'与喜欢的场次冲突':e.why.find(reason=>reason!==E.price(e));
   const label=E.tags(e).includes('电影')?'电影':e.kind;
-  return '<article><div class="pic">'+art(e)+'<span class="badge">'+esc(label)+'</span>'+
+  return '<article><div class="pic">'+picture(e)+'<span class="badge">'+esc(label)+'</span>'+
     '<button class="love'+(yes?' yes':'')+'" data-act="love" data-value="'+esc(e.id)+'" aria-pressed="'+yes+'" aria-label="'+(yes?'取消喜欢':'喜欢')+' '+esc(e.title)+'">'+ic('heart',21)+'</button></div>'+
     '<div class="card"><h3>'+btn('detail',esc(e.title),'title',i)+'</h3>'+
     '<div class="line">'+ic('time',16)+'<span>'+esc(e.expired?'已结束 · '+E.date(e):E.date(e))+'</span></div>'+
@@ -100,8 +120,8 @@ function card(e,i){
 function render(){
   const mode=filters.mode,personal=mode==='forYou',query=filters.q, saved=p.stars.filter(id=>c.events.some(e=>e.id===id)).length;
   $('#day').textContent=clock.slice(5,7)+' 月 '+clock.slice(8,10)+' 日  ·  星期'+'日一二三四五六'[new Date(clock.slice(0,10)).getUTCDay()]+'  /  '+c.name+'生活指南';
-  $('#intro').textContent=p.interests.length?'你关注的 '+p.interests.slice(0,4).join('、')+'，还有更多本地活动。':
-    saved?'已喜欢 '+saved+' 项，优先推荐相似主题。':'选标签、点喜欢，发现适合你的活动。';
+  $('#intro').textContent=p.interests.length?'你关注的 '+p.interests.slice(0,4).join('、')+' ':
+    saved?'已喜欢 '+saved+' 项':'发现身边的新去处';
   $('#nav').innerHTML=['forYou','all','saved'].map((m,i)=>btn(m,['发现','全城','喜欢'+(saved?' '+saved:'')][i],'navlink','',m===mode||m==='all'&&['recent','campus','archive'].includes(mode))).join('');
   $('#updates').className='round'+(p.unread?' dot':'');
   $('#filters').innerHTML='<div class="chips scroll">'+btn('forYou','推荐','chip','',personal&&!filters.tag)+
@@ -114,8 +134,14 @@ function render(){
   $('#sub').hidden=!query;$('#sub').textContent=p.watches.includes(query)?'取消关注':'关注搜索';
   const bits=[query?'“'+query+'”':'',filters.when!=='不限'?filters.when:'',filters.area!=='不限'?filters.area:'',filters.budget>=0?money(filters.budget):''].filter(Boolean);
   $('#caption').innerHTML=bits.length?esc(bits.join(' · '))+btn('all','清除筛选','link'):
-    personal?btn('prefs',ic('spark',16)+(p.interests.length||saved?'查看推荐依据':'选兴趣标签'),'link')+'<span>仅在本机计算</span>':
-    mode==='saved'?btn('calendar','导出喜欢的日程','link'):'<span>'+esc(mode==='archive'?'已结束的活动仅供查阅。':'按日期排列，包含所有符合条件的公开活动。')+'</span>';
+    personal?btn('prefs',ic('spark',16)+(p.interests.length||saved?'查看推荐依据':'选兴趣标签'),'link') :
+    mode==='saved'?btn('calendar','导出喜欢的日程','link'):'';
+  if(releaseMap){releaseMap();releaseMap=null}
+  $('#layout').innerHTML=ic(mapOn?'list':'pin',16)+(mapOn?'列表':'地图');
+  $('#layout').setAttribute?.('aria-pressed',String(mapOn));
+  $('#rows').className=mapOn?'mapview':'';
+  $('#more').hidden=mapOn;
+  if(mapOn&&items.length){releaseMap=window.CityMap.mount($('#rows'),items,detail,c);return}
   $('#rows').innerHTML=items.length?items.slice(0,limit).map(card).join(''):
     '<div class="empty"><h3>'+(mode==='saved'?'还没有符合条件的喜欢记录':'没有符合条件的活动')+'</h3><p>可以换个关键词，或查看全城和往期活动。</p>'+btn('all','看全城','pale')+' '+btn('archive','看往期','pale')+'</div>';
   $('#more').innerHTML=items.length>limit?btn('more','查看更多 · 还有 '+(items.length-limit)+' 项','pale'):'';
@@ -124,13 +150,16 @@ function detail(i){
   const e=items[i], yes=p.stars.includes(e.id), closed=e.closed?.map(n=>'周'+'一二三四五六日'[n]).join('、');
   const ext=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
   const flexible=e.daily||e.permanent||e.end&&e.start.length===10;
-  dialog(e.title,art(e)+'<div class="chips labels">'+E.tags(e).slice(0,8).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
+  dialog(e.title,picture(e)+'<div class="chips labels">'+E.tags(e).slice(0,8).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
     '<p>'+esc(E.date(e))+' · <b>'+esc(E.price(e))+'</b></p><p>'+esc(e.place)+'</p>'+
     (closed?'<p>常规闭馆日为'+esc(closed)+'</p>':'')+
     (e.expired?'<p class="warn">活动已结束</p>':flexible?'<p>建议到访日 <input aria-label="到访日" type="date" id="visit" min="'+clock.slice(0,10)+'" value="'+e.suggested+'" '+(e.end&&!e.permanent?'max="'+e.end.slice(0,10)+'"':'')+'></p>':'')+
     '<p>'+esc(e.note)+'</p>'+(e.warning?'<p class="warn">'+esc(e.warning)+'</p>':'')+
     (e.conflicts.length?'<p class="warn">时间冲突 · '+esc(e.conflicts.join('、'))+'</p>':'')+
     (e.why.length?'<p class="softText">推荐依据 · '+esc(e.why.join(' / '))+'</p>':'')+
+    comments(e)+
+    (e.geo?'<p class="sub">'+ext(e.geo.source,e.geo.precision==='area'?'大致区域':'地点依据')+' · '+esc(e.geo.label)+'</p>':'')+
+    (e.poster?'<p class="sub">图源 '+ext(e.poster.source,e.poster.credit)+'</p>':'')+
     '<p class="sub">来源 '+ext(e.url,e.source)+(e.extra?' · '+ext(e.extra,'补充信息'):'')+' · '+esc(e.checked)+' 核对</p>'+
     '<div class="bar">'+btn('love',ic('heart')+(yes?'取消喜欢':'喜欢'),'primary',e.id)+
     (!e.expired?btn('calendar','存日历','pale',i)+btn('one','生成清单','pale',i):'')+
@@ -146,16 +175,16 @@ function prefs(){
   const first=['展览','摄影','电影','美食','演出','户外','市集','夜游','音乐','艺术','动漫','亲子','讲座','比赛','招聘'];
   const popular=[...new Set([...p.interests,...first.filter(t=>topics.includes(t))])];
   const chips=a=>a.map(t=>btn('interest',esc(t),'chip',t,draft.interests.includes(t))).join('');
-  dialog('我的偏好','<p class="sub">兴趣和常去区域用于排序。时间和票价用于筛选。设定票价后会排除费用未知的活动。</p>'+
+  dialog('我的偏好','<p class="sub">兴趣影响排序，时间和预算用于筛选。</p>'+
     '<h3>感兴趣的标签</h3><div class="chips">'+chips(popular)+'</div><details><summary>更多标签</summary><div class="chips">'+chips(topics.filter(t=>!popular.includes(t)))+'</div></details>'+
     options(p)+'<label class="switch"><input id="campus" type="checkbox" '+(p.campus?'checked':'')+'> 在推荐中加入校园活动</label>'+
-    '<h3>从喜欢中学到的标签</h3><p class="sub">每次喜欢会给相关主题加 3 分，每个主题最多 9 分。取消喜欢会扣回对应分数。手选标签每个加 12 分。</p>'+
-    '<div class="chips labels">'+(learned.length?learned.map(([t,w])=>'<span>'+esc(t)+' +'+w+'</span>').join(''):'点亮活动卡片上的爱心，就会在这里看到变化。')+'</div>'+
+    '<h3>从喜欢中学到的标签</h3><p class="sub">仅影响排序，不会自动点赞。</p>'+
+    '<div class="chips labels">'+(learned.length?learned.map(([t,w])=>'<span>'+esc(t)+' +'+w+'</span>').join(''):'还没有记录')+'</div>'+
     '<div class="bar">'+btn('save','更新推荐','primary')+btn('reset','重置偏好','pale')+'</div>'+
     '<div class="bar">'+btn('restore','恢复隐藏的 '+p.hidden.length+' 项','link')+btn('clear','清除本城个人数据','text danger')+'</div>');
 }
 function updates(){
-  dialog('订阅与动态','<p class="sub">关注一次搜索，下次打开时就能看到新结果和喜欢的活动变动。仅在此浏览器保存，不会发送外部通知。</p><h3>已关注的搜索</h3>'+
+  dialog('订阅与动态','<p class="sub">下次打开时查看变动。</p><h3>已关注的搜索</h3>'+
     (p.watches.map(q=>'<div class="watch">'+btn('replay',esc(q),'link',q)+btn('remove','取消关注','text',q)+'</div>').join('')||'<p>先搜全城，再点「关注搜索」。</p>')+
     '<h3>最近动态</h3>'+(p.logs.map(t=>'<p class="sub">'+esc(t)+'</p>').join('')||'<p>暂时没有新动态。</p>'));
   p.unread=0;save();render();
@@ -166,11 +195,11 @@ function brief(type,count=5){
   const results=type==='one'?sourceRows:type==='current'?items:E.list(p,{mode:type});
   const rows=results.filter(e=>!e.expired).slice(0,count);
   const text=E.brief(rows,groups[type]);
-  dialog('生成活动清单','<p class="sub">选一份清单，复制后粘贴到豆包、DeepSeek 或其他 AI 对话。也可以用设备的分享菜单发送。只会包含下方预览的文字。</p>'+
+  dialog('生成活动清单','<p class="sub">复制到豆包或 DeepSeek，继续规划行程。</p>'+
     '<div class="chips">'+Object.keys(groups).filter(t=>t!=='one'||sourceRows?.length).map(t=>btn('group',groups[t],'chip',t,t===type)).join('')+'</div>'+
     '<div class="bar compact"><label>最多 '+select('amount',[3,5,10,20],count)+' 项</label><span class="sub">已选 '+rows.length+' 项 · 排除已结束活动</span></div>'+
     (text?'<textarea spellcheck="false" id="summary" aria-label="可编辑清单">'+esc(text)+'</textarea>'+
-    '<div class="bar">'+btn('copy',ic('copy')+'复制清单','primary')+btn('share',ic('share')+'系统分享','pale')+btn('txt','下载 TXT','pale')+'</div><p class="sub" id="result" role="status">可直接编辑上面的文字。不会自动打开其他应用。</p>':
+    '<div class="bar">'+btn('copy',ic('copy')+'复制清单','primary')+btn('share',ic('share')+'系统分享','pale')+btn('txt','下载 TXT','pale')+'</div><p class="sub" id="result" role="status">分享前可编辑。</p>':
     '<p class="notice">暂无可分享的活动，请换一种清单。</p>'));
 }
 async function transfer(act){
@@ -209,8 +238,8 @@ function about(){
   const src=[...new Set(c.events.map(e=>e.source))];
   dialog('数据来源与隐私','<p>'+esc(c.name)+' · '+c.events.length+' 条公开记录 · '+esc(c.updated)+' 更新</p>'+
     '<p>'+esc(src.join('、'))+'</p><p>维护者在后台整理公开资料。点击活动详情可查看原文与核对日期。门票、余位和临时调整以主办方为准。</p>'+
-    '<p>网站版会检查本站最新版本。下载的 HTML 只包含下载时的资料。浏览器按北京时间筛选有效活动。</p>'+
-    '<p>偏好、喜欢和关注的搜索保存在这台设备。全城和往期目录向所有人开放。只有你点击分享或复制后再粘贴，其他应用才能收到你选择的文本。</p>'+
+    '<p>按北京时间筛选。地图加载 OpenStreetMap 图块，部分宣传图来自原站。</p>'+
+    '<p>偏好、点赞和订阅只保存在本机。外部分享由你发起。</p>'+
     '<p>在「我的偏好」中可以按城市清除记录。无痕模式或禁用存储时，关闭页面可能会丢失记录。</p>'+
     '<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/bystreamzhang/citycue">项目源码与更新记录</a></p>');
 }
@@ -226,10 +255,11 @@ document.addEventListener('click',async ev=>{
   const a=b.dataset.act, v=b.dataset.value||'', close=()=>{if(modal.open)modal.close()};
   if(Object.hasOwn(titles,a)){close();return go(a)}
   switch(a){
+    case 'map':mapOn=!mapOn;return render();
     case 'refresh':location.reload();return;
     case 'close':close();return;
     case 'about':return about();
-    case 'city':return dialog('选择城市','<p class="sub">城市之间的偏好、喜欢和订阅各自保存。</p><div class="chips">'+data.cities.map(x=>btn('switch',esc(x.name),'chip',x.id,c.id===x.id)).join('')+'</div>');
+    case 'city':return dialog('选择城市','<p class="sub">各城偏好独立保存。</p><div class="chips">'+data.cities.map(x=>btn('switch',esc(x.name),'chip',x.id,c.id===x.id)).join('')+'</div>');
     case 'switch':close();return openCity(v);
     case 'tag':return go('all',{tag:filters.tag===v?'':v});
     case 'detail':return detail(+v);
@@ -237,7 +267,7 @@ document.addEventListener('click',async ev=>{
     case 'love':{
       const like=!p.stars.includes(v);
       p.stars=toggle(p.stars,v);if(like)p.hidden=p.hidden.filter(id=>id!==v);
-      close();observe();render();return toast(like?'已喜欢 · 相关标签的推荐权重已提高':'已取消喜欢 · 标签权重已重算');
+      close();observe();render();return toast(like?'已加入喜欢':'已取消喜欢');
     }
     case 'hide':p.hidden=toggle(p.hidden,v);close();save();render();return toast('已更新推荐。「全城」仍保留所有活动。');
     case 'prefs':return prefs();
@@ -252,7 +282,7 @@ document.addEventListener('click',async ev=>{
       if(confirm('清除当前城市的偏好、喜欢、隐藏记录、关注和动态？')){
         p=empty();save();close();go('forYou');
       }return;
-    case 'filter':return dialog('筛选活动',options(filters)+'<p class="sub">在全城目录中筛选。指定预算后会排除费用未知的活动。</p><div class="bar">'+btn('apply','应用筛选','primary')+btn('all','重置','pale')+'</div>');
+    case 'filter':return dialog('筛选活动',options(filters)+'<p class="sub">设定预算后将排除费用未知的活动。</p><div class="bar">'+btn('apply','应用筛选','primary')+btn('all','重置','pale')+'</div>');
     case 'apply':{const o=opts();close();return go('all',{q:filters.q,tag:filters.tag,...o})}
     case 'watch':p.watches=toggle(p.watches,filters.q);observe(filters.q);render();return toast(p.watches.includes(filters.q)?'已关注这次搜索':'已取消关注');
     case 'updates':return updates();

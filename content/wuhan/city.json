@@ -7,19 +7,25 @@
     "cgw.wuhan.gov.cn",
     "civil.hust.edu.cn",
     "cm.hust.edu.cn",
+    "ditu.amap.com",
     "eco.hust.edu.cn",
     "energy.hust.edu.cn",
     "feng.ifeng.com",
     "forum.trae.cn",
+    "funes.world",
     "huodong.com",
+    "img.cjyun.org",
     "job.hust.edu.cn",
+    "mapcarta.com",
     "maths.hust.edu.cn",
     "sse.hust.edu.cn",
+    "static.streetvoice.cn",
     "sw.wuhan.gov.cn",
     "ugs.hust.edu.cn",
     "weibo.com",
     "wh.bendibao.com",
     "wlj.wuhan.gov.cn",
+    "www.amap.com",
     "www.hbww.org.cn",
     "www.jhgmuseum.com",
     "www.library.hb.cn",
@@ -28,7 +34,9 @@
     "www.sohu.com",
     "www.streetvoice.cn",
     "www.wehdz.gov.cn",
-    "www.wuhan.gov.cn"
+    "www.wuhan.gov.cn",
+    "x0.ifengimg.com",
+    "you.ctrip.com"
   ],
   "withdrawn": [],
   "cancelled_films": {},
@@ -65,7 +73,28 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.49309,
+        "lon": 114.47696,
+        "label": "光谷美术馆",
+        "source": "https://mapcarta.com/N14345068011",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://www.wehdz.gov.cn/2022/zfxxgk/fdzdgk/gysy/ggwhfw/202608/W020260814576400311524_ORIGIN.jpg",
+        "source": "https://www.wehdz.gov.cn/2022/zfxxgk/fdzdgk/gysy/ggwhfw/202608/t20260814_2834196.shtml",
+        "credit": "东湖高新区宣传部"
+      },
+      "reviews": [
+        {
+          "summary": "附近居民喜欢展厅的层高和空间设计，觉得工作之余来这里看画很放松。",
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202607/t20260719_2822594.shtml",
+          "platform": "武汉市政府门户 · 市民采访",
+          "period": "venue",
+          "date": "2026-07-19"
+        }
+      ]
     },
     {
       "id": "art-united-ink",
@@ -98,7 +127,28 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.47279,
+        "lon": 114.31836,
+        "label": "合美术馆",
+        "source": "https://mapcarta.com/W1541140537",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://x0.ifengimg.com/res/2026/0B2ED239087EB20A1AF7D6206C737EA5E43AC710_size76_w960_h639.jpg",
+        "source": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+        "credit": "合美术馆入口 · 凤凰网转载"
+      },
+      "reviews": [
+        {
+          "summary": "有观众特别喜欢临水的白色建筑和雕塑广场。",
+          "url": "https://you.ctrip.com/sight/wuhan145/69376375.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2020-12-17"
+        }
+      ]
     },
     {
       "id": "art-biennale-hankou",
@@ -129,7 +179,35 @@
       ],
       "deadline": false,
       "warning": "全日制在校生凭有效证件购学生票，研究生不适用。",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.58644,
+        "lon": 114.28758,
+        "label": "武汉美术馆汉口馆",
+        "source": "https://mapcarta.com/N6954323026",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://www.wuhan.gov.cn/zjwh/whrw/202611/W020261109331938891434.jpg",
+        "source": "https://www.wuhan.gov.cn/zjwh/whrw/202611/t20261109_2876061.shtml",
+        "credit": "汉口馆快闪现场 · 长江日报"
+      },
+      "reviews": [
+        {
+          "summary": "有外地观众在观展时偶遇合唱快闪，觉得近距离听现场是意外之喜。快闪只代表当天的体验。",
+          "url": "https://www.wuhan.gov.cn/zjwh/whrw/202611/t20261109_2876061.shtml",
+          "platform": "长江日报 · 观众采访",
+          "period": "current",
+          "date": "2026-11-09"
+        },
+        {
+          "summary": "有观众一天连逛汉口、琴台两馆，看完还意犹未尽。",
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202410/t20241008_2464060.shtml",
+          "platform": "长江日报 · 观众采访",
+          "period": "previous",
+          "date": "2024-10-08"
+        }
+      ]
     },
     {
       "id": "art-biennale-qintai",
@@ -164,7 +242,42 @@
       ],
       "deadline": false,
       "warning": "全日制在校生凭有效证件购学生票，研究生不适用。",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.56137,
+        "lon": 114.25376,
+        "label": "武汉美术馆琴台馆",
+        "source": "https://funes.world/entities/wuhan-qintai-art-museum",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202610/W020261029553039180428_ORIGIN.jpg",
+        "source": "https://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202610/t20261029_2870406.shtml",
+        "credit": "武汉双年展现场 · 武汉市文化和旅游局"
+      },
+      "reviews": [
+        {
+          "summary": "一位观众认为展览把当代艺术和武汉的水岸、街巷及校园生活联系了起来。",
+          "url": "https://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202610/t20261029_2870406.shtml",
+          "platform": "武汉市文旅局 · 观众留言",
+          "period": "current",
+          "date": "2026-10-29"
+        },
+        {
+          "summary": "上届观展者喜欢同一主题下丰富的展陈形式，认为装置和新媒体作品特别适合取景。",
+          "url": "https://wlj.wuhan.gov.cn/zwgk_27/zwdt/xydt/202506/t20250603_2590149.shtml",
+          "platform": "武汉市文旅局 · 网友留言",
+          "period": "previous",
+          "date": "2025-06-03"
+        },
+        {
+          "summary": "一位带老人同行的观众觉得停车不方便，从停车处走到馆门有些远。",
+          "url": "https://you.ctrip.com/sight/wuhan145/145324683.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2026-10-21"
+        }
+      ]
     },
     {
       "id": "art-customs-photo",
@@ -194,7 +307,23 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.57869,
+        "lon": 114.29208,
+        "label": "江汉关博物馆",
+        "source": "https://mapcarta.com/N6799539485",
+        "precision": "venue"
+      },
+      "reviews": [
+        {
+          "summary": "游客喜欢老钟楼的建筑风格，也提到离步行街和轮渡码头都很近。",
+          "url": "https://you.ctrip.com/sight/wuhan145/1489369.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2026-06-01"
+        }
+      ]
     },
     {
       "id": "art-optics-writing",
@@ -226,7 +355,14 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.49309,
+        "lon": 114.47696,
+        "label": "光谷美术馆",
+        "source": "https://mapcarta.com/N14345068011",
+        "precision": "venue"
+      }
     },
     {
       "id": "art-hubei-blue",
@@ -259,7 +395,28 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.56374,
+        "lon": 114.35973,
+        "label": "湖北省博物馆",
+        "source": "https://mapcarta.com/W363656371",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://img.cjyun.org/a/10695/202612/054fe35cdf2ebe06384d5ed4b5ee8735.jpg",
+        "source": "https://www.hbww.org.cn/xwdt/p/13258.html",
+        "credit": "特展开幕现场 · 湖北省博物馆"
+      },
+      "reviews": [
+        {
+          "summary": "带孩子参观的游客觉得馆藏值得细看，但因看越王勾践剑的队伍太长而跳过了该展厅。",
+          "url": "https://you.ctrip.com/sight/wuhan145/8977.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "wh-xtd-feng",
@@ -290,7 +447,14 @@
       "extra": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261221_2899427.shtml",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.61013,
+        "lon": 114.30607,
+        "label": "武汉新天地街区",
+        "source": "https://mapcarta.com/zh/W986554598",
+        "precision": "area"
+      }
     },
     {
       "id": "wh-jingchu-15",
@@ -319,7 +483,19 @@
       "checked": "2026-12-22",
       "deadline": false,
       "daily": true,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5821,
+        "lon": 114.26835,
+        "label": "武汉国际会展中心",
+        "source": "https://mapcarta.com/W488586205",
+        "precision": "venue"
+      },
+      "poster": {
+        "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/W020261203355051569799_ORIGIN.png",
+        "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261203_2888435.shtml",
+        "credit": "武汉市商务局"
+      }
     },
     {
       "id": "walk-eastlake",
@@ -347,7 +523,28 @@
       "deadline": false,
       "kind": "户外",
       "closed": [],
-      "warning": ""
+      "warning": "",
+      "geo": {
+        "lat": 30.57687,
+        "lon": 114.36858,
+        "label": "东湖绿道 · 梨园广场附近",
+        "source": "https://mapcarta.com/zh/W233478885",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202408/W020240807320156347614.jpeg",
+        "source": "https://www.wuhan.gov.cn/sy/whyw/202408/t20240807_2438898.shtml",
+        "credit": "绿道骑行 · 长江日报"
+      },
+      "reviews": [
+        {
+          "summary": "骑友推荐从梨园出发，经过湖中道，到磨山一带的湖岸看夕阳。",
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202408/t20240807_2438898.shtml",
+          "platform": "长江日报 · 骑友分享",
+          "period": "venue",
+          "date": "2024-08-07"
+        }
+      ]
     },
     {
       "end": "",
@@ -375,6 +572,27 @@
         "长江",
         "自然",
         "芦苇"
+      ],
+      "geo": {
+        "lat": 30.6125,
+        "lon": 114.3139,
+        "label": "汉口江滩 · 长江二桥附近",
+        "source": "https://www.amap.com/place/B0FFGCIG85",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.wuhan.gov.cn/material/2025/bridge/img/changjiangerqiao/build01.png",
+        "source": "https://www.wuhan.gov.cn/ztzl/25zt/qiao/whzjeq/index.shtml",
+        "credit": "观芦栈道 · 武汉市人民政府"
+      },
+      "reviews": [
+        {
+          "summary": "有游客提到江滩沿线树荫和座椅多，散步时可以看江上的船只和对岸天际线。",
+          "url": "https://you.ctrip.com/sight/wuhan145/119534.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2026-06-01"
+        }
       ]
     },
     {
@@ -403,7 +621,23 @@
       "deadline": false,
       "kind": "户外",
       "closed": [],
-      "warning": ""
+      "warning": "",
+      "geo": {
+        "lat": 30.5636,
+        "lon": 114.282,
+        "label": "南岸嘴江滩公园",
+        "source": "https://www.amap.com/place/B001B1GN28",
+        "precision": "area"
+      },
+      "reviews": [
+        {
+          "summary": "有人喜欢在两江交汇处看水色、拍照，也觉得这里比较安静。",
+          "url": "https://you.ctrip.com/sight/wuhan145/1714432.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2020-09-19"
+        }
+      ]
     },
     {
       "id": "walk-shahu",
@@ -431,7 +665,28 @@
       "deadline": false,
       "kind": "户外",
       "closed": [],
-      "warning": ""
+      "warning": "",
+      "geo": {
+        "lat": 30.5746,
+        "lon": 114.3456,
+        "label": "沙湖公园",
+        "source": "https://www.amap.com/place/B001B1C9CL",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202505/W020250527345530031603.jpeg",
+        "source": "https://www.wuhan.gov.cn/sy/whyw/202505/t20250527_2586320.shtml",
+        "credit": "沙湖荷花季 · 长江日报"
+      },
+      "reviews": [
+        {
+          "summary": "有游客在秋季菊展期间发现不少取景角落，也提醒带孩子的家长留意弯道和草地。",
+          "url": "https://you.ctrip.com/sight/wuhan145/145688162.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2024-11-17"
+        }
+      ]
     },
     {
       "end": "",
@@ -459,7 +714,19 @@
         "散步",
         "亲子",
         "长江"
-      ]
+      ],
+      "geo": {
+        "lat": 30.59833,
+        "lon": 114.33078,
+        "label": "四美塘公园",
+        "source": "https://mapcarta.com/W881027225",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://www.wuhan.gov.cn/material/2025/bridge/img/changjiangerqiao/build03.png",
+        "source": "https://www.wuhan.gov.cn/ztzl/25zt/qiao/whzjeq/index.shtml",
+        "credit": "四美塘文化公园 · 武汉市人民政府"
+      }
     },
     {
       "id": "sse-4818",
@@ -484,7 +751,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.51127,
+        "lon": 114.42465,
+        "label": "华科恩明楼",
+        "source": "https://mapcarta.com/W1023544711",
+        "precision": "venue"
+      }
     },
     {
       "id": "art-library-202612231430",
@@ -513,7 +787,14 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      }
     },
     {
       "id": "cm-38831",
@@ -540,7 +821,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.51785,
+        "lon": 114.41073,
+        "label": "华科管理学院",
+        "source": "https://mapcarta.com/zh/W98868030",
+        "precision": "venue"
+      }
     },
     {
       "id": "job-651796087768050",
@@ -567,7 +855,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5165,
+        "lon": 114.4087,
+        "label": "华科大学生活动中心",
+        "source": "https://www.amap.com/place/B001B16Y0K",
+        "precision": "area"
+      }
     },
     {
       "id": "eco-13625",
@@ -591,7 +886,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.51752,
+        "lon": 114.40988,
+        "label": "华科经济学院",
+        "source": "https://mapcarta.com/zh/W390176356",
+        "precision": "venue"
+      }
     },
     {
       "id": "wh-420118512026000263",
@@ -621,7 +923,19 @@
       "checked": "2026-12-22",
       "deadline": false,
       "from_price": true,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5041,
+        "lon": 114.402,
+        "label": "光谷步行街 · VOX 现场",
+        "source": "https://www.amap.com/place/B0FFI10YNT",
+        "precision": "area"
+      },
+      "poster": {
+        "url": "https://static.streetvoice.cn/venue_activity_image/2026/11/26/4d013721dcf14af998f5d30fc8be5230.jpeg?x-oss-process=image%2Fresize%2Cm_fill%2Ch_628%2Cw_1200%2Climit_0%2Finterlace%2C1%2Fquality%2Cq_95%2Fformat%2Cjpg",
+        "source": "https://www.streetvoice.cn/gigs/10415/",
+        "credit": "StreetVoice 街声 · 演出海报"
+      }
     },
     {
       "id": "job-2470823",
@@ -675,7 +989,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5165,
+        "lon": 114.4087,
+        "label": "华科大学生活动中心",
+        "source": "https://www.amap.com/place/B001B16Y0K",
+        "precision": "area"
+      }
     },
     {
       "id": "wh-mega-game",
@@ -705,7 +1026,14 @@
       "checked": "2026-12-22",
       "deadline": false,
       "from_price": true,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.67317,
+        "lon": 114.27575,
+        "label": "武汉客厅",
+        "source": "https://mapcarta.com/W1319391700",
+        "precision": "area"
+      }
     },
     {
       "id": "job-2470682",
@@ -730,7 +1058,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5165,
+        "lon": 114.4087,
+        "label": "华科大学生活动中心",
+        "source": "https://www.amap.com/place/B001B16Y0K",
+        "precision": "area"
+      }
     },
     {
       "id": "civil-18473",
@@ -755,7 +1090,14 @@
       "checked": "2026-12-22",
       "district": "",
       "price": null,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.51292,
+        "lon": 114.40427,
+        "label": "华科西五楼与西六楼片区",
+        "source": "https://mapcarta.com/W98869014",
+        "precision": "area"
+      }
     },
     {
       "id": "wh-420118512026000255",
@@ -784,7 +1126,14 @@
       "checked": "2026-12-22",
       "deadline": false,
       "from_price": true,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5041,
+        "lon": 114.402,
+        "label": "光谷步行街 · VOX 现场",
+        "source": "https://www.amap.com/place/B0FFI10YNT",
+        "precision": "area"
+      }
     },
     {
       "id": "art-library-202612271430",
@@ -813,7 +1162,14 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      }
     },
     {
       "id": "energy-7571",
@@ -872,7 +1228,14 @@
       "checked": "2026-12-22",
       "deadline": false,
       "daily": true,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.6403,
+        "lon": 114.1731,
+        "label": "金银湖万达广场",
+        "source": "https://ditu.amap.com/place/B0G2NR3HJ7",
+        "precision": "area"
+      }
     },
     {
       "id": "art-library-202612301430",
@@ -901,7 +1264,14 @@
       ],
       "deadline": false,
       "warning": "",
-      "checked": "2026-12-22"
+      "checked": "2026-12-22",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      }
     },
     {
       "id": "wh-huabohui",
@@ -929,7 +1299,23 @@
       "extra": "",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.4915,
+        "lon": 114.0686,
+        "label": "武汉花博汇景区",
+        "source": "https://ditu.amap.com/place/B0FFI08A4G",
+        "precision": "area"
+      },
+      "reviews": [
+        {
+          "summary": "春节去过的游客喜欢沿路赏灯和舞台演出，觉得打铁花配合烟花很有看头。",
+          "url": "https://you.ctrip.com/sight/wuhan145/2499362.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2025-05-15"
+        }
+      ]
     },
     {
       "id": "wh-jiangxali",
@@ -958,7 +1344,14 @@
       "extra": "",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.33,
+        "lon": 114.378,
+        "label": "江夏里 · 武汉老码头西门附近",
+        "source": "https://ditu.amap.com/place/B0LDNHNRZT",
+        "precision": "area"
+      }
     },
     {
       "id": "wh-orchestra",
@@ -986,7 +1379,14 @@
       "extra": "",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.56297,
+        "lon": 114.25686,
+        "label": "武汉琴台音乐厅",
+        "source": "https://mapcarta.com/W238806974",
+        "precision": "venue"
+      }
     },
     {
       "id": "wh-mulan-countdown",
@@ -1016,7 +1416,23 @@
       "extra": "",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.962,
+        "lon": 114.4548,
+        "label": "木兰草原景区",
+        "source": "https://www.amap.com/place/B001B0B79Q",
+        "precision": "area"
+      },
+      "reviews": [
+        {
+          "summary": "亲子游客觉得园区很大，坐观光小火车经过花海时视野好，也省了不少脚力。",
+          "url": "https://you.ctrip.com/sight/wuhan145/50956.html",
+          "platform": "携程点评",
+          "period": "venue",
+          "date": "2026-08-03"
+        }
+      ]
     },
     {
       "id": "wh-420104512026000105",
@@ -1042,7 +1458,14 @@
       "extra": "",
       "checked": "2026-12-22",
       "deadline": false,
-      "closed": []
+      "closed": [],
+      "geo": {
+        "lat": 30.5815,
+        "lon": 114.2601,
+        "label": "武汉 K11 购物艺术中心",
+        "source": "https://www.amap.com/place/B0FFKC5A44",
+        "precision": "area"
+      }
     },
     {
       "id": "eco-13573",

@@ -13,25 +13,78 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    outputs:
+      packet: ${{ steps.packet.outputs.pending }}
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Check public sources and run offline tests
+      - name: Validate pending editor packets in a clean checkout
+        id: packet
+        run: |
+          python3 desk.py apply
+          if [ -n "$(git status --porcelain -- metrics/runs)" ]; then echo "pending=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Verify catalog, recommendation engine, map and compiled UI
         run: |
           python3 update.py --check
           python3 -m unittest discover -q
           node tests/engine.cjs
+          node tests/map.cjs
           python3 build.py
+          node tests/ui.cjs
+      - name: Assemble approved images for the public build
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+        run: |
+          python3 build.py --posters
           node tests/ui.cjs
       - name: Upload only static assets
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
-  publish:
+      - name: Set aside exact validated catalog and run receipts
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && steps.packet.outputs.pending == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-records
+          path: |
+            content/*/city.json
+            metrics/runs/*.json
+            ops/queue.json
+          retention-days: 1
+
+  record:
     needs: verify
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.verify.outputs.packet == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    outputs:
+      tip: ${{ steps.save.outputs.tip }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-records
+      - name: Persist only content, queue and append-only run history
+        id: save
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 'content/*/city.json' 'metrics/runs/*.json' ops/queue.json
+          git diff --cached --quiet && exit 1
+          git commit -m "Record verified CityCue content update and run metrics"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:master
+          echo "tip=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: [verify, record]
+    if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.verify.result == 'success' && (needs.record.result == 'success' || needs.verify.outputs.packet != 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -49,9 +102,10 @@ jobs:
         id: current
         env:
           GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.record.outputs.tip || github.sha }}
         run: |
           head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)
-          if [ "$head" = "$GITHUB_SHA" ]; then echo "latest=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$head" = "$EXPECTED" ]; then echo "latest=true" >> "$GITHUB_OUTPUT"; fi
       - name: Deploy the verified artifact
         if: steps.current.outputs.latest == 'true'
         id: publish

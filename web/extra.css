@@ -1,0 +1,56 @@
+#hero.fuzhou{background:#e2f3ec}
+#hero.fuzhou:after{background:url(fuzhou.svg) right bottom /cover no-repeat}
+#city{min-height:38px;background:#eff6f3;padding:7px 12px;border-radius:20px;border:0}
+#city:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:-3px 3px 0 4px}
+#caption:empty{display:none}
+.sectionHead{margin-bottom:16px}
+#caption{margin-top:-8px}
+#report{text-decoration:none}
+.promo{position:relative;background:#f1f4f2;border-radius:inherit;overflow:hidden}
+.promo img{height:100%;width:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 32%;background:#eef3ed}
+.inside .promo{border-radius:13px}
+.inside .promo:has(img) .poster{display:none}
+.inside .promo img{position:static;display:block;width:100%;max-height:46vh;object-fit:contain}
+.reviews{margin:18px 0;background:#eef5f0;border-radius:14px;padding:16px}
+.reviews h3{margin:0 0 8px}
+.reviews small,.reviews span{font-size:.83rem;color:#4b6962;font-weight:400}
+.reviews div+div{border-top:1px solid #cfdfda;margin-top:10px;padding-top:10px}
+.reviews p{margin-bottom:3px}
+#rows.mapview{display:block}
+.atlas{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,31%);border-radius:18px;overflow:hidden;border:1px solid var(--rule);background:white}
+.mapbox,.rail{height:clamp(420px,63vh,680px)}
+.mapbox{position:relative;overflow:hidden;isolation:isolate;touch-action:none;cursor:grab;background-color:#e3ede8;background-image:linear-gradient(#afcac45c 1px,transparent 1px),linear-gradient(90deg,#afcac45c 1px,transparent 1px);background-size:45px 45px}
+.mapbox:active{cursor:grabbing}
+#tiles,#pins,#tiles img{position:absolute;inset:0}
+#tiles{pointer-events:none}#tiles img{max-width:none}
+.mapbuttons{position:absolute;left:12px;top:12px;box-shadow:0 2px 9px #1b63532b;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:white}
+.mapbuttons button{height:40px;width:43px;background:white;font-size:1.26rem}
+.mapbuttons button+button{border-top:1px solid #d5e3dc}
+#zhome{font-size:.89rem}
+.pin{position:absolute;transform:translate(-50%,-50%);width:33px;height:33px;border-radius:50%;border:2px solid #fff;background:#14634f;color:#fff;font-size:.92rem;box-shadow:0 2px 6px #0b483d77}
+.pin.group{background:#163e3c;border:3px solid #ffdc8c;font-weight:750}
+.pin.area{background:#955024}
+.pin:hover,.pin:focus{z-index:1;color:white;background:#bc5228}
+.attribution{position:absolute;bottom:0;right:0;background:#fffffff5;color:#23524b;padding:3px 8px;font-size:12px}
+#offlineMap{background:#fffefaed;font-size:.8rem;position:absolute;right:6px;top:8px;max-width:72%;padding:5px 10px;border-radius:10px;color:#355e51;pointer-events:none}
+.rail{display:flex;flex-direction:column;min-width:0}
+#maphead{padding:14px 17px;display:flex;justify-content:space-between;gap:8px;color:#386758;border-bottom:1px solid var(--rule);font-size:.9rem}
+#routes{overflow:auto;overscroll-behavior:contain}
+.place{width:100%;display:flex;flex-direction:column;padding:13px 17px;justify-content:flex-start;align-items:flex-start;text-align:left;gap:5px;color:#1d3834}
+.place+.place{border-top:1px solid var(--rule)}
+.place:hover{background:#f4faf5}
+.place span{font-size:.86rem;color:var(--muted);font-weight:400}
+@media(max-width:1020px){#hero.fuzhou:after{background-size:auto 100%;mask-image:linear-gradient(90deg,transparent 7%,#000 55%)}}
+@media(max-width:800px){.atlas{grid-template-columns:100%}.rail{height:auto;max-height:320px}.mapbox{height:clamp(300px,46vh,430px)}.tools{gap:7px}}
+@media(max-width:590px){
+ #city{padding:5px 8px;font-size:.84rem}.top .pale{padding:8px}
+ #hero.fuzhou:after{background-size:auto 90%;background-position:81% center;mask-image:linear-gradient(90deg,transparent 13%,#000 79%)}
+ .sectionHead .tools{gap:6px;margin-left:auto}.sectionHead{margin:18px 0 12px}
+ #layout,.sectionHead .primary{padding:8px 10px;font-size:.86rem;min-height:37px}
+ .sectionHead h2{font-size:1.13rem}h2 small{margin-left:6px;font-size:.8rem}
+ #layout svg,.sectionHead .primary svg{display:none}
+ .sectionHead .primary{padding:8px 12px}
+ #caption{margin-top:0}
+ footer span{display:block;margin:5px 0}
+}
+@media(max-width:390px){.top .pale [data-icon]{display:none}.top{gap:4px}.top .pale{padding:6px}.logo b{font-size:1.12rem}}

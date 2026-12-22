@@ -21,7 +21,8 @@ class StaticRelease(unittest.TestCase):
         with TemporaryDirectory(dir=".") as temp:
             dest=Path(temp)
             build.build(dest)
-            self.assertEqual({file.name for file in dest.iterdir()}, {"index.html","version.json"})
+            self.assertEqual({file.name for file in dest.iterdir()}, {"index.html","version.json","metrics.html"})
+            self.assertNotIn("/*RUNS*/",(dest/"metrics.html").read_text("utf8"))
             page=(dest/"index.html").read_text("utf8")
             meta=json.loads((dest/"version.json").read_bytes())
             body=json.loads(re.search(r'id="publicData">(.*?)</script>',page,re.S)[1])

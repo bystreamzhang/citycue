@@ -1,0 +1,51 @@
+{
+  "id": "git-c9b9b0c7",
+  "scope": "ci",
+  "started_at": null,
+  "finished_at": "2026-12-22T14:08:51.000+08:00",
+  "duration_s": null,
+  "status": "success",
+  "failure": null,
+  "cities": {
+    "wuhan": {
+      "name": "武汉",
+      "added": 2,
+      "changed": 0,
+      "removed": 0,
+      "rechecked": 0,
+      "events": 37,
+      "active": 37,
+      "upcoming_14d": 34,
+      "hosts": 20,
+      "kinds": 8,
+      "fresh_7d": 37,
+      "geo": 0,
+      "poster": 0,
+      "reviews": 0,
+      "priced": 21
+    }
+  },
+  "totals": {
+    "events": 37,
+    "active": 37,
+    "upcoming_14d": 34,
+    "hosts": 20,
+    "kinds": 8,
+    "fresh_7d": 37,
+    "geo": 0,
+    "poster": 0,
+    "reviews": 0,
+    "priced": 21,
+    "added": 2,
+    "changed": 0,
+    "removed": 0,
+    "rechecked": 0
+  },
+  "model": null,
+  "input_tokens": null,
+  "cached_tokens": null,
+  "output_tokens": null,
+  "total_tokens": null,
+  "rate_per_million": null,
+  "estimated_usd": null
+}

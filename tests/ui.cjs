@@ -181,6 +181,12 @@ async function run() {
     await likeMusic(a);
     await a.act('forYou');
     assert.ok(a.body().indexOf('西城民谣之夜')<a.body().indexOf('南岸音乐会'));
+    assert.equal((a.body().match(/aria-pressed="true"/g)||[]).length,1);
+    assert.doesNotMatch(a.body(),/喜欢过 · /);
+    assert.match(a.body(),/兴趣相近/);
+    await a.act('saved');assert.doesNotMatch(a.body(),/西城民谣之夜/);
+    assert.match(a.get('head').innerHTML,/1 项/);
+    await a.act('forYou');
     await a.act('prefs');assert.match(a.dialog(),/民谣 \+3/);await a.act('close');
     await b.act('saved');assert.match(b.get('head').innerHTML,/0 项/);
     tab.sync();await tab.act('saved');assert.match(tab.body(),/南岸音乐会/);
@@ -288,6 +294,18 @@ async function run() {
     events.splice(events.findIndex(e=>e.id==='music'),1);
     const removed=boot({db:a.db,data});await removed.act('updates');
     assert.match(removed.dialog(),/已移出目录，请核实 · 南岸音乐会/);
+  });
+  await test('map switch, article, credited image and review period',async()=>{
+    const data=fixture(),e=data.cities[0].events[0];
+    e.geo={label:'示例馆',lat:30.59,lon:114.33,precision:'area',source:e.url};
+    e.poster={source:e.url,url:'https://example.org/a.jpg',credit:'示例馆'};
+    e.reviews=[{platform:'观众访谈',url:e.url,date:'2025-05-01',period:'previous',summary:'示例回顾'}];
+    const a=boot({data});
+    a.search('甲馆');await a.act('map');assert.match(a.body(),/id="mapbox"/);
+    await a.act('map');assert.match(a.body(),/a.jpg/);
+    await a.act('detail',0);
+    assert.match(a.dialog(),/往届活动/);assert.match(a.dialog(),/大致区域/);
+    assert.match(a.dialog(),/观众访谈/);
   });
   console.log('CityCue simulated UI passed '+passed+' checks.');
 }

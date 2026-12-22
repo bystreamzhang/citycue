@@ -258,7 +258,7 @@
           }
           if(learned.length) {
             score+=Math.min(21,learned.reduce((sum,[,v])=>sum+v,0));
-            why.push('喜欢过 · '+learned.slice(0,2).map(([t])=>t).join('、'));
+            why.push('兴趣相近 · '+learned.slice(0,2).map(([t])=>t).join('、'));
           }
           if (prefs.area && prefs.area!=='不限' && areaMatch(e,prefs.area)) {
             score+=6;
