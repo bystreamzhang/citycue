@@ -145,6 +145,26 @@ const searchArt='周末光谷有哪些免费展览';
 const changeCity=async(page,id)=>{await page.act('city');await page.act('switch',id)};
 const likeMusic=async(page)=>{page.search('南岸音乐会');await page.act('love','music')};
 async function run() {
+  await test('program mix follows city and batch without backfilling older records',async()=>{
+    const report=read('metrics.html');
+    const nodes=Object.fromEntries(Array.from(report.matchAll(/\bid="([\w-]+)"/g),m=>[m[1],{value:'',textContent:''}]));
+    const city={name:'甲城',active:5,added:2,changed:0,removed:0};
+    const base={id:'run',scope:'agent',status:'success',cities:{a:city,b:{...city,name:'乙城'}},totals:city,
+      finished_at:'2026-12-22T08:00:00+08:00'};
+    const first={before:{programs:2},after:{programs:4,free:1,weekend:2,topics:{演出:3,运动:1}}};
+    const second={before:{programs:1},after:{programs:3,free:0,weekend:1,topics:{展览:3}}};
+    nodes.runs.textContent=JSON.stringify([{...base,mix:{a:first,b:second}},base]);
+    nodes.trafficData.textContent='[]';
+    const script=report.match(/<script>([\s\S]*?)<\/script>/)[1];
+    vm.runInNewContext(script,{document:{getElementById:key=>nodes[key]},window:{scrollTo(){}}});
+    assert.match(nodes.mixRows.innerHTML,/甲城.*2 → 4 项.*运动 1.*乙城.*1 → 3 项/);
+    nodes.scope.value='b';nodes.scope.onchange();
+    assert.doesNotMatch(nodes.mixRows.innerHTML,/甲城/);
+    assert.match(nodes.mixRows.innerHTML,/展览 3/);
+    nodes.history.onclick({target:{dataset:{row:'1'}}});
+    assert.equal(nodes.mix.hidden,true);
+    assert.equal(nodes.mixRows.innerHTML,'');
+  });
   await test('one public visit across interactions, privacy switch survives reopening',async()=>{
     const db=new Map(),opts={db,online:true,production:true};
     const page=boot(opts);await flush();
@@ -179,6 +199,8 @@ async function run() {
     await act('campus');assert.match(body(),/校内招聘/);
     await act('archive');assert.match(body(),/已经结束的活动/);
     await act('tag','电影');assert.match(body(),/小剧场放映/);
+    await act('weekend');assert.match(body(),/小剧场放映/);
+    await act('weekend');assert.match(body(),/小剧场放映/);
     await act('recent');assert.doesNotMatch(body(),/沿江散步/);
     await act('filter');get('budget').value='0';get('area').value='光谷';await act('apply');
     assert.match(get('head').innerHTML,/2 项/);assert.doesNotMatch(body(),/音乐会/);

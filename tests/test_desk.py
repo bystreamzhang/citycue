@@ -97,6 +97,34 @@ class DailyPackets(TestCase):
         self.assertEqual(len(Counter(kinds[row[0]] for row in todo)),3)
         self.assertTrue(all("geo" not in row[-1] for row in todo))
 
+    def test_budget_goes_to_upcoming_events_before_closed_or_long_running_rows(self):
+        file=self.root/"wuhan"/"city.json"
+        city=json.loads(file.read_bytes())
+        item=city["events"][0]
+        city["events"]=[dict(item,id=f"route-{n}",title=f"老路线{n}",start="2026-12-01",permanent=True)
+                        for n in range(68)]
+        city["events"].extend([item,dict(item,id="closed",start="2026-12-01",end="2026-12-22",closed=[1])])
+        file.write_text(json.dumps(city),encoding="utf8")
+        entry=desk.queue(self.root,self.now,100)["cities"]["wuhan"]
+        self.assertEqual(len(entry["known"]),65)
+        self.assertEqual(entry["known"][0][0],"art")
+        self.assertEqual(entry["omitted"],4)
+        self.assertEqual(entry["mix"]["programs"],1)
+        self.assertEqual(len(entry["discover"]),3)
+        self.assertNotIn("closed",[row[0] for row in entry["todo"]])
+
+    def test_new_mix_validates_with_legacy_history(self):
+        self.body["cities"]["fuzhou"]={"new":[dict(id="open",title="公开讲座",kind="讲座",price=0,
+            place="图书馆",start="2026-12-26",checked="2026-12-22",source="示例",url="https://example.org/x",tags=[])]}
+        row=self.send()
+        mix=row["mix"]["fuzhou"]
+        self.assertEqual(mix["after"]["programs"]-mix["before"]["programs"],1)
+        self.assertEqual(mix["after"]["free"],1)
+        ops.validate({k:v for k,v in row.items() if k!="mix"})
+        mix["after"]["topics"]["阅读讲座"]=100
+        with self.assertRaises(ValueError):
+            ops.validate(row)
+
     def test_document_comparison_never_counts_as_usage(self):
         from ops import brief
         folder=self.base/"ops"

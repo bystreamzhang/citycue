@@ -18,7 +18,7 @@ const fixtures=[
   event('gig',{kind:'演出',tags:['民谣'],price:100,start:'2026-12-30T20:00',end:''}),
   event('tbd',{kind:'演出',tags:['免费'],price:null}),
   event('daily',{kind:'市集',daily:true,start:'2026-12-20T09:00',end:'2027-01-01T12:00'}),
-  event('future',{kind:'比赛',tags:['AI'],deadline:true,start:'2027-04-01',end:'',price:null}),
+  event('future',{kind:'比赛',tags:['AI','校园'],deadline:true,start:'2027-04-01',end:'',price:null}),
   event('expired',{start:'2026-12-18',end:''}),
   event('oldFilm',{kind:'休闲',tags:['电影'],start:'2026-12-22T08:00',end:'2026-12-22T12:00'}),
   event('removed',{revoked:true})
@@ -33,6 +33,24 @@ function test(name,fn) {
   try {fn();passed++}
   catch(err){console.error('FAIL',name);throw err}
 }
+test('public talks and sports stay discoverable alongside campus notices',()=>{
+  const demo=make([event('reading',{kind:'讲座'}),event('sport',{kind:'比赛'}),
+    event('lab',{kind:'讲座',url:'https://maths.hust.edu.cn/x'}),event('club',{kind:'活动',tags:['校园']})]);
+  assert.deepEqual(ids(demo.list()),['reading','sport']);
+  assert.deepEqual(ids(demo.list({},{mode:'campus'})),['club','lab']);
+  assert.deepEqual(ids(demo.list({},{q:'讲座'})),['lab','reading']);
+});
+test('different sessions keep separate likes and dates without crowding the first page',()=>{
+  const repeat=[event('one',{kind:'演出',title:'音乐剧 · 跨年夜',start:'2026-12-31'}),
+    event('two',{kind:'演出',title:'音乐剧 · 元旦午场',start:'2027-01-01'})];
+  const many=make([...repeat,...Array.from({length:10},(_,i)=>event('unique'+i))]);
+  const likes={stars:['one'],interests:['演出']};
+  const rows=many.list(likes);
+  assert.equal(rows.length,12);
+  assert.equal(rows.slice(0,9).filter(e=>e.title.startsWith('音乐剧')).length,1);
+  assert.deepEqual(ids(many.list(likes,{mode:'saved'})),['one']);
+  assert.deepEqual(ids(make(repeat).list()),['one','two']);
+});
 test('catalog independent of preferences and feedback',()=>{
   const p={when:'今天',budget:0,area:'光谷',stars:['folk'],hidden:['paint','film']};
   assert.deepEqual(ids(E.list(p,all)),ids(E.list({},all)));
@@ -161,7 +179,17 @@ test('calendar protects property boundaries and Unicode',()=>{
 });
 test('overnight keeps one timed interval',()=>{
   const engine=make([event('overnight',{start:'2026-12-31T23:00',end:'2027-01-01T00:30'})]);
+  assert.equal(engine.list({},{q:'1月1日晚上'}).length,0);
+  assert.equal(engine.list({},{q:'12月31日晚上'}).length,1);
   const ics=engine.ics(engine.list({}));
   assert.match(ics,/DTSTART:20261231T150000Z\r\nDTEND:20261231T163000Z/);
+});
+test('outdoor is a constraint and a public tournament is searchable as a competition',()=>{
+  const catalog=make([event('park',{tags:['户外']}),event('room',{tags:['室内']}),
+    event('walk',{kind:'户外'}),event('game',{kind:'体育',tags:['羽毛球','运动','赛事']})]);
+  const find=q=>ids(catalog.list({},{q}));
+  assert.deepEqual(find('户外展览'),['park']);
+  assert.deepEqual(find('户外'),['park','walk']);
+  assert.deepEqual(find('羽毛球比赛'),['game']);
 });
 console.log('CityCue engine passed '+passed+' checks.');

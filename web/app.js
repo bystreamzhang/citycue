@@ -127,7 +127,8 @@ function render(){
   $('#updates').className='round'+(p.unread?' dot':'');
   $('#filters').innerHTML='<div class="chips scroll">'+btn('forYou','推荐','chip','',personal&&!filters.tag)+
     btn('recent','近七天','chip','',mode==='recent')+
-    ['免费','展览','演出','电影','市集','户外','夜游','美食','亲子'].filter(t=>topics.includes(t)).map(t=>btn('tag',t,'chip',t,filters.tag===t)).join('')+
+    btn('weekend','本周末','chip','',filters.when==='本周末')+
+    ['免费','展览','演出','电影','市集','户外','运动','阅读','手作','脱口秀','夜游','美食','亲子'].filter(t=>topics.includes(t)).map(t=>btn('tag',t,'chip',t,filters.tag===t)).join('')+
     (topics.includes('校园')?btn('campus','校园','chip','',mode==='campus'):'')+
     btn('archive','往期','chip','',mode==='archive')+'</div>'+btn('filter',ic('tune',16)+'筛选','filter','',filters.area!=='不限'||filters.when!=='不限'||filters.budget>=0);
   items=E.list(p,filters);
@@ -178,7 +179,7 @@ function opts(){return {budget:Number($('#budget').value),area:$('#area').value,
 function prefs(){
   draft={...p,interests:[...p.interests]};
   const learned=Object.entries(E.weights(p)).sort((a,b)=>b[1]-a[1]);
-  const first=['展览','摄影','电影','美食','演出','户外','市集','夜游','音乐','艺术','动漫','亲子','讲座','比赛','招聘'];
+  const first=['展览','摄影','电影','美食','演出','户外','运动','阅读','手作','脱口秀','市集','夜游','音乐','艺术','动漫','亲子','讲座','比赛','招聘'];
   const popular=[...new Set([...p.interests,...first.filter(t=>topics.includes(t))])];
   const chips=a=>a.map(t=>btn('interest',esc(t),'chip',t,draft.interests.includes(t))).join('');
   dialog('我的偏好','<p class="sub">兴趣影响排序，时间和预算用于筛选。</p>'+
@@ -275,6 +276,8 @@ document.addEventListener('click',async ev=>{
     case 'city':return dialog('选择城市','<p class="sub">各城偏好独立保存。</p><div class="chips">'+data.cities.map(x=>btn('switch',esc(x.name),'chip',x.id,c.id===x.id)).join('')+'</div>');
     case 'switch':close();return openCity(v);
     case 'tag':return go('all',{tag:filters.tag===v?'':v});
+    case 'weekend':return go('all',{q:filters.q,tag:filters.tag,area:filters.area,budget:filters.budget,
+      when:filters.when==='本周末'?'不限':'本周末'});
     case 'detail':return detail(+v);
     case 'more':limit+=9;return render();
     case 'love':{

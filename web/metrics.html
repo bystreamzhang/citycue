@@ -29,6 +29,10 @@ footer{padding:23px 0 40px;color:#58716a;font-size:.9rem}
 .code{font:13px/1.4 monospace;overflow-wrap:anywhere}
 .status{display:inline-block;color:var(--ink);background:#dfefe9;border-radius:20px;padding:4px 10px;font-size:.82rem}
 #traffic{margin:16px 0 0;font-variant-numeric:tabular-nums}
+#mix{margin-bottom:16px;font-variant-numeric:tabular-nums}
+#mix .bar h2{margin:0}.cityMix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px 32px}
+.cityMix article{min-width:0}.cityMix b{color:var(--ink)}.mixBar{height:10px;display:flex;gap:2px;overflow:hidden;border-radius:6px;margin:10px 0}
+.mixLabels{display:flex;gap:3px 12px;flex-wrap:wrap;font-size:.84rem}.mixLabels i{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:50%}
 #traffic h2{margin:0}#traffic p{margin-top:6px}
 .trafficBody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin:16px 0 0}
 .trafficTotals{display:flex;gap:12px 24px;justify-content:space-between;flex-wrap:wrap}
@@ -48,6 +52,10 @@ footer{padding:23px 0 40px;color:#58716a;font-size:.9rem}
 <div class="bar controls"><div><h1>内容更新看板</h1><p id="meta">北京时间</p></div>
 <div class="bar"><select id="scope" aria-label="筛选城市"></select><button id="export">导出记录</button></div></div>
 <div id="kpis" class="kpis"></div>
+<section id="mix" hidden>
+<div class="bar"><h2>未来 14 天 · 限时文娱</h2><p>同场馆同名项目合并计数，排除常设、校园和截止提醒</p></div>
+<div class="cityMix" id="mixRows"></div>
+</section>
 <div class="cols">
 <section><h2>内容覆盖</h2><p id="quality"></p><div id="bars"></div></section>
 <section><h2>运行成本</h2><div id="cost"></div><div id="compare"></div>
@@ -95,13 +103,27 @@ const percent=(x,n)=>n?Math.round(x/n*100)+'%':'—';
 const options=new Map();for(const r of rows)for(const [id,m] of Object.entries(r.cities))options.set(id,m.name);
 $('scope').innerHTML='<option value="">全部城市</option>'+[...options].map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('');
 const value=(r,key)=>$('scope').value?r.cities[$('scope').value]?.[key]:r.totals[key];
+function drawMix(run){
+  const colors={'展览':'#2c7368','演出':'#cd6b39','电影':'#3568ad','市集':'#c39527','户外':'#74a244','手作':'#7b55a3','运动':'#079ba8','阅读讲座':'#bc527c','休闲':'#667684'};
+  const cities=Object.entries(run.mix||{}).filter(([id])=>!$('scope').value||$('scope').value===id);
+  $('mix').hidden=!cities.length;
+  $('mixRows').innerHTML=cities.map(([id,{before,after}])=>{
+    const counts=Object.entries(after.topics).sort((a,b)=>b[1]-a[1]);
+    const grid=counts.map(([t,n])=>'<span style="background:'+colors[t]+';flex:'+n+'"></span>').join('');
+    const legend=counts.map(([t,n])=>'<span><i style="background:'+colors[t]+'"></i>'+esc(t)+' '+show(n)+'</span>').join('');
+    return '<article><div class="row"><b>'+esc(run.cities[id].name)+'　'+show(before.programs)+' → '+show(after.programs)+' 项</b>'+
+      '<span>'+counts.length+' 类 · 周末 '+show(after.weekend)+' · 免费 '+show(after.free)+'</span></div>'+
+      '<div aria-hidden="true" class="mixBar">'+grid+'</div><div class="mixLabels">'+legend+'</div></article>';
+  }).join('');
+}
 function draw(index=0){
   const r=rows[index];if(!r){$('meta').textContent='暂无运行记录';return}
+  drawMix(r);
   const v=k=>value(r,k), total=v('active');
   $('meta').textContent=stamp(r.finished_at)+' · 北京时间 · '+mode[r.scope]+' · '+label[r.status];
-  const ks=[['有效活动',show(total),'14 天内可参与 '+show(v('upcoming_14d'))+' 项'],['新增活动',show(v('added')),'修订 '+show(v('changed'))+' · 撤销 '+show(v('removed'))],['来源域名',show(v('hosts')),show(v('kinds'))+' 类活动'],['本次耗时',seconds(r.duration_s),'近 '+rows.length+' 批，失败 '+rows.filter(x=>x.status==='failed').length+' 批']];
+  const ks=[['有效条目',show(total),'14 天内有记录 '+show(v('upcoming_14d'))+' 项'],['新增条目',show(v('added')),'修订 '+show(v('changed'))+' · 撤销 '+show(v('removed'))],['来源域名',show(v('hosts')),show(v('kinds'))+' 类活动'],['本次耗时',seconds(r.duration_s),'近 '+rows.length+' 批，失败 '+rows.filter(x=>x.status==='failed').length+' 批']];
   $('kpis').innerHTML=ks.map(([key,n,desc])=>'<div class="panel"><h3>'+key+'</h3><b>'+n+'</b><p>'+desc+'</p></div>').join('');
-  $('quality').textContent='按本批有效活动计算 · 图源表示已取得原图链接';
+  $('quality').textContent='按有效条目计算，含不同场次、校园与常设项目';
   $('bars').innerHTML=[['近 7 天核实','fresh_7d'],['价格明确','priced'],['地理位置','geo'],['宣传图源','poster'],['公开口碑','reviews']].map(([key,k])=>
     '<div class="row"><span>'+key+'</span><b>'+show(v(k))+' / '+show(total)+' · '+percent(v(k),total)+'</b></div><meter aria-label="'+key+'" value="'+(v(k)||0)+'" max="'+(total||1)+'"></meter>').join('');
   $('cost').innerHTML='<div class="code">'+esc(r.id)+'</div>'+[['模型',esc(r.model||'—')],['总 token',show(r.total_tokens)],['输入 / 其中缓存 / 输出',[r.input_tokens,r.cached_tokens,r.output_tokens].map(show).join(' / ')],['等价估价',usd(r.estimated_usd)],['每千 token 新增',r.total_tokens&&v('added')!=null&&r.status!=='failed'?show(Math.round(100000*v('added')/r.total_tokens)/100):'—']].map(([k,t])=>'<div class="row"><span>'+k+'</span><b>'+t+'</b></div>').join('')+

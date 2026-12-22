@@ -15,7 +15,7 @@ import sys
 import catalog
 from catalog import update
 import ops
-from ops import brief
+from ops import brief, diversity
 
 ROOT = Path(__file__).resolve().parent
 REVIEW_SITES = {"www.bilibili.com","www.douyin.com","www.xiaohongshu.com","mp.weixin.qq.com",
@@ -23,9 +23,10 @@ REVIEW_SITES = {"www.bilibili.com","www.douyin.com","www.xiaohongshu.com","mp.we
 MEDIA = ("geo","poster","reviews")
 SEEDS = {
     "wuhan":["https://wh.bendibao.com/xiuxian/","https://www.library.hb.cn/hd/hdyg/ysyg/",
-             "https://wlj.wuhan.gov.cn/","https://sse.hust.edu.cn/index/xshd.htm"],
+             "https://wlj.wuhan.gov.cn/","https://whsqyg.hbqyg.cn/","https://sse.hust.edu.cn/index/xshd.htm"],
     "fuzhou":["https://www.fjsen.com/zhuanti/node_320202.htm","https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/",
-              "https://wlj.fuzhou.gov.cn/","https://www.showstart.com/event/list?cityCode=0&siteId=11757487"]
+              "https://wlj.fuzhou.gov.cn/","https://action.fjlib.net/action/web/publish.do?actionCmd=listSearch&offset=0",
+              "https://tyj.fuzhou.gov.cn/zwgk/gzdt/","https://www.showstart.com/event/list?cityCode=0&siteId=11757487"]
 }
 
 
@@ -52,11 +53,7 @@ def queue(root=None, at=None, limit=5):
             return [k for k in MEDIA if not e.get(k) and not (online and k == "geo")]
 
         # Pick different categories and source pages within each urgency band.
-        def topic(e):
-            if e["kind"] in ("讲座","招聘","比赛","活动") or "校园" in e["tags"]:
-                return "校园"
-            return e["kind"]
-
+        topic = diversity.topic
         kinds, urls = Counter(), Counter()
         def priority(e):
             start=datetime.fromisoformat(e["start"]).date()
@@ -74,9 +71,13 @@ def queue(root=None, at=None, limit=5):
             kinds[topic(e)]+=1
             urls[e["url"]]+=1
             todo.append([e["id"],e["title"],e["checked"],e["url"],gaps(e)])
-        # The index is bounded. Duplicate checks run again on the whole city.
+        # Include imminent events before long-running notices and permanent routes.
+        summary=diversity.profile(near,now)
+        near.sort(key=lambda e:(bool(e.get("permanent")),e["start"][:10]<day.isoformat(),
+                                e["start"],e["id"]))
         result["cities"][slug]={
             "sources":SEEDS.get(slug,[]),"next14":dict(Counter(e["kind"] for e in near)),
+            "mix":summary,"discover":diversity.explore(summary,day),"omitted":max(0,len(near)-65),
             "todo":todo,"known":[[e["id"],e["start"][:10],e["title"][:36]] for e in near[:65]],
             "hosts":catalog.parse((source/slug/"city.json").read_bytes())["hosts"]}
     return result

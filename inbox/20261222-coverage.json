@@ -1,0 +1,1744 @@
+{
+  "base": "2ee44a47e7bf764a",
+  "started_at": "2026-12-22T18:18:46.534+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "id": "wh-hr-badminton-2026",
+          "title": "好燃时刻 · 羽毛球晨练",
+          "kind": "休闲",
+          "start": "2026-01-01T07:00",
+          "end": "2026-12-31T12:00",
+          "daily": true,
+          "place": "好燃时刻智慧体育公园 · 团结大道 1060 号网羽馆",
+          "district": "洪山区",
+          "price": 10,
+          "tags": [
+            "羽毛球",
+            "运动",
+            "健身",
+            "早起",
+            "室内",
+            "学生",
+            "球类"
+          ],
+          "source": "洪山区文化和旅游局",
+          "note": "上午 7 点至 12 点有 10 元一人次的羽毛球晨练，学生也适用。地铁园林路站 E 口旁。",
+          "warning": "按人次计费，不含整片场地包场。先向场馆确认名额和预约方式。",
+          "checked": "2026-12-22",
+          "url": "https://www.hongshan.gov.cn/xxgk/jbxxgk/shgysy/wtdt/ggwhtyfw/202607/t20260729_2827029.shtml",
+          "geo": {
+            "lat": 30.6008,
+            "lon": 114.3749,
+            "label": "好燃时刻智慧体育公园",
+            "source": "https://www.amap.com/place/B0J36AEJPT",
+            "precision": "area"
+          }
+        },
+        {
+          "id": "wh-mixc-valley-snow-2026",
+          "title": "微醺山谷 · 晚间飘雪秀",
+          "kind": "休闲",
+          "start": "2026-11-15",
+          "end": "2026-12-31",
+          "place": "武昌万象城 B1 · 微醺山谷",
+          "district": "武昌区",
+          "closed": [
+            0,
+            1,
+            2
+          ],
+          "price": 0,
+          "tags": [
+            "人工飘雪",
+            "夜景",
+            "拍照",
+            "约会",
+            "免费",
+            "圣诞",
+            "亲子"
+          ],
+          "note": "周四至周日有四场人工飘雪，分别在 17:00、18:30、19:30 和 20:30 开始。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20251127/192344_3.shtm",
+          "extra": "https://feng.ifeng.com/c/8yiHxHezFmW",
+          "geo": {
+            "lat": 30.58727,
+            "lon": 114.32046,
+            "label": "武昌万象城",
+            "source": "https://mapcarta.com/W1315252651",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://x0.ifengimg.com/res/2026/42BDF2B759232BA3D03A8BF15804519113CCAFD4_size82_w348_h443.png",
+            "source": "https://feng.ifeng.com/c/8yiHxHezFmW",
+            "credit": "武昌万象城飘雪日历 · 凤凰网转载"
+          }
+        },
+        {
+          "id": "wh-united-jiang-2026",
+          "title": "蒋世国 · 美丽生活 2026",
+          "kind": "展览",
+          "start": "2026-12-12",
+          "end": "2027-06-12",
+          "place": "合美术馆 5、6、7 号展厅 · 野芷湖西路 16 号",
+          "district": "洪山区",
+          "closed": [
+            0
+          ],
+          "price": null,
+          "tags": [
+            "室内",
+            "水墨",
+            "当代艺术",
+            "美术馆",
+            "绘画",
+            "艺术",
+            "马湖"
+          ],
+          "source": "极目新闻 · 凤凰网",
+          "note": "从餐桌、人物和水果看蒋世国自 2007 年起的水墨创作。留意画里被放大的物件和层层叠出的银灰色。",
+          "warning": "常规周一闭馆，节假日安排和预约请查「合美术馆uam」公众号。",
+          "checked": "2026-12-22",
+          "url": "https://news.ifeng.com/c/8z0dOSsBroh",
+          "extra": "https://www.dangdaiyishu.com/app/9-view-113267.shtml",
+          "geo": {
+            "lat": 30.47279,
+            "lon": 114.31836,
+            "label": "合美术馆",
+            "source": "https://mapcarta.com/W1541140537",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://x0.ifengimg.com/res/2026/E54AB94A0D6521AFF8D2EFAE687BD32E1D649E94_size1166_w1080_h717.png",
+            "source": "https://news.ifeng.com/c/8z0dOSsBroh",
+            "credit": "极目新闻 · 蒋世国个展报道配图"
+          },
+          "reviews": [
+            {
+              "summary": "有观众提到美术馆在南湖附近，坐地铁就能到。",
+              "url": "https://you.ctrip.com/sight/wuhan145/69376375.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2023-07-17"
+            }
+          ]
+        },
+        {
+          "id": "wh-skp-noel-2026",
+          "title": "楚河边的享法市集 · 法式甜点与节日巡游",
+          "kind": "市集",
+          "start": "2026-12-19",
+          "end": "2026-12-27",
+          "place": "武汉 SKP · K 大道，沙湖大道 18 号",
+          "district": "武昌区",
+          "price": null,
+          "tags": [
+            "美食",
+            "甜点",
+            "奶酪",
+            "手信",
+            "约会",
+            "巡游",
+            "圣诞",
+            "楚河汉街"
+          ],
+          "source": "武汉旅游网",
+          "note": "沿楚河逛 20 个摊位，试试法式糕点、奶酪和特色食品。12 月 24、25 日有节日巡游。",
+          "warning": "巡游时间以商场当天公告为准。",
+          "checked": "2026-12-22",
+          "url": "https://www.wuhanlvyou.com/wan/7729.html",
+          "extra": "https://weibo.com/2/detail/5376313134155303",
+          "geo": {
+            "lat": 30.55889,
+            "lon": 114.33287,
+            "label": "武汉 SKP · K 大道附近",
+            "source": "https://mapcarta.com/W366087631",
+            "precision": "area"
+          }
+        },
+        {
+          "id": "wh-xiaoma-20261222",
+          "title": "笑嘛武汉 · 脱口秀开放麦",
+          "kind": "演出",
+          "start": "2026-12-22",
+          "end": "2026-12-24",
+          "place": "笑嘛武汉脱口秀剧场 · 武汉天地壹方南馆 5 楼",
+          "district": "江岸区",
+          "tags": [
+            "室内",
+            "脱口秀",
+            "喜剧",
+            "开放麦",
+            "夜场",
+            "小剧场"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/38226748/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.61178,
+            "lon": 114.30412,
+            "label": "武汉天地壹方购物中心",
+            "source": "https://mapcarta.com/W634674939",
+            "precision": "area"
+          },
+          "price": 9.9,
+          "note": "想花不到十元试试现场喜剧，可以从这场开放麦开始。首场 12 月 22 日 19:30，其他场次请在票务页选定。",
+          "warning": "开演前一小时开始换纸质票，未满 12 岁谢绝入场。",
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN017BDboJA9wSH24P4m_%21%214611686018427383646-2-item_pic.png",
+            "source": "https://huodong.com/event/detail/wipbov",
+            "credit": "大麦 · 活动网"
+          },
+          "extra": "https://huodong.com/event/detail/wipbov"
+        },
+        {
+          "source": "武汉本地宝 · 湖北省图书馆月历",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "source": "https://mapcarta.com/W341360115",
+            "precision": "venue"
+          },
+          "kind": "阅读",
+          "tags": [
+            "图书馆",
+            "阅读",
+            "读书会",
+            "室内",
+            "需预约",
+            "夜场"
+          ],
+          "place": "湖北省图书馆二楼新书区",
+          "url": "https://wh.bendibao.com/news/2026121/202087_4.shtm",
+          "warning": "提前一周开放报名。月历未列具体钟点，请查看省图当周预告。",
+          "id": "wh-read-cotton",
+          "title": "周三夜读 · 新疆棉花是如何生产的？",
+          "start": "2026-12-23",
+          "note": "湖北科学技术出版社编辑张波军带读《世界棉花看新疆》。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "wh-citylane-wanwu-2026",
+          "title": "万物一席 · 三拜万物艺术手作市集",
+          "kind": "市集",
+          "start": "2026-12-24",
+          "end": "2026-12-27",
+          "place": "武汉远洋里一期 7 栋 1 楼 · 三拜万物",
+          "district": "汉阳区",
+          "price": 3.9,
+          "from_price": true,
+          "tags": [
+            "手作",
+            "陶艺",
+            "漆艺",
+            "织物",
+            "香氛",
+            "咖啡",
+            "非遗",
+            "室内",
+            "约会"
+          ],
+          "source": "活动网 · 大麦票务信息",
+          "note": "30 多个独立品牌带来陶器、漆作、染织、首饰和香氛，还能逛手冲咖啡摊。",
+          "warning": "儿童也需购票。大麦购票请打开票夹扫码，截图无效。入场时间以现场安排为准。",
+          "checked": "2026-12-22",
+          "url": "https://huodong.com/event/detail/cqcaxo",
+          "extra": "https://huodong.com/event/detail/eabfif",
+          "geo": {
+            "lat": 30.54879,
+            "lon": 114.25796,
+            "label": "武汉远洋里",
+            "source": "https://mapcarta.com/zh/W1482607679",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01Lu6rsd6ZdMI0rcv4_!!4611686018427383646-2-item_pic.png",
+            "source": "https://huodong.com/event/detail/cqcaxo",
+            "credit": "三拜万物市集宣传图 · 活动网转载自大麦"
+          }
+        },
+        {
+          "id": "wh-polar-snow-2026",
+          "title": "极地海洋度假区 · 冰雪嘉年华与企鹅巡游",
+          "kind": "休闲",
+          "start": "2026-12-25",
+          "end": "2026-12-30",
+          "place": "海合安武汉极地海洋度假区 · 冰雪嘉年华区",
+          "district": "东西湖区",
+          "price": 59,
+          "from_price": true,
+          "tags": [
+            "玩雪",
+            "亲子",
+            "企鹅",
+            "动物",
+            "学生优惠",
+            "冰雪",
+            "滑梯",
+            "巡游"
+          ],
+          "note": "12 月 25 日 14:30 有企鹅巡游。25–30 日入园后玩雪区免加票。大学生夜场 59 元、日场 89 元，普通夜场 99 元。",
+          "warning": "59 元仅限大学生夜场，不能赶下午巡游。须自备或购买防滑鞋套，除滑梯外的雪具另租。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
+          "extra": "https://www.thepaper.cn/newsDetail_forward_34740446",
+          "geo": {
+            "lat": 30.6667,
+            "lon": 114.2734,
+            "label": "极地海洋度假区 · 企鹅馆附近",
+            "source": "https://www.amap.com/place/B0FFFZX4SQ",
+            "precision": "area"
+          },
+          "reviews": [
+            {
+              "summary": "有家长带孩子第二次来，觉得节目比上次丰富，也提醒节日里游客多。",
+              "url": "https://you.ctrip.com/sight/wuhan145/136262.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2026-08-25"
+            }
+          ]
+        },
+        {
+          "id": "wh-dough-1226",
+          "title": "巧手塑冬食 · 武汉面塑研学",
+          "kind": "手作",
+          "tags": [
+            "手作",
+            "非遗",
+            "免费",
+            "室内",
+            "江岸",
+            "需预约"
+          ],
+          "price": 0,
+          "place": "武汉市群众艺术馆 · 合作路 15 号三楼民俗展厅",
+          "district": "江岸区",
+          "start": "2026-12-26T09:30",
+          "end": "2026-12-26T11:30",
+          "note": "跟着非遗传承人学揉、搓、点彩，做一件面塑汤圆。活动已延期到 26 日，限 25 人。",
+          "warning": "12 月 25 日 17 点前扫码报名，报满即止。每人单独报名。",
+          "geo": {
+            "lat": 30.58767,
+            "lon": 114.29395,
+            "label": "合作路一带 · 群艺馆在詹天佑故居西南约 120 米",
+            "source": "https://mapcarta.com/zh/W1314323879",
+            "precision": "area"
+          },
+          "source": "武汉市群众艺术馆 · 延期通知",
+          "url": "https://whsqyg.hbqyg.cn/engine2/d/1077716/1329728/0/296763068.html?p=207608&t=3911541&v=20260407",
+          "checked": "2026-12-22"
+        },
+        {
+          "source": "武汉本地宝 · 湖北省图书馆月历",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "source": "https://mapcarta.com/W341360115",
+            "precision": "venue"
+          },
+          "id": "wh-woodwinds-1226",
+          "title": "长江讲坛 · 五种乐器一台戏",
+          "kind": "讲座",
+          "tags": [
+            "音乐",
+            "讲座",
+            "古典",
+            "图书馆",
+            "室内",
+            "需预约"
+          ],
+          "place": "湖北省图书馆长江报告厅",
+          "url": "https://wh.bendibao.com/news/2026121/202087_2.shtm",
+          "start": "2026-12-26T09:30",
+          "note": "武汉音乐学院曹艺带读者认识木管五重奏。",
+          "warning": "请从省图或长江讲坛当周预告预约，提前 15 分钟入场。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "wh-ranye-20261226",
+          "title": "武汉方言悬疑喜剧《你慌么事嘛！》",
+          "kind": "演出",
+          "start": "2026-12-26T19:30",
+          "place": "然也剧场 · 武汉绿地新田 360 广场 2 楼",
+          "district": "武昌区",
+          "tags": [
+            "室内",
+            "夜场",
+            "喜剧",
+            "戏剧",
+            "悬疑",
+            "小剧场",
+            "武汉话",
+            "方言"
+          ],
+          "source": "大麦 · 活动网",
+          "url": "https://huodong.com/event/detail/ipyutw",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.5858,
+            "lon": 114.31733,
+            "label": "武汉绿地中心片区",
+            "source": "https://mapcarta.com/W533413541",
+            "precision": "area"
+          },
+          "price": 9.9,
+          "from_price": true,
+          "note": "留学生在北海道当翻译，偏偏遇上武汉老乡。一句认罪被翻成否认，审讯就此乱了套。全剧约 90 分钟。",
+          "warning": "票档 9.9 至 199 元，请核对所选场次价格。",
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01sVNS3yXVMwL2391g_%21%214611686018427383646-2-item_pic.png",
+            "source": "https://huodong.com/event/detail/ipyutw",
+            "credit": "大麦 · 活动网"
+          }
+        },
+        {
+          "id": "wh-junior-ski-2026",
+          "title": "第四届全国青少年滑雪巡回赛 · 武汉站",
+          "kind": "比赛",
+          "start": "2026-12-27",
+          "place": "湖北文旅 · 武汉冰雪中心，四新中路附近",
+          "district": "汉阳区",
+          "price": null,
+          "tags": [
+            "滑雪",
+            "运动",
+            "赛事",
+            "单板",
+            "高山滑雪",
+            "亲子",
+            "青少年",
+            "室内"
+          ],
+          "source": "武汉市人民政府 · 城市日历",
+          "note": "单板与高山滑雪大回转各按两轮总成绩排名，各组前三名可获得全国总决赛资格。",
+          "warning": "比赛日为 12 月 27 日。报名条件、名额和现场观赛安排请向赛事方确认。",
+          "checked": "2026-12-22",
+          "url": "https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/t20261218_2896739.shtml",
+          "extra": "https://jtj.wuhan.gov.cn/jtzx/zwdt/202501/t20250122_2524039.shtml",
+          "geo": {
+            "lat": 30.52155,
+            "lon": 114.20012,
+            "label": "武汉冰雪中心 · 四新中路站附近",
+            "source": "https://mapcarta.com/zh/N13797871300",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/W020261218550396441837.jpg",
+            "source": "https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/t20261218_2896739.shtml",
+            "credit": "武汉市政府门户 · 大众冰雪季赛事配图"
+          },
+          "reviews": [
+            {
+              "summary": "有初学者觉得雪道坡度适中，场馆有储物柜，四小时足够慢慢练习。",
+              "url": "https://you.ctrip.com/sight/wuhan145/148464408.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2026-05-31"
+            }
+          ]
+        },
+        {
+          "source": "武汉本地宝 · 湖北省图书馆月历",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "source": "https://mapcarta.com/W341360115",
+            "precision": "venue"
+          },
+          "id": "wh-lab-balance",
+          "title": "童趣玩科学 · 天平秤",
+          "kind": "休闲",
+          "tags": [
+            "亲子",
+            "科普",
+            "图书馆",
+            "室内",
+            "需预约"
+          ],
+          "place": "湖北省图书馆少儿报告厅",
+          "url": "https://wh.bendibao.com/news/2026121/202087.shtm",
+          "start": "2026-12-27T14:30",
+          "end": "2026-12-27T15:30",
+          "note": "面向 6 至 12 岁儿童的科学体验，限 30 人。",
+          "warning": "提前 3 天通过省图公众号报名，前一天 17 点截止，额满即止。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "wh-show-315484",
+          "title": "许钧「我“爱”世界」巡演 · 武汉站",
+          "kind": "演出",
+          "start": "2026-12-27T20:00",
+          "end": "2026-12-27T22:00",
+          "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
+          "district": "江岸区",
+          "tags": [
+            "室内",
+            "夜场",
+            "Livehouse",
+            "音乐",
+            "流行",
+            "巡演",
+            "学生票"
+          ],
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/315484",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.58801,
+            "lon": 114.28166,
+            "label": "循礼门站片区 · 通城印巷",
+            "source": "https://mapcarta.com/N1703084243",
+            "precision": "area"
+          },
+          "price": 139,
+          "from_price": true,
+          "note": "许钧首张录音室专辑发行十周年巡演。在校学生票 139 元，普通预售 169 元，全价 199 元。",
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1110/11/30/1edce5311f9345efac53010746181b10_1200_1600_1579874.0x0.jpg",
+            "source": "https://huodong.com/event/detail/ydepma",
+            "credit": "秀动网 · 活动网"
+          },
+          "extra": "https://huodong.com/event/detail/ydepma"
+        },
+        {
+          "source": "武汉本地宝 · 湖北省图书馆月历",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "source": "https://mapcarta.com/W341360115",
+            "precision": "venue"
+          },
+          "kind": "阅读",
+          "tags": [
+            "图书馆",
+            "阅读",
+            "读书会",
+            "室内",
+            "需预约",
+            "夜场"
+          ],
+          "place": "湖北省图书馆二楼新书区",
+          "url": "https://wh.bendibao.com/news/2026121/202087_4.shtm",
+          "warning": "提前一周开放报名。月历未列具体钟点，请查看省图当周预告。",
+          "id": "wh-read-fox",
+          "title": "周三夜读 · 《狐狸，半蹲半走》",
+          "start": "2026-12-30",
+          "note": "和长江文艺出版社编辑任诗盈共读文学作品。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "wh-jk-wanda-plush-2027",
+          "title": "经开万达 · 毛绒绒怪可爱市集",
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "place": "武汉经开万达广场 · 6 号门服务台旁",
+          "district": "武汉经开区",
+          "price": null,
+          "tags": [
+            "毛绒玩具",
+            "亲子",
+            "拍照",
+            "室内",
+            "元旦",
+            "跨年",
+            "周末"
+          ],
+          "note": "先逛毛绒主题摊位。1 月 1 日下午可去大中庭看拉丁舞，1 月 3 日下午有少儿钢琴汇演。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202362.shtm",
+          "geo": {
+            "lat": 30.50916,
+            "lon": 114.16826,
+            "label": "武汉经开万达广场",
+            "source": "https://mapcarta.com/W178239885",
+            "precision": "venue"
+          }
+        },
+        {
+          "id": "wh-mulan-flower-night-2026",
+          "title": "木兰花乡 · 不夜城亮灯首夜与草坪倒数",
+          "kind": "户外",
+          "start": "2026-12-31",
+          "place": "木兰花乡景区 · 游客中心广场至阳光大草坪",
+          "district": "黄陂区",
+          "price": null,
+          "tags": [
+            "花灯",
+            "非遗",
+            "夜游",
+            "跨年",
+            "拍照",
+            "亲子",
+            "户外",
+            "倒计时"
+          ],
+          "note": "先看游客中心广场的巨型花灯，再沿 2 公里游线逛四季灯景。跨年倒数在阳光大草坪主舞台。",
+          "warning": "这是木兰花乡。仅列 12 月 31 日首夜，后续亮灯时间和票价请查景区公告。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202349.shtm",
+          "geo": {
+            "lat": 31.2421,
+            "lon": 114.3786,
+            "label": "木兰花乡景区",
+            "source": "https://www.amap.com/place/B0FFHFJA6N",
+            "precision": "area"
+          },
+          "reviews": [
+            {
+              "summary": "有游客带父母逛过夜场，家人喜欢古街上的灯笼和演出，走起来也不累。",
+              "url": "https://you.ctrip.com/sight/wuhan145/2019050.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2026-03-01"
+            }
+          ]
+        },
+        {
+          "id": "wh-wushang-lion-2026",
+          "title": "武商 MALL · 自贡醒狮花灯点亮夜",
+          "kind": "户外",
+          "start": "2026-12-31T20:00",
+          "end": "2027-01-01T00:15",
+          "place": "武商 MALL · 解放大道正门广场",
+          "district": "江汉区",
+          "price": null,
+          "tags": [
+            "花灯",
+            "非遗",
+            "夜景",
+            "倒计时",
+            "跨年",
+            "元旦",
+            "拍照",
+            "户外"
+          ],
+          "note": "看近十米高的醒狮花灯点亮，现场还有舞蹈、泡泡雨和零点倒数。",
+          "warning": "微信小程序报名截至 12 月 29 日。先查看活动页的预约说明。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202359.shtm",
+          "geo": {
+            "lat": 30.58223,
+            "lon": 114.26539,
+            "label": "武商 MALL · 武广附近",
+            "source": "https://mapcarta.com/W953425519",
+            "precision": "area"
+          }
+        },
+        {
+          "id": "wh-dune-movie-2026",
+          "title": "《沙丘 3》跨年场 · 沙漏归零",
+          "kind": "休闲",
+          "start": "2026-12-31T21:19",
+          "place": "武商梦时代 B 区 6–7 楼 · 摩尔影城",
+          "district": "武昌区",
+          "price": null,
+          "tags": [
+            "电影",
+            "科幻",
+            "影院",
+            "观影",
+            "跨年",
+            "室内",
+            "约会"
+          ],
+          "note": "21:19 开场，片尾有跨年彩蛋。购票观众可现场领取该场专属纪念品。",
+          "warning": "请在影院核对票价、影厅和场次。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202361.shtm",
+          "geo": {
+            "lat": 30.5311,
+            "lon": 114.33533,
+            "label": "武商梦时代",
+            "source": "https://mapcarta.com/W1095083864",
+            "precision": "venue"
+          }
+        },
+        {
+          "id": "wh-eastlake-newyear-run",
+          "title": "东湖群山迎新跑 · 8 公里山野挑战",
+          "kind": "运动",
+          "tags": [
+            "户外",
+            "运动",
+            "跑步",
+            "亲子",
+            "东湖",
+            "元旦",
+            "需预约"
+          ],
+          "district": "洪山区",
+          "price": 128,
+          "from_price": true,
+          "start": "2027-01-01T08:00",
+          "end": "2027-01-01T11:00",
+          "place": "鲁磨路七山步道起点牌坊",
+          "source": "武汉脚度体育",
+          "url": "https://dcpt.360jlb.cn/event?id=913143&mid=20637",
+          "poster": {
+            "url": "https://img.saihuitong.com/2560/img/174959/sht/1a24678b701da99.jpg-cw300h200",
+            "source": "https://dcpt.360jlb.cn/event?id=913143&mid=20637",
+            "credit": "脚度体育 · 赛事配图"
+          },
+          "note": "体验组和亲子组同走 8 公里山路，累计爬升 245 米。个人 128 元，亲子组 256 元起。",
+          "warning": "12 月 25 日截止，额满提前结束。检录 7:00 至 7:40。请先看年龄和参赛条件，集合以主办方路线图为准。",
+          "geo": {
+            "lat": 30.52083,
+            "lon": 114.41235,
+            "label": "喻家山赛道区域 · 非检录点",
+            "source": "https://mapcarta.com/N9366842949",
+            "precision": "area"
+          },
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "wh-firefly-sp-2027",
+          "title": "萤火虫动漫游戏嘉年华 SP · 武汉站",
+          "kind": "展览",
+          "start": "2027-01-01T09:00",
+          "end": "2027-01-03T17:00",
+          "daily": true,
+          "place": "武汉国际博览中心 B2、B3 馆 · 鹦鹉大道 619 号",
+          "district": "汉阳区",
+          "price": 65,
+          "from_price": true,
+          "tags": [
+            "漫展",
+            "动漫",
+            "游戏",
+            "二次元",
+            "泡泡堂",
+            "元旦",
+            "室内",
+            "周边"
+          ],
+          "note": "B2 馆 A12 可找《泡泡堂》展位。早鸟票 65 元、普通票 80 元，哔哩哔哩会员购售票。每天 16:00 停止检票。",
+          "warning": "现场不售票，实名购票后带有效证件原件入场。12 月 25 日零点起不再受理退票。",
+          "source": "武汉本地宝",
+          "checked": "2026-12-22",
+          "url": "https://wh.bendibao.com/xiuxian/20261218/202334.shtm",
+          "extra": "https://www.sina.cn/news/detail/5362391468476568.html",
+          "geo": {
+            "lat": 30.51315,
+            "lon": 114.23714,
+            "label": "武汉国际博览中心 · 国博中心北站附近",
+            "source": "https://mapcarta.com/N4973755692",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/FOeuFNbujvcihas.jpg",
+            "source": "https://news.17173.com/content/12122026/200449495.shtml",
+            "credit": "《泡泡堂》参展宣传图 · 17173 转载"
+          }
+        },
+        {
+          "id": "wh-show-317595",
+          "title": "与时间漫游聚会 Vol.2 · No Stage 元旦特别场",
+          "kind": "演出",
+          "start": "2027-01-01T20:00",
+          "end": "2027-01-01T22:00",
+          "place": "武汉 VOX LIVEHOUSE · 光谷步行街意大利风情街 5 号楼负一层",
+          "district": "洪山区",
+          "tags": [
+            "光谷",
+            "室内",
+            "夜场",
+            "Livehouse",
+            "音乐",
+            "独立音乐",
+            "乐队",
+            "实验",
+            "电子",
+            "摇滚",
+            "元旦"
+          ],
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/317595",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.5041,
+            "lon": 114.402,
+            "label": "光谷步行街 · VOX 现场",
+            "source": "https://www.amap.com/place/B0FFI10YNT",
+            "precision": "area"
+          },
+          "price": 58,
+          "from_price": true,
+          "note": "日暮晴川、大象皇后和色普龍同台，从电子到实验摇滚。单人预售 58 元，双人预售 99 元。",
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1203/12/30/70842b4923b39b401700ea9e196cc35c_1192_1684_2240339.0x0.png",
+            "source": "https://huodong.com/event/detail/opsyhx",
+            "credit": "秀动网 · 活动网"
+          },
+          "reviews": [
+            {
+              "url": "https://you.ctrip.com/food/wuhan145/133552388-dianping.html",
+              "platform": "携程 · 观众点评",
+              "date": "2026-05-30",
+              "summary": "有观众喜欢这里的灯光和鼓点配合，也提醒低音很强，现场不太适合聊天。",
+              "period": "venue"
+            }
+          ],
+          "extra": "https://huodong.com/event/detail/opsyhx"
+        },
+        {
+          "id": "wh-eden-improv-20270102",
+          "title": "一点即兴 × 饭粒即兴 · 武汉专场",
+          "kind": "演出",
+          "start": "2027-01-02T19:30",
+          "end": "2027-01-02T21:00",
+          "place": "琴台大剧院 · 多功能厅",
+          "district": "汉阳区",
+          "tags": [
+            "室内",
+            "夜场",
+            "喜剧",
+            "即兴喜剧",
+            "互动",
+            "戏剧",
+            "元旦"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/38232265/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.56343,
+            "lon": 114.25412,
+            "label": "琴台大剧院",
+            "source": "https://mapcarta.com/W238806973",
+            "precision": "venue"
+          },
+          "price": 128,
+          "note": "观众给出关键词，演员当场把它编成故事。全程约 90 分钟。",
+          "warning": "未满 16 岁谢绝入场。",
+          "poster": {
+            "url": "https://img2.doubanio.com/view/page_note/large/public/p156916313-1.jpg",
+            "source": "https://www.douban.com/event/38232265/",
+            "credit": "猫眼演出 · 豆瓣同城"
+          },
+          "reviews": [
+            {
+              "url": "https://you.ctrip.com/sight/wuhan145/1493468.html",
+              "platform": "携程 · 观众点评",
+              "date": "2023-06-19",
+              "summary": "一位观众喜欢剧院临月湖的环境，和古琴台隔湖相望。",
+              "period": "venue"
+            }
+          ],
+          "extra": "https://huodong.com/event/detail/pdrjhs"
+        },
+        {
+          "id": "wh-show-317722",
+          "title": "光年 ACG Live Vol.3 · 术力口专场",
+          "kind": "演出",
+          "start": "2027-01-03T14:30",
+          "end": "2027-01-03T18:40",
+          "place": "武汉 VOX LIVEHOUSE · 光谷步行街意大利风情街 5 号楼负一层",
+          "district": "洪山区",
+          "tags": [
+            "光谷",
+            "室内",
+            "Livehouse",
+            "音乐",
+            "乐队",
+            "动漫",
+            "ACG",
+            "Vocaloid",
+            "二次元",
+            "元旦"
+          ],
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/317722",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.5041,
+            "lon": 114.402,
+            "label": "光谷步行街 · VOX 现场",
+            "source": "https://www.amap.com/place/B0FFI10YNT",
+            "precision": "area"
+          },
+          "price": 68,
+          "from_price": true,
+          "note": "坏结局协议、行星、山風等演绎虚拟歌手作品，曲目包括《权御天下》和《心做し》。预售单人 68 元、双人 118 元。",
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1204/11/00/73c7d30187dd3e072f907d09f6a64e06_1200_1600_2148552.0x0.png",
+            "source": "https://huodong.com/event/detail/jbxvtg",
+            "credit": "秀动网 · 活动网"
+          },
+          "reviews": [
+            {
+              "url": "https://you.ctrip.com/food/wuhan145/133552388-dianping.html",
+              "platform": "携程 · 观众点评",
+              "date": "2026-06-04",
+              "summary": "有观众说上次在场边找到了休息座位，不过人多时空位很快就没了。",
+              "period": "venue"
+            }
+          ],
+          "extra": "https://huodong.com/event/detail/jbxvtg"
+        }
+      ]
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "id": "fz-yantai-art-20260925",
+          "title": "烟台山城市艺术季 · 街巷里的装置展",
+          "kind": "展览",
+          "start": "2026-09-25",
+          "end": "2026-12-30",
+          "district": "仓山区",
+          "place": "烟台山商业漫步街区",
+          "tags": [
+            "公共艺术",
+            "摄影",
+            "户外",
+            "建筑",
+            "散步",
+            "约会"
+          ],
+          "price": null,
+          "source": "福州城事 · 12 月文旅生活指南",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "checked": "2026-12-22",
+          "note": "中央美院毕业生和本地艺术家把装置作品放进广场与街巷。逛老建筑时可以沿路找作品。",
+          "warning": "驻店活动和街头演出另有安排，请看现场公告。",
+          "geo": {
+            "lat": 26.04768,
+            "lon": 119.30741,
+            "label": "烟台山商业漫步街区",
+            "source": "https://mapcarta.com/W1180695468",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/ff02aab6ed2a546538243c83c6c0ff08e.png?288x242=",
+            "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+            "credit": "福州城事 · 12 月文旅生活指南"
+          }
+        },
+        {
+          "id": "fz-julin-orange-20261114",
+          "title": "闽清桔林乡 · 柑橘采摘旅游季",
+          "kind": "户外",
+          "start": "2026-11-14",
+          "end": "2027-01-17",
+          "district": "闽清县",
+          "place": "桔林乡柑橘种植基地",
+          "tags": [
+            "采摘",
+            "郊游",
+            "乡村",
+            "亲子",
+            "美食"
+          ],
+          "price": null,
+          "source": "闽清县人民政府",
+          "url": "https://www.fzmq.gov.cn/xjwz/zwgk/gzdt/202611/t20261120_5395516.htm",
+          "checked": "2026-12-22",
+          "note": "进果园亲手剪下成熟蜜橘。想在山里多住一晚，也有搭配山野簸箕宴的两天一夜套餐。",
+          "extra": "https://www.52hrtt.com/df/n/w/info/F1794453959199",
+          "warning": "地图标注桔林乡。出发前请向果园确认采摘地点、可采品种和计价方式。",
+          "geo": {
+            "lat": 26.40016,
+            "lon": 118.77184,
+            "label": "闽清县桔林乡 · 果园分布区域",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A1%94%E6%9E%97%E4%B9%A1",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202611/19/gfb046acb163147b3b0f3378ae3db886d.jpeg?1080x607=",
+            "source": "https://www.52hrtt.com/df/n/w/info/F1794453959199",
+            "credit": "新闽清 · 华人头条"
+          }
+        },
+        {
+          "id": "fz-citylib-tea-20261201",
+          "title": "一叶通天下 · 茶的贸易与文化交流书展",
+          "kind": "展览",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "district": "台江区",
+          "place": "福州市图书馆 · 八楼西侧",
+          "tags": [
+            "图书馆",
+            "阅读",
+            "茶文化",
+            "历史",
+            "室内",
+            "免费"
+          ],
+          "price": 0,
+          "source": "福州城事 · 12 月文旅生活指南",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "checked": "2026-12-22",
+          "note": "从闽茶出海读到茶马古道，再看欧洲人如何买茶。展区按茶叶贸易与文化交流选书。",
+          "extra": "https://wlt.fujian.gov.cn/hdjl/wdxd/202308/t20230824_6234665.htm",
+          "geo": {
+            "lat": 26.06001,
+            "lon": 119.27858,
+            "label": "福州市图书馆",
+            "source": "https://mapcarta.com/W1103182612",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/f4c68539e27944945ab534b1effeef3f9.png?288x242=",
+            "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+            "credit": "福州城事 · 12 月文旅生活指南"
+          }
+        },
+        {
+          "id": "fz-wenmiao-art-20261212",
+          "title": "闽都寻脉 · 福州文庙书画展与兰草雅集",
+          "kind": "展览",
+          "start": "2026-12-12",
+          "end": "2027-01-10",
+          "district": "鼓楼区",
+          "place": "福州文庙 · 圣庙路 10 号",
+          "tags": [
+            "书画",
+            "历史",
+            "园林",
+            "赏花",
+            "古建",
+            "摄影",
+            "免费"
+          ],
+          "price": 0,
+          "source": "福建政协 · 华人头条",
+          "url": "https://www.52hrtt.com/global/n/w/info/G1796865018066",
+          "checked": "2026-12-22",
+          "note": "120 件书画从人物、诗文和古迹讲福州。走出展厅，沿泮池、泮桥和回廊还能赏兰。书画展至 1 月 10 日，兰草雅集延续至 1 月 12 日。",
+          "extra": "https://fz.bendibao.com/jingdian/fuzhouwenmiao/",
+          "warning": "文庙免费入场。开幕日市集和同期文史资料展已结束。",
+          "reviews": [
+            {
+              "summary": "有观众说，在文庙里看画中的先贤与古厝，再翻阅地方史料，福州的历史变得更具体了。",
+              "platform": "福建政协 · 观众访谈",
+              "url": "https://www.52hrtt.com/global/n/w/info/G1796865018066",
+              "date": "2026-12-13",
+              "period": "current"
+            }
+          ],
+          "geo": {
+            "lat": 26.08152,
+            "lon": 119.29721,
+            "label": "福州文庙",
+            "source": "https://mapcarta.com/W585149803",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/13/g0a0fa777c9ae41fa8a17c5254a5c6481.jpeg?1080x719=",
+            "source": "https://www.52hrtt.com/global/n/w/info/G1796865018066",
+            "credit": "福建政协 · 华人头条"
+          }
+        },
+        {
+          "id": "fz-fjlib-21801",
+          "title": "史前霸主 · 中国本土恐龙主题展",
+          "kind": "展览",
+          "start": "2026-12-16",
+          "end": "2026-12-31",
+          "district": "鼓楼区",
+          "place": "福建省图书馆 · 一楼文化长廊",
+          "tags": [
+            "科普",
+            "恐龙",
+            "亲子",
+            "室内",
+            "图书馆",
+            "免费"
+          ],
+          "price": 0,
+          "source": "福建省图书馆",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21801",
+          "checked": "2026-12-22",
+          "note": "从国内出土的恐龙化石资料中，找一找恐龙向鸟类演化的线索。无需网上报名。",
+          "extra": "https://www.fjlib.net/fw/rgzn/kfsj/",
+          "warning": "省图通常周四闭馆。展期末日恰逢周四，建议在 12 月 30 日前参观。",
+          "closed": [
+            3
+          ],
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "source": "https://mapcarta.com/zh/W1588226915",
+            "precision": "venue"
+          }
+        },
+        {
+          "id": "fz-table-tennis-20261216",
+          "title": "全国乒乓球锦标赛 · 团体与单打",
+          "kind": "体育",
+          "start": "2026-12-16",
+          "end": "2026-12-23",
+          "district": "仓山区",
+          "place": "福州海峡奥林匹克体育中心 · 综合馆",
+          "tags": [
+            "乒乓球",
+            "赛事",
+            "运动",
+            "室内"
+          ],
+          "price": null,
+          "source": "福州市体育局",
+          "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261211_5402761.htm",
+          "checked": "2026-12-22",
+          "note": "12 月 23 日晚看单打决赛，男单 18:00 开始，女单 20:00 开始。两场决赛后各有颁奖仪式。",
+          "extra": "https://fz.bendibao.com/xiuxian/20261210/81660.shtm",
+          "warning": "实名购票，入场须核验本人有效身份证件和电子票。",
+          "geo": {
+            "lat": 26.01831,
+            "lon": 119.27968,
+            "label": "福州海峡奥林匹克体育中心",
+            "source": "https://mapcarta.com/zh/N7793547704",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/W020261211391208861538.png",
+            "source": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261211_5402761.htm",
+            "credit": "福州市体育局"
+          }
+        },
+        {
+          "id": "fz-fuqing-photo-20261217",
+          "title": "第三十届福建省摄影展 · 福清站",
+          "kind": "展览",
+          "start": "2026-12-17",
+          "end": "2027-01-17",
+          "district": "福清市",
+          "place": "福清市美术馆 · 清荣大道 166 号文化艺术中心内",
+          "tags": [
+            "摄影",
+            "艺术",
+            "美术馆",
+            "室内"
+          ],
+          "price": null,
+          "source": "来福清 享清福 · 华人头条",
+          "url": "https://www.52hrtt.com/ph/n/w/info/G1797383431480",
+          "checked": "2026-12-22",
+          "note": "241 件入选作品记录福建的街巷、村落和侨乡。除了纪实和艺术摄影，还有创意、商业影像与短视频。",
+          "extra": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/wlml/202112/t20211210_4266827.htm",
+          "warning": "这站在福清市。福州城区巡展日期待公布。",
+          "geo": {
+            "lat": 25.72842,
+            "lon": 119.34883,
+            "label": "福清市文化艺术中心",
+            "source": "https://mapcarta.com/W754389395",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/19/f2197accaaace4d89ad435423e36b013d.png?1080x920=",
+            "source": "https://www.52hrtt.com/ph/n/w/info/G1797383431480",
+            "credit": "来福清 享清福 · 华人头条"
+          }
+        },
+        {
+          "id": "fz-yongtai-spa-20261218",
+          "title": "福州温泉旅游节 · 温泉体验券活动",
+          "kind": "活动",
+          "start": "2026-12-18",
+          "end": "2027-01-17",
+          "district": "永泰县",
+          "place": "福州御温泉 · 岭路乡潭后村转头山 1 号",
+          "tags": [
+            "温泉",
+            "休闲",
+            "郊游",
+            "约会",
+            "亲子"
+          ],
+          "price": null,
+          "source": "福州市文化和旅游局",
+          "url": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202612/t20261219_5405626.htm",
+          "checked": "2026-12-22",
+          "note": "本届旅游节已在永泰开幕。活动期间可在「遇见福州」公众号参加温泉知识问答，有机会获得体验券。",
+          "extra": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "warning": "地图仅标开幕地所在乡。请在线参加问答，使用前核实券种、有效期和适用场所。",
+          "reviews": [
+            {
+              "summary": "一位住客喜欢山景，也提醒大家，她当次入住时室外双层泳池另收费，温泉区当天二次入场也要补票。",
+              "platform": "携程 · 游客点评",
+              "url": "https://you.ctrip.com/sight/yongtai2665/136014052.html",
+              "date": "2026-10-03",
+              "period": "venue"
+            }
+          ],
+          "geo": {
+            "lat": 25.81995,
+            "lon": 118.93396,
+            "label": "岭路乡",
+            "source": "https://mapcarta.com/16187668",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202612/W020261219838682219067.jpg",
+            "source": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202612/t20261219_5405626.htm",
+            "credit": "福州市文化和旅游局"
+          }
+        },
+        {
+          "id": "fz-fulishe-improv-20261223",
+          "title": "福立社 · 即兴开放麦",
+          "kind": "演出",
+          "start": "2026-12-23T19:30",
+          "place": "福立社喜剧 · 万象九宜城 5 楼 425 号",
+          "district": "台江区",
+          "tags": [
+            "室内",
+            "夜场",
+            "喜剧",
+            "即兴喜剧",
+            "小剧场",
+            "开放麦"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/37923047/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.06754,
+            "lon": 119.28583,
+            "label": "万象九宜城",
+            "source": "https://mapcarta.com/W277986893",
+            "precision": "venue"
+          },
+          "price": 19.9,
+          "note": "工作日下课后，花 19.9 元看一场约 90 分钟的即兴喜剧。",
+          "warning": "仅限年满 18 岁的观众，现场不允许带入饮食。",
+          "poster": {
+            "url": "https://img2.doubanio.com/view/page_note/large/public/p157003816-1.jpg",
+            "source": "https://www.douban.com/event/37923047/",
+            "credit": "猫眼演出 · 豆瓣同城"
+          }
+        },
+        {
+          "id": "fz-fulishe-qiyu-20261224",
+          "title": "福立社 · 平安夜即兴喜剧《奇遇》",
+          "kind": "演出",
+          "start": "2026-12-24T19:30",
+          "end": "2026-12-24T21:00",
+          "place": "福立社喜剧 · 万象九宜城 5 楼 425 号",
+          "district": "台江区",
+          "tags": [
+            "室内",
+            "夜场",
+            "喜剧",
+            "即兴喜剧",
+            "小剧场",
+            "平安夜"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/38206226/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.06754,
+            "lon": 119.28583,
+            "label": "万象九宜城",
+            "source": "https://mapcarta.com/W277986893",
+            "precision": "venue"
+          },
+          "price": 120,
+          "note": "福立社的平安夜即兴专场，时长约 90 分钟。",
+          "warning": "未满 18 岁谢绝入场。",
+          "poster": {
+            "url": "https://img2.doubanio.com/view/page_note/large/public/p156735316-1.jpg",
+            "source": "https://www.douban.com/event/38206226/",
+            "credit": "猫眼演出 · 豆瓣同城"
+          }
+        },
+        {
+          "id": "fz-show-313028",
+          "title": "康士坦的变化球「犬的视线」巡演 · 福州站",
+          "kind": "演出",
+          "start": "2026-12-25T20:00",
+          "end": "2026-12-25T21:30",
+          "place": "唯美客 MAKERLIVE · 三盛 i33 城市广场 2 号楼 C2",
+          "district": "晋安区",
+          "tags": [
+            "室内",
+            "夜场",
+            "音乐",
+            "独立音乐",
+            "乐队",
+            "Livehouse",
+            "后摇",
+            "摇滚",
+            "巡演"
+          ],
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/313028",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.14528,
+            "lon": 119.3239,
+            "label": "象峰站片区 · 三盛 i33",
+            "source": "https://mapcarta.com/N6727006927",
+            "precision": "area"
+          },
+          "price": 189,
+          "from_price": true,
+          "note": "首张专辑《搁浅的人》问世十年，乐队用开篇那首没有人声的后摇作品为巡演命名。预售 189 元，全价 219 元。",
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1016/16/00/8784d08484624d768d061e0ca7f7349b_1200_1600_1064265.0x0.jpg?imageMogr2%2Fthumbnail%2F640x%2Fgravity%2FCenter%2Fcrop%2F640x=",
+            "source": "https://www.showstart.com/event/313028",
+            "credit": "秀动网 · 滚石唱片"
+          }
+        },
+        {
+          "id": "fz-qingkou-sport-20261226",
+          "title": "东南汽车城文化季 · 青口运动赛",
+          "kind": "体育",
+          "start": "2026-12-26",
+          "end": "2027-01-09",
+          "district": "闽侯县",
+          "place": "汽车山地公园、青口文体中心",
+          "tags": [
+            "篮球",
+            "羽毛球",
+            "乒乓球",
+            "跑步",
+            "运动",
+            "赛事"
+          ],
+          "price": null,
+          "source": "福州城事 · 12 月文旅生活指南",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "checked": "2026-12-22",
+          "note": "青口两处场地在跨年期间安排跑步、篮球、羽毛球和乒乓球等项目。",
+          "warning": "地图标注青口镇。各项目日期和场地不同，参赛或观赛前请先核对具体赛程。",
+          "geo": {
+            "lat": 25.8978,
+            "lon": 119.37432,
+            "label": "青口镇",
+            "source": "https://mapcarta.com/16189236",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/fc8a5058eafff489db534814ac837520e.png?288x242=",
+            "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+            "credit": "福州城事 · 12 月文旅生活指南"
+          }
+        },
+        {
+          "source": "福建省图书馆",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "source": "https://mapcarta.com/zh/W1588226915",
+            "precision": "venue"
+          },
+          "id": "fz-fish-lantern",
+          "title": "彩鱼摇花灯 · 新年主题少儿活动",
+          "kind": "亲子",
+          "tags": [
+            "亲子",
+            "图书馆",
+            "需预约",
+            "室内",
+            "新年",
+            "花灯"
+          ],
+          "place": "福建省图书馆一楼特殊群体阅览室",
+          "start": "2026-12-26T09:30",
+          "end": "2026-12-26T11:00",
+          "url": "https://action.fjlib.net/action/web/publish.do?actionCmd=listSearch&offset=4",
+          "note": "在省图活动列表搜索「彩鱼摇花灯」。12 月 24 日 20 点开放报名，26 日 9 点截止。",
+          "warning": "具体年龄、名额和参加条件请以馆方最新说明为准。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "fz-fjlib-21942",
+          "title": "探秘海洋 · 苏纪兰院士视频讲座",
+          "kind": "讲座",
+          "start": "2026-12-26T09:30",
+          "end": "2026-12-26T11:30",
+          "district": "鼓楼区",
+          "place": "福建省图书馆 · 三楼报告厅",
+          "tags": [
+            "科普",
+            "海洋",
+            "环保",
+            "室内",
+            "图书馆",
+            "免费"
+          ],
+          "price": 0,
+          "source": "福建省图书馆",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21942",
+          "checked": "2026-12-22",
+          "note": "物理海洋学家苏纪兰讲海洋开发和生态保护。现场播放讲座录像，无需网上报名。",
+          "extra": "https://action.fjlib.net/action/web/publish.do?actionCmd=listSearch&offset=4",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "source": "https://mapcarta.com/zh/W1588226915",
+            "precision": "venue"
+          }
+        },
+        {
+          "id": "fz-luozhou-opera-20261226",
+          "title": "螺洲古镇 · 福州评话与伬艺",
+          "kind": "演出",
+          "start": "2026-12-26T10:00",
+          "district": "仓山区",
+          "place": "螺洲古镇游客服务中心",
+          "tags": [
+            "非遗",
+            "曲艺",
+            "老街",
+            "历史"
+          ],
+          "price": null,
+          "source": "福州城事 · 12 月文旅生活指南",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "checked": "2026-12-22",
+          "note": "「英雄福州城」周六上午的曲艺场。听福州评话讲故事，再听本地伬艺的唱腔。",
+          "geo": {
+            "lat": 25.98536,
+            "lon": 119.34361,
+            "label": "螺洲镇",
+            "source": "https://mapcarta.com/15949218",
+            "precision": "area"
+          }
+        },
+        {
+          "source": "福建省图书馆",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "source": "https://mapcarta.com/zh/W1588226915",
+            "precision": "venue"
+          },
+          "id": "fz-poetry-1226",
+          "title": "山海交响 · 八闽诗歌音乐会",
+          "kind": "阅读",
+          "tags": [
+            "阅读",
+            "诗歌",
+            "朗诵",
+            "音乐",
+            "非遗",
+            "闽剧",
+            "图书馆",
+            "室内",
+            "无需预约"
+          ],
+          "place": "福建省图书馆三楼报告厅",
+          "start": "2026-12-26T15:00",
+          "end": "2026-12-26T16:00",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22061",
+          "note": "诗文朗诵穿插南音、十番音乐、福州话歌谣和闽剧。馆方注明无需线上报名，可直接参加。",
+          "checked": "2026-12-22",
+          "price": null
+        },
+        {
+          "id": "fz-lihui-20261226",
+          "title": "李卉单口喜剧专场《ALL IN》",
+          "kind": "演出",
+          "start": "2026-12-26T19:30",
+          "end": "2026-12-26T21:00",
+          "place": "肆笑喜剧 · 东街口大洋百货 5 楼",
+          "district": "鼓楼区",
+          "tags": [
+            "室内",
+            "夜场",
+            "脱口秀",
+            "喜剧",
+            "单口喜剧",
+            "小剧场"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/38001999/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.08947,
+            "lon": 119.295,
+            "label": "东街口片区",
+            "source": "https://mapcarta.com/N13514928747",
+            "precision": "area"
+          },
+          "price": 138,
+          "note": "周六晚在东街口看李卉的个人专场，演出约 90 分钟。",
+          "warning": "未满 16 岁谢绝入场。",
+          "poster": {
+            "url": "https://img2.doubanio.com/view/page_note/large/public/p156576437-1.jpg",
+            "source": "https://www.douban.com/event/38001999/",
+            "credit": "猫眼演出 · 豆瓣同城"
+          }
+        },
+        {
+          "id": "fz-show-315974",
+          "title": "春浪岛乐队「惊鸿一面」巡演 · 福州站",
+          "kind": "演出",
+          "start": "2026-12-27T20:00",
+          "end": "2026-12-27T21:30",
+          "place": "唯美客 MAKERLIVE · 三盛 i33 城市广场 2 号楼 C2",
+          "district": "晋安区",
+          "tags": [
+            "室内",
+            "夜场",
+            "音乐",
+            "独立音乐",
+            "乐队",
+            "Livehouse",
+            "摇滚",
+            "巡演",
+            "约会"
+          ],
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/315974",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.14528,
+            "lon": 119.3239,
+            "label": "象峰站片区 · 三盛 i33",
+            "source": "https://mapcarta.com/N6727006927",
+            "precision": "area"
+          },
+          "price": 88,
+          "from_price": true,
+          "note": "春浪岛把浪漫摇滚带到福州。预售单人 88 元，双人 158 元，现场单人 108 元。",
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1114/18/00/deeede02349f8af9f0df1467335a96a2_1020_1360_142627.0x0.jpg?imageMogr2%2Fthumbnail%2F640x%2Fgravity%2FCenter%2Fcrop%2F640x=",
+            "source": "https://www.showstart.com/event/315974",
+            "credit": "秀动网 · 瓦兹妙赞"
+          }
+        },
+        {
+          "id": "fz-citylib-reading-20261229",
+          "title": "榕图读书会 · 读者共读交流",
+          "kind": "活动",
+          "start": "2026-12-29",
+          "district": "台江区",
+          "place": "福州市图书馆 · 四楼多媒体鉴赏室 1",
+          "tags": [
+            "读书会",
+            "图书馆",
+            "阅读",
+            "交流",
+            "室内",
+            "免费"
+          ],
+          "price": 0,
+          "source": "福州城事 · 12 月文旅生活指南",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "checked": "2026-12-22",
+          "note": "在图书馆和其他读者共读，一起分享各自的阅读感受。",
+          "extra": "https://wlt.fujian.gov.cn/hdjl/wdxd/202308/t20230824_6234665.htm",
+          "warning": "月度指南只列日期。请先向馆方确认时段和报名方式。",
+          "geo": {
+            "lat": 26.06001,
+            "lon": 119.27858,
+            "label": "福州市图书馆",
+            "source": "https://mapcarta.com/W1103182612",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/ffac67dedafba4779bb1f54430144e2fe.png?288x242=",
+            "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+            "credit": "福州城事 · 12 月文旅生活指南"
+          }
+        },
+        {
+          "id": "fz-changle-newyear-20261231",
+          "title": "长乐跨年嘉年华 · 零点烟花与创意市集",
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "district": "长乐区",
+          "place": "长乐区体育中心",
+          "tags": [
+            "跨年",
+            "烟花",
+            "夜游",
+            "元旦",
+            "市集",
+            "美食",
+            "户外"
+          ],
+          "price": null,
+          "source": "东南网 · 福州新闻网",
+          "url": "https://cl.fjsen.com/2026-12/17/content_32300813.htm",
+          "checked": "2026-12-22",
+          "note": "跨年夜有无人机表演和零点烟花。嘉年华还安排了创意市集、两岸小吃和 1.5 公里障碍跑。",
+          "warning": "主办方公布四天通票制，具体票价及每日节目请查售票公告。",
+          "geo": {
+            "lat": 25.95058,
+            "lon": 119.46205,
+            "label": "长乐区体育中心",
+            "source": "https://mapcarta.com/zh/W1283262327",
+            "precision": "venue"
+          }
+        },
+        {
+          "id": "fz-water-town-20261231",
+          "title": "闽越水镇 · 鱼灯巡夜与跨年烟花",
+          "place": "闽越水镇 · 竹岐乡",
+          "district": "闽侯县",
+          "kind": "户外",
+          "tags": [
+            "夜游",
+            "烟花",
+            "花灯",
+            "跨年",
+            "非遗",
+            "摄影",
+            "元旦"
+          ],
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "price": null,
+          "checked": "2026-12-22",
+          "source": "闽越水镇官方微博",
+          "url": "https://weibo.com/2/detail/5376447649677633",
+          "note": "夜游看鱼灯巡游和实景表演，也可以参加主题派对。",
+          "warning": "烟花只安排在 12 月 31 日至 1 月 2 日。具体时刻和天气调整请看景区当天公告。",
+          "geo": {
+            "lat": 26.13302,
+            "lon": 119.11777,
+            "label": "闽越水镇",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W989825581"
+          },
+          "poster": {
+            "url": "https://wx1.sinaimg.cn/cmw960/0072Wj9Wly1ik1otxkhobj30yi1a0176.jpg",
+            "source": "https://weibo.com/2/detail/5376447649677633",
+            "credit": "闽越水镇 · 官方微博"
+          }
+        },
+        {
+          "id": "fz-kaliubang-20261231",
+          "title": "肆笑喜剧 · 方言互动专场《咔遛帮福州话版》",
+          "kind": "演出",
+          "start": "2026-12-31T19:30",
+          "end": "2026-12-31T20:40",
+          "place": "肆笑喜剧 · 东街口大洋百货 5 楼",
+          "district": "鼓楼区",
+          "tags": [
+            "室内",
+            "夜场",
+            "小剧场",
+            "喜剧",
+            "互动",
+            "方言",
+            "福州话",
+            "跨年"
+          ],
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/37658622/",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.08947,
+            "lon": 119.295,
+            "label": "东街口片区",
+            "source": "https://mapcarta.com/N13514928747",
+            "precision": "area"
+          },
+          "price": 99,
+          "from_price": true,
+          "note": "全程福州话，适合能听懂本地方言的观众。12 月 31 日这场在晚上八点四十分结束。",
+          "warning": "猫眼单场标价 99 元起。文旅月报列出 73 元，购票前请核对所选渠道和场次。",
+          "poster": {
+            "url": "https://www.fjsen.com/images/2026-12/10/32292034_f2c22ec5-8f2d-4544-8585-227805b18d87.png",
+            "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32292034.htm",
+            "credit": "东南网 · 福建文旅生活指南"
+          },
+          "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32292034.htm"
+        },
+        {
+          "id": "fz-badminton-20270101",
+          "title": "中国羽毛球俱乐部超级联赛 · 福州总决赛",
+          "kind": "体育",
+          "start": "2027-01-01",
+          "end": "2027-01-02",
+          "district": "仓山区",
+          "place": "福州海峡奥林匹克体育中心 · 综合体育馆",
+          "tags": [
+            "羽毛球",
+            "赛事",
+            "运动",
+            "室内",
+            "元旦"
+          ],
+          "price": 88,
+          "from_price": true,
+          "source": "福建省体育局",
+          "url": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202611/t20261121_7253327.htm",
+          "checked": "2026-12-22",
+          "note": "元旦 13:30、18:30 各有一场半决赛。1 月 2 日 13:30 争第三名，18:30 决出冠军。",
+          "extra": "https://www.sina.cn/news/detail/5374881470614186.html",
+          "warning": "不同场次和座区价格有别，购票前请核对场次。",
+          "geo": {
+            "lat": 26.01831,
+            "lon": 119.27968,
+            "label": "福州海峡奥林匹克体育中心",
+            "source": "https://mapcarta.com/zh/N7793547704",
+            "precision": "area"
+          },
+          "poster": {
+            "url": "https://img.alicdn.com/imgextra/i3/2251059038/O1CN01xidxfT58JkF24P4m_%21%212251059038.jpg_600x600q90.jpg",
+            "source": "https://piao.zalize.com/show/1107805796070/",
+            "credit": "开票雷达 · 羽超福州站票务图"
+          }
+        },
+        {
+          "id": "fz-fuqing-comic-20270102",
+          "title": "福清 · 漫执事新年集会",
+          "kind": "展览",
+          "start": "2027-01-02T09:00",
+          "end": "2027-01-02T17:00",
+          "district": "福清市",
+          "place": "澜庭沣园餐厅 · 石竹街道清宏路 8 号",
+          "tags": [
+            "漫展",
+            "动漫",
+            "元旦",
+            "室内"
+          ],
+          "price": 50,
+          "from_price": true,
+          "source": "猫眼演出 · 豆瓣同城",
+          "url": "https://www.douban.com/event/38139459/",
+          "checked": "2026-12-22",
+          "note": "元旦假期的福清漫展，地点在东丰西北门旁。购买电子票后可凭二维码入场。",
+          "warning": "一人一票，儿童也要持票。地图标注石竹街道，导航请用餐厅名。",
+          "geo": {
+            "lat": 25.72403,
+            "lon": 119.31996,
+            "label": "石竹街道",
+            "source": "https://mapcarta.com/zh/N7483022345",
+            "precision": "area"
+          }
+        }
+      ]
+    }
+  }
+}

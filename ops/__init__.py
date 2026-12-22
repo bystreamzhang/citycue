@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlsplit
 
 import catalog
+from . import diversity
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,11 +84,10 @@ def _beijing(value):
 
 
 def _live(event, at):
-    """Directory horizon, not a claim that a venue is open at this moment."""
-    if event.get("permanent"):
+    """Drop ended sessions and exhibits with no remaining open dates."""
+    if event.get("permanent") or event["start"][:10] > at[:10]:
         return True
-    end = event.get("end") or event["start"]
-    return end >= at[:len(end)]
+    return bool(diversity.days_in_window(event, datetime.fromisoformat(at)))
 
 
 def _coverage(rows, at):
@@ -169,7 +169,7 @@ def usage_info(raw):
 
 
 def validate(row):
-    check(isinstance(row, dict) and row.keys() - {"context"} == set(USAGE) | {
+    check(isinstance(row, dict) and row.keys() - {"context", "mix"} == set(USAGE) | {
         "id", "status", "scope", "failure", "started_at", "finished_at", "duration_s",
         "totals", "cities", "estimated_usd"}, "指标字段不完整或有多余字段")
     if "context" in row:
@@ -204,6 +204,16 @@ def validate(row):
               "覆盖指标超出有效活动数")
         check(item["added"] + item["changed"] + item["rechecked"] <= item["events"],
               "变更指标超出目录总量")
+    if "mix" in row:
+        mix = row["mix"]
+        check(isinstance(mix, dict) and mix.keys() == cities.keys(), "缺少分城项目统计")
+        for slug, item in mix.items():
+            stats = cities[slug]
+            check(isinstance(item, dict) and item.keys() == {"before", "after"}
+                  and diversity.valid(item["before"], stats["events"] - stats["added"] + stats["removed"])
+                  and diversity.valid(item["after"], stats["upcoming_14d"]), "项目分布不符")
+            if row["status"] == "failed":
+                check(item["before"] == item["after"], "失败批次不得改变项目分布")
     for key in FIELDS+COVERAGE:
         values = [item[key] for item in cities.values()]
         if key in ("hosts", "kinds"):
@@ -222,11 +232,18 @@ def _record(state, after, failure=None, usage=None, finished_at=None):
     end = _beijing(finished_at) if finished_at is not None else now()
     start = state["started_at"]
     duration = round((_timestamp(end)-_timestamp(start)).total_seconds(), 3) if start else None
-    cities, totals = measure(state["before"], state["before"] if failure else after, end)
+    current = state["before"] if failure else after
+    cities, totals = measure(state["before"], current, end)
     status = "failed" if failure else "success" if any(totals[k] for k in FIELDS) else "unchanged"
     row = dict(id=state["id"], scope=state["scope"], started_at=start, finished_at=end,
                duration_s=duration, status=status, failure=failure, cities=cities,
                totals=totals, **usage_info({} if usage is None else usage))
+    at = _timestamp(end)
+    row["mix"] = {slug: {} for slug in cities}
+    for label, contents in [("before", state["before"]), ("after", current)]:
+        events = {c["id"]: c["events"] for c in contents}
+        for slug in cities:
+            row["mix"][slug][label] = diversity.profile(events.get(slug, []), at)
     if state.get("context") is not None:
         row["context"] = state["context"]
     validate(row)

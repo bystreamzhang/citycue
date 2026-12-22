@@ -12,7 +12,9 @@
   const dayNames = '一二三四五六日';
   const norm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
   const distinct = a => Array.from(new Set(a));
-  const isCampus = e => ['讲座','招聘','比赛','活动'].includes(e.kind) || (e.tags || []).includes('校园');
+  const campusKinds = ['讲座','招聘','比赛','活动'];
+  const isCampus = e => e.kind==='招聘' || (e.tags || []).includes('校园') ||
+    /^https:\/\/(?:[a-z0-9-]+\.)*hust\.edu\.cn(?:\/|$)/i.test(e.url||'');
   const areaMatch = (e,a) => !a || a==='不限' || a===e.district || (e.tags||[]).includes(a);
   const timed = e => e.start.length>10;
   const textTime = d => d.replace('T',' ');
@@ -32,6 +34,7 @@
   function tags(e) {
     const out = [e.kind,...(e.tags || [])].filter(t => t && t!=='免费');
     if (isCampus(e)) out.push('校园');
+    if (out.includes('赛事')) out.push('比赛');
     if (e.price===0) out.push('免费');
     if (out.some(t=>['观影','放映'].includes(t))) out.push('电影');
     if (out.includes('拍照')) out.push('摄影');
@@ -82,12 +85,11 @@
     const last=e.permanent?'9999-12-31':pickDate(e.end || e.start);
     if (lo>hi || start>=end || hi<first || lo>last) return null;
     if (!history && !e.permanent && (last<today ||
-        (fixed && (e.end ? e.end<=now : e.start<now)))) return null;
+        (fixed && (first<today || (e.end ? e.end<=now : e.start<now))))) return null;
     if (fixed) {
       if (e.start.slice(11)<start || e.start.slice(11)>=end) return null;
-      // Multi-day concerts and overnight bookings have one start, not a daily recurrence.
-      const d=later(later(first,lo),history?first:today);
-      return d<=earlier(last,hi) ? d : null;
+      // An overnight show only starts on the opening date.
+      return first>=lo && first<=hi ? first : null;
     }
     if (!e.daily && (start!=='00:00'||end!=='24:00')) return null;
     const open=e.daily ? later(e.start.slice(11),start) : start;
@@ -141,12 +143,13 @@
     }
     plan.slot=take(/上午|下午|晚上/)?.[0] || '不限';
     if (take(/华中科技大学|华科大?|校园|校内/)) plan.campus=true;
+    if (take(/户外/)) plan.outdoor=true;
     if (take(/截至|截止|ddl/)) plan.deadline=true;
     const team=take(/([二两三四五六七八九十]|\d{1,2})个?人(?=组队)/);
     if (team) plan.team=Number(team[1]) || '零一二三四五六七八九十'.indexOf(team[1].replace('两','二'));
     q=q.replace(/(?:想|要)?(?:看|逛)(?=展览)/g,'');
     const types=[['展览',/艺术展|展览会?|画展|美术展|看展|逛展/],['市集',/市集|集市/],
-      ['演出',/演出|听现场/],['户外',/户外/],['讲座',/讲座|学术报告|论坛/],
+      ['演出',/演出|听现场/],['讲座',/讲座|学术报告|论坛/],
       ['比赛',/比赛|竞赛|大赛/],['招聘',/招聘|求职|校招/]];
     for (const [name,re] of types) if (take(re)) plan.kinds.push(name);
     const aliases=[['电影',/看电影|电影|观影|放映/],['亲子',/亲子|带娃|遛娃/],['图书馆',/省图书馆|省图|图书馆/],
@@ -170,7 +173,9 @@
     if (Number.isFinite(plan.cap) && (e.price==null ||
         (plan.strict ? e.price>=plan.cap : e.price>plan.cap))) return false;
     if (plan.team && (!(e.team_min<=plan.team) || !(e.team_max>=plan.team))) return false;
-    return (!plan.kinds.length || plan.kinds.includes(e.kind)) &&
+    if (plan.outdoor && !tags(e).includes('户外')) return false;
+    return (!plan.kinds.length || plan.kinds.includes(e.kind) ||
+      (plan.kinds.includes('比赛') && tags(e).includes('比赛'))) &&
       plan.terms.every(t=>t==='ai' ? /(?:^|[^a-z])ai(?:[^a-z]|$)/.test(text) : text.includes(t));
   }
 
@@ -178,14 +183,20 @@
     if (a.id===b.id || [a,b].some(e=>!timed(e)||e.daily||e.deadline)) return false;
     return a.start===b.start || (a.start<b.start ? a.end>b.start : b.end>a.start);
   }
-  // Break up clusters near the top. This changes order only, never eligibility.
+  const program=e=>JSON.stringify([norm(e.title).replace(/[·|](?:跨年夜|(?:元旦)?[早午晚日夜]场)$/u,''),norm(e.place)]);
+  // Show one session per program in the first nine when there are alternatives.
   function diversify(rows) {
-    const recent=[];
-    for (let i=0;i<Math.min(9,rows.length);i++) {
+    const recent=[], seen=new Set(), candidates=[];
+    for (const row of rows) {
+      const id=program(row.event);
+      if (!seen.has(id)) candidates.push(row);
+      seen.add(id);
+    }
+    for (let i=0;i<Math.min(9,candidates.length);i++) {
       let best=i, value=-Infinity;
-      for (let j=i;j<rows.length;j++) {
-        const {score,event}=rows[j];
-        if (score<=value) break; // The remaining candidates are sorted by base score.
+      for (let j=i;j<candidates.length;j++) {
+        const {score,event}=candidates[j];
+        if (score<=value) break;
         const kind=event.tags?.includes('电影')?'电影':event.kind;
         const penalty=recent.reduce((n,prev)=>n+Number(prev.kind===kind)*1.3+
           Number(prev.place===event.place)*1.5,0);
@@ -194,12 +205,14 @@
           best=j;
         }
       }
-      const [winner]=rows.splice(best,1);
-      rows.splice(i,0,winner);
+      const [winner]=candidates.splice(best,1);
+      candidates.splice(i,0,winner);
       const e=winner.event;
       recent.push({kind:e.tags?.includes('电影')?'电影':e.kind,place:e.place});
       if (recent.length>3) recent.shift();
     }
+    const leading=candidates.slice(0,9), picked=new Set(leading);
+    rows.splice(0,rows.length,...leading,...rows.filter(row=>!picked.has(row)));
   }
   function create(city,now) {
     now=now.slice(0,16);
@@ -231,7 +244,7 @@
       const liked=Array.from(stars,id=>byId.get(id)).filter(row=>row.visitDay).map(row=>row.e);
       const plan=parseQuery(filters.q,today,city.name,vocab);
       const wantsCampus=prefs.campus || plan.campus || filters.tag==='校园' ||
-        [...plan.kinds,filters.tag].some(kind=>isCampus({kind}));
+        [...plan.kinds,filters.tag].some(kind=>campusKinds.includes(kind));
       const limits=bounds([prefs.when,filters.when,plan.when,plan.slot,mode==='recent'?'近七天':'不限'],today);
       const budget=Math.min(Infinity,...[prefs.budget,filters.budget].filter(b=>Number.isFinite(b)&&b>=0));
       const rows=[];
