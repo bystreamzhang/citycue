@@ -69,7 +69,7 @@ function openCity(id){
   $('#city').innerHTML=ic('pin',16)+esc(c.name);
   $('#hero').className=c.id==='wuhan'?'wuhan':'';
   $('#headline').textContent='今天，'+c.name+'去哪玩？';
-  $('#q').placeholder=c.id==='wuhan'?'试试「周末光谷有哪些免费展览」':'搜活动、场地或时间';
+  $('#q').placeholder=c.id==='wuhan'?'周末光谷免费展览':'搜活动、场地或时间';
   $('#edition').textContent=c.name+'站 · 资料更新于 '+c.updated;
   observe();go('forYou');
 }
@@ -88,7 +88,7 @@ function dialog(title,content){
   modal.scrollTop=0;
 }
 function card(e,i){
-  const yes=p.stars.includes(e.id), msg=e.conflicts.length?'与喜欢的场次冲突':e.why[0];
+  const yes=p.stars.includes(e.id), msg=e.conflicts.length?'与喜欢的场次冲突':e.why.find(reason=>reason!==E.price(e));
   const label=E.tags(e).includes('电影')?'电影':e.kind;
   return '<article><div class="pic">'+art(e)+'<span class="badge">'+esc(label)+'</span>'+
     '<button class="love'+(yes?' yes':'')+'" data-act="love" data-value="'+esc(e.id)+'" aria-pressed="'+yes+'" aria-label="'+(yes?'取消喜欢':'喜欢')+' '+esc(e.title)+'">'+ic('heart',21)+'</button></div>'+
@@ -101,7 +101,7 @@ function render(){
   const mode=filters.mode,personal=mode==='forYou',query=filters.q, saved=p.stars.filter(id=>c.events.some(e=>e.id===id)).length;
   $('#day').textContent=clock.slice(5,7)+' 月 '+clock.slice(8,10)+' 日  ·  星期'+'日一二三四五六'[new Date(clock.slice(0,10)).getUTCDay()]+'  /  '+c.name+'生活指南';
   $('#intro').textContent=p.interests.length?'你关注的 '+p.interests.slice(0,4).join('、')+'，还有更多本地活动。':
-    saved?'你已喜欢 '+saved+' 项活动。推荐会优先展示相似主题。':'挑几个感兴趣的标签，或点亮爱心，让推荐更合心意。';
+    saved?'已喜欢 '+saved+' 项，优先推荐相似主题。':'选标签、点喜欢，发现适合你的活动。';
   $('#nav').innerHTML=['forYou','all','saved'].map((m,i)=>btn(m,['发现','全城','喜欢'+(saved?' '+saved:'')][i],'navlink','',m===mode||m==='all'&&['recent','campus','archive'].includes(mode))).join('');
   $('#updates').className='round'+(p.unread?' dot':'');
   $('#filters').innerHTML='<div class="chips scroll">'+btn('forYou','推荐','chip','',personal&&!filters.tag)+

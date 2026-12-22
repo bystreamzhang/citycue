@@ -132,3 +132,21 @@ h2{font-size:1.26rem}.sectionHead{margin-top:17px;gap:8px;flex-wrap:wrap}
 @media(max-width:590px){#rows{grid-template-columns:minmax(0,1fr)}#intro{max-width:86%}.poster svg{aspect-ratio:2.8}.top .round{width:34px}.card{padding:15px}}
 @media(max-width:370px){.top .pale [data-icon],#find [data-icon]{display:none}.top{gap:2px}.logo{gap:5px}h2 small{margin-left:5px}.primary{gap:4px}.filter{padding:6px 9px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:741px) and (max-width:1200px){
+  .scroll{flex-wrap:wrap;gap:7px;overflow:visible}
+  .scroll .chip{padding:7px 12px}
+  .filters{align-items:flex-start}
+  .filter{margin-top:4px}
+}
+@media(max-width:590px){
+  #hero{padding:20px 15px 16px}
+  #hero.wuhan:after{width:61%;background-size:auto 83%;background-position:82% 48%;opacity:.93;mask-image:linear-gradient(90deg,transparent 0%,#0003 26%,#000 74%)}
+  #hero.wuhan:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,#e2f3ec 0%,#e2f3ecde 58%,#e2f3ec00 87%)}
+  #hero>*{position:relative}
+  .overline{font-size:.77rem;letter-spacing:0;gap:7px}
+  h1{font-size:clamp(1.34rem,6.6vw,1.85rem)}
+  #intro{max-width:65%;font-size:.88rem;text-wrap:pretty}
+  .scroll{scrollbar-width:none}
+  .scroll::-webkit-scrollbar{display:none}
+  #find input::placeholder{font-size:.9rem}
+}
