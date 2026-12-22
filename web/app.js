@@ -1,0 +1,294 @@
+// CityCue runs entirely in the browser. No sign-in, user API or model calls.
+(() => {
+'use strict';
+const data=JSON.parse($('#publicData').textContent);
+const titles={forYou:'为你推荐',all:'全城活动',recent:'近七天',campus:'校园资讯',saved:'我的喜欢',archive:'往期活动'};
+const days=['不限','今天','本周末','近七天','晚上'], budgets=[-1,0,30,50,100,150,300];
+const money=b=>b<0?'不限':b===0?'只看免费':b+' 元以内';
+const empty=()=>({interests:[],stars:[],hidden:[],watches:[],area:'不限',budget:-1,when:'不限',campus:false,logs:[],seen:{},unread:0});
+const now=()=>new Date(Date.now()+8*3600000).toISOString().slice(0,16);
+const modal=$('#modal'), prefix='citycue.v1.';
+const blank=()=>({mode:'forYou',q:'',tag:'',when:'不限',area:'不限',budget:-1});
+let c,p,E,areas,topics,clock,items,filters=blank(),limit=9,timer,draft,shareType,shareCount,sourceRows;
+const storage=new Map(),unsaved=new Set();
+function read(k){
+  if(unsaved.has(k))return storage.get(k);
+  try{return JSON.parse(localStorage.getItem(prefix+k))}catch{$('#mem').hidden=false;return storage.get(k)}
+}
+function write(k,v){
+  storage.set(k,v);
+  try{localStorage.setItem(prefix+k,JSON.stringify(v));unsaved.delete(k)}
+  catch{unsaved.add(k);$('#mem').hidden=false}
+}
+function save(){ write('user.'+c.id,p) }
+function toggle(a,v){return a.includes(v)?a.filter(t=>t!==v):[...a,v]}
+function toast(msg){
+  clearTimeout(timer);$('#toast').textContent=msg;$('#toast').hidden=false;
+  timer=setTimeout(()=>$('#toast').hidden=true,3500);
+}
+function profile(){
+  const d=read('user.'+c.id)||{}, o=empty();
+  for(const k of ['interests','stars','hidden','watches','logs']){
+    if(Array.isArray(d[k]))o[k]=[...new Set(d[k].filter(x=>typeof x==='string'))];
+  }
+  if(d.seen && typeof d.seen==='object')o.seen=d.seen;
+  if(Number.isInteger(d.unread))o.unread=d.unread;
+  if(areas.includes(d.area))o.area=d.area;
+  if(days.includes(d.when))o.when=d.when;
+  if(budgets.includes(d.budget))o.budget=d.budget;
+  o.campus=d.campus===true;
+  return o;
+}
+function observe(initialQuery=null){
+  const seen={},newLogs=[];
+  function track(key,row,initial=false){
+    const sig=JSON.stringify([row.title,row.start,row.end,row.place,E.price(row),row.warning,row.note,row.closed]);
+    seen[key]=sig;
+    if(p.seen[key] && p.seen[key]!==sig)newLogs.push('资料有变动 · '+row.title);
+    else if(!initial&&!p.seen[key] && key.startsWith('watch:'))newLogs.push('搜索有新结果 · '+row.title);
+  }
+  for(const id of p.stars){
+    const e=c.events.find(x=>x.id===id);
+    if(e)track('star:'+id,e);
+    else if(p.seen['star:'+id]){
+      try{newLogs.push('已移出目录，请核实 · '+JSON.parse(p.seen['star:'+id])[0])}catch{}
+    }
+  }
+  for(const q of p.watches)for(const row of E.list(p,{mode:'all',q}))track('watch:'+JSON.stringify([q,row.id]),row,q===initialQuery);
+  p.seen=seen;
+  const news=[...new Set(newLogs)].map(t=>clock.slice(0,10)+'  '+t);
+  p.logs=[...news,...p.logs].slice(0,40);p.unread=Math.min(40,p.unread+news.length);
+  save();
+}
+function openCity(id){
+  c=data.cities.find(city=>city.id===id)||data.cities.find(city=>city.id==='wuhan')||data.cities[0];
+  clock=now();E=window.CityEngine.create(c,clock);
+  topics=[...new Set(c.events.flatMap(E.tags))];
+  areas=[...new Set(['不限',...(topics.includes('光谷')?['光谷']:[]),...c.events.map(e=>e.district).filter(Boolean)])];
+  p=profile();write('city',c.id);
+  $('#city').innerHTML=ic('pin',16)+esc(c.name);
+  $('#hero').className=c.id==='wuhan'?'wuhan':'';
+  $('#headline').textContent='今天，'+c.name+'去哪玩？';
+  $('#q').placeholder=c.id==='wuhan'?'试试「周末光谷有哪些免费展览」':'搜活动、场地或时间';
+  $('#edition').textContent=c.name+'站 · 资料更新于 '+c.updated;
+  observe();go('forYou');
+}
+function go(mode,extra={}){
+  filters={...blank(),mode,...extra};$('#q').value=filters.q;limit=9;render();
+}
+function btn(act,title,cl='',value='',on=false){
+  return '<button data-act="'+act+'" class="'+cl+(on?' on':'')+'" data-value="'+esc(value)+'">'+title+'</button>';
+}
+function select(id,opts,val,fn=x=>x){
+  return '<select id="'+id+'">'+opts.map(x=>'<option value="'+esc(x)+'"'+(x===val?' selected':'')+'>'+esc(fn(x))+'</option>').join('')+'</select>';
+}
+function dialog(title,content){
+  modal.innerHTML='<div class="modalHeader"><h2 id="modalTitle">'+esc(title)+'</h2><button class="round" data-act="close" aria-label="关闭">'+ic('close')+'</button></div><div class="inside">'+content+'</div>';
+  if(!modal.open)modal.showModal();
+  modal.scrollTop=0;
+}
+function card(e,i){
+  const yes=p.stars.includes(e.id), msg=e.conflicts.length?'与喜欢的场次冲突':e.why[0];
+  const label=E.tags(e).includes('电影')?'电影':e.kind;
+  return '<article><div class="pic">'+art(e)+'<span class="badge">'+esc(label)+'</span>'+
+    '<button class="love'+(yes?' yes':'')+'" data-act="love" data-value="'+esc(e.id)+'" aria-pressed="'+yes+'" aria-label="'+(yes?'取消喜欢':'喜欢')+' '+esc(e.title)+'">'+ic('heart',21)+'</button></div>'+
+    '<div class="card"><h3>'+btn('detail',esc(e.title),'title',i)+'</h3>'+
+    '<div class="line">'+ic('time',16)+'<span>'+esc(e.expired?'已结束 · '+E.date(e):E.date(e))+'</span></div>'+
+    '<div class="line">'+ic('pin',16)+'<span>'+esc(e.place)+'</span></div>'+
+    '<div class="tail"><strong>'+esc(E.price(e))+'</strong><span class="'+(e.conflicts.length?'warn':'')+'">'+esc(msg||e.district||e.source)+'</span></div></div></article>';
+}
+function render(){
+  const mode=filters.mode,personal=mode==='forYou',query=filters.q, saved=p.stars.filter(id=>c.events.some(e=>e.id===id)).length;
+  $('#day').textContent=clock.slice(5,7)+' 月 '+clock.slice(8,10)+' 日  ·  星期'+'日一二三四五六'[new Date(clock.slice(0,10)).getUTCDay()]+'  /  '+c.name+'生活指南';
+  $('#intro').textContent=p.interests.length?'你关注的 '+p.interests.slice(0,4).join('、')+'，还有更多本地活动。':
+    saved?'你已喜欢 '+saved+' 项活动。推荐会优先展示相似主题。':'挑几个感兴趣的标签，或点亮爱心，让推荐更合心意。';
+  $('#nav').innerHTML=['forYou','all','saved'].map((m,i)=>btn(m,['发现','全城','喜欢'+(saved?' '+saved:'')][i],'navlink','',m===mode||m==='all'&&['recent','campus','archive'].includes(mode))).join('');
+  $('#updates').className='round'+(p.unread?' dot':'');
+  $('#filters').innerHTML='<div class="chips scroll">'+btn('forYou','推荐','chip','',personal&&!filters.tag)+
+    btn('recent','近七天','chip','',mode==='recent')+
+    ['免费','展览','演出','电影','市集','户外','夜游','美食','亲子'].filter(t=>topics.includes(t)).map(t=>btn('tag',t,'chip',t,filters.tag===t)).join('')+
+    (topics.includes('校园')?btn('campus','校园','chip','',mode==='campus'):'')+
+    btn('archive','往期','chip','',mode==='archive')+'</div>'+btn('filter',ic('tune',16)+'筛选','filter','',filters.area!=='不限'||filters.when!=='不限'||filters.budget>=0);
+  items=E.list(p,filters);
+  $('#head').innerHTML=esc(query?'搜索结果':filters.tag||titles[mode])+'<small>'+items.length+' 项</small>';
+  $('#sub').hidden=!query;$('#sub').textContent=p.watches.includes(query)?'取消关注':'关注搜索';
+  const bits=[query?'“'+query+'”':'',filters.when!=='不限'?filters.when:'',filters.area!=='不限'?filters.area:'',filters.budget>=0?money(filters.budget):''].filter(Boolean);
+  $('#caption').innerHTML=bits.length?esc(bits.join(' · '))+btn('all','清除筛选','link'):
+    personal?btn('prefs',ic('spark',16)+(p.interests.length||saved?'查看推荐依据':'选兴趣标签'),'link')+'<span>仅在本机计算</span>':
+    mode==='saved'?btn('calendar','导出喜欢的日程','link'):'<span>'+esc(mode==='archive'?'已结束的活动仅供查阅。':'按日期排列，包含所有符合条件的公开活动。')+'</span>';
+  $('#rows').innerHTML=items.length?items.slice(0,limit).map(card).join(''):
+    '<div class="empty"><h3>'+(mode==='saved'?'还没有符合条件的喜欢记录':'没有符合条件的活动')+'</h3><p>可以换个关键词，或查看全城和往期活动。</p>'+btn('all','看全城','pale')+' '+btn('archive','看往期','pale')+'</div>';
+  $('#more').innerHTML=items.length>limit?btn('more','查看更多 · 还有 '+(items.length-limit)+' 项','pale'):'';
+}
+function detail(i){
+  const e=items[i], yes=p.stars.includes(e.id), closed=e.closed?.map(n=>'周'+'一二三四五六日'[n]).join('、');
+  const ext=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
+  const flexible=e.daily||e.permanent||e.end&&e.start.length===10;
+  dialog(e.title,art(e)+'<div class="chips labels">'+E.tags(e).slice(0,8).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
+    '<p>'+esc(E.date(e))+' · <b>'+esc(E.price(e))+'</b></p><p>'+esc(e.place)+'</p>'+
+    (closed?'<p>常规闭馆日为'+esc(closed)+'</p>':'')+
+    (e.expired?'<p class="warn">活动已结束</p>':flexible?'<p>建议到访日 <input aria-label="到访日" type="date" id="visit" min="'+clock.slice(0,10)+'" value="'+e.suggested+'" '+(e.end&&!e.permanent?'max="'+e.end.slice(0,10)+'"':'')+'></p>':'')+
+    '<p>'+esc(e.note)+'</p>'+(e.warning?'<p class="warn">'+esc(e.warning)+'</p>':'')+
+    (e.conflicts.length?'<p class="warn">时间冲突 · '+esc(e.conflicts.join('、'))+'</p>':'')+
+    (e.why.length?'<p class="softText">推荐依据 · '+esc(e.why.join(' / '))+'</p>':'')+
+    '<p class="sub">来源 '+ext(e.url,e.source)+(e.extra?' · '+ext(e.extra,'补充信息'):'')+' · '+esc(e.checked)+' 核对</p>'+
+    '<div class="bar">'+btn('love',ic('heart')+(yes?'取消喜欢':'喜欢'),'primary',e.id)+
+    (!e.expired?btn('calendar','存日历','pale',i)+btn('one','生成清单','pale',i):'')+
+    btn('hide',p.hidden.includes(e.id)?'恢复推荐':'减少推荐','text',e.id)+'</div>');
+}
+function options(o){
+  return '<div class="fields"><label>单人票价'+select('budget',budgets,o.budget,money)+'</label><label>时间'+select('when',days,o.when)+'</label><label>区域'+select('area',areas,o.area)+'</label></div>';
+}
+function opts(){return {budget:Number($('#budget').value),area:$('#area').value,when:$('#when').value}}
+function prefs(){
+  draft={...p,interests:[...p.interests]};
+  const learned=Object.entries(E.weights(p)).sort((a,b)=>b[1]-a[1]);
+  const first=['展览','摄影','电影','美食','演出','户外','市集','夜游','音乐','艺术','动漫','亲子','讲座','比赛','招聘'];
+  const popular=[...new Set([...p.interests,...first.filter(t=>topics.includes(t))])];
+  const chips=a=>a.map(t=>btn('interest',esc(t),'chip',t,draft.interests.includes(t))).join('');
+  dialog('我的偏好','<p class="sub">兴趣和常去区域用于排序。时间和票价用于筛选。设定票价后会排除费用未知的活动。</p>'+
+    '<h3>感兴趣的标签</h3><div class="chips">'+chips(popular)+'</div><details><summary>更多标签</summary><div class="chips">'+chips(topics.filter(t=>!popular.includes(t)))+'</div></details>'+
+    options(p)+'<label class="switch"><input id="campus" type="checkbox" '+(p.campus?'checked':'')+'> 在推荐中加入校园活动</label>'+
+    '<h3>从喜欢中学到的标签</h3><p class="sub">每次喜欢会给相关主题加 3 分，每个主题最多 9 分。取消喜欢会扣回对应分数。手选标签每个加 12 分。</p>'+
+    '<div class="chips labels">'+(learned.length?learned.map(([t,w])=>'<span>'+esc(t)+' +'+w+'</span>').join(''):'点亮活动卡片上的爱心，就会在这里看到变化。')+'</div>'+
+    '<div class="bar">'+btn('save','更新推荐','primary')+btn('reset','重置偏好','pale')+'</div>'+
+    '<div class="bar">'+btn('restore','恢复隐藏的 '+p.hidden.length+' 项','link')+btn('clear','清除本城个人数据','text danger')+'</div>');
+}
+function updates(){
+  dialog('订阅与动态','<p class="sub">关注一次搜索，下次打开时就能看到新结果和喜欢的活动变动。仅在此浏览器保存，不会发送外部通知。</p><h3>已关注的搜索</h3>'+
+    (p.watches.map(q=>'<div class="watch">'+btn('replay',esc(q),'link',q)+btn('remove','取消关注','text',q)+'</div>').join('')||'<p>先搜全城，再点「关注搜索」。</p>')+
+    '<h3>最近动态</h3>'+(p.logs.map(t=>'<p class="sub">'+esc(t)+'</p>').join('')||'<p>暂时没有新动态。</p>'));
+  p.unread=0;save();render();
+}
+const groups={recent:'近七天',forYou:'可能喜欢',saved:'我的喜欢',current:'当前结果',one:'单项活动'};
+function brief(type,count=5){
+  shareType=type;shareCount=count;
+  const results=type==='one'?sourceRows:type==='current'?items:E.list(p,{mode:type});
+  const rows=results.filter(e=>!e.expired).slice(0,count);
+  const text=E.brief(rows,groups[type]);
+  dialog('生成活动清单','<p class="sub">选一份清单，复制后粘贴到豆包、DeepSeek 或其他 AI 对话。也可以用设备的分享菜单发送。只会包含下方预览的文字。</p>'+
+    '<div class="chips">'+Object.keys(groups).filter(t=>t!=='one'||sourceRows?.length).map(t=>btn('group',groups[t],'chip',t,t===type)).join('')+'</div>'+
+    '<div class="bar compact"><label>最多 '+select('amount',[3,5,10,20],count)+' 项</label><span class="sub">已选 '+rows.length+' 项 · 排除已结束活动</span></div>'+
+    (text?'<textarea spellcheck="false" id="summary" aria-label="可编辑清单">'+esc(text)+'</textarea>'+
+    '<div class="bar">'+btn('copy',ic('copy')+'复制清单','primary')+btn('share',ic('share')+'系统分享','pale')+btn('txt','下载 TXT','pale')+'</div><p class="sub" id="result" role="status">可直接编辑上面的文字。不会自动打开其他应用。</p>':
+    '<p class="notice">暂无可分享的活动，请换一种清单。</p>'));
+}
+async function transfer(act){
+  const field=$('#summary'), info=$('#result'), text=field.value.trim();
+  if(!text){info.textContent='请先输入要分享的文字。';return}
+  if(act==='txt')return download('CityCue-'+c.id+'.txt','text/plain;charset=utf-8','\uFEFF'+text);
+  try{
+    if(act==='share'&&navigator.share){await navigator.share({title:'城里见 · '+c.name,text});return}
+    await navigator.clipboard.writeText(text);
+    info.textContent=(act==='share'?'设备未提供系统分享，已复制。':'已复制。')+'打开豆包或 DeepSeek，新建对话并粘贴即可。';
+  }catch(err){
+    if(err?.name==='AbortError')return;
+    field.focus();field.select();info.textContent='已选中文字。请按 Ctrl+C、⌘C 或长按复制。';
+  }
+}
+function download(name,type,text){
+  if(!text)return;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+function calendar(index){
+  let rows=index===''?E.list(p,{mode:'saved'}):[items[Number(index)]];
+  if(index!==''&&$('#visit')){
+    const day=$('#visit').value;
+    if(!day||!E.list(p,{mode:'all',when:day}).some(x=>x.id===rows[0].id)){
+      $('#visit').setCustomValidity('请选开放日期，避开闭馆日和已过时段。');$('#visit').reportValidity();return;
+    }
+    rows=[{...rows[0],suggested:day}];
+  }
+  const text=E.ics(rows);
+  if(!text)return toast('没有仍可参加的活动。');
+  download('CityCue-'+c.id+'.ics','text/calendar;charset=utf-8',text);
+}
+function about(){
+  const src=[...new Set(c.events.map(e=>e.source))];
+  dialog('数据来源与隐私','<p>'+esc(c.name)+' · '+c.events.length+' 条公开记录 · '+esc(c.updated)+' 更新</p>'+
+    '<p>'+esc(src.join('、'))+'</p><p>维护者在后台整理公开资料。点击活动详情可查看原文与核对日期。门票、余位和临时调整以主办方为准。</p>'+
+    '<p>网站版会检查本站最新版本。下载的 HTML 只包含下载时的资料。浏览器按北京时间筛选有效活动。</p>'+
+    '<p>偏好、喜欢和关注的搜索保存在这台设备。全城和往期目录向所有人开放。只有你点击分享或复制后再粘贴，其他应用才能收到你选择的文本。</p>'+
+    '<p>在「我的偏好」中可以按城市清除记录。无痕模式或禁用存储时，关闭页面可能会丢失记录。</p>'+
+    '<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/bystreamzhang/citycue">项目源码与更新记录</a></p>');
+}
+$('#find').onsubmit=ev=>{
+  ev.preventDefault();go('all',{q:$('#q').value.trim()});
+};
+document.addEventListener('change',ev=>{
+  if(ev.target.id==='amount')brief(shareType,+ev.target.value);
+  if(ev.target.id==='visit')ev.target.setCustomValidity('');
+});
+document.addEventListener('click',async ev=>{
+  const b=ev.target.closest('[data-act]');if(!b)return;
+  const a=b.dataset.act, v=b.dataset.value||'', close=()=>{if(modal.open)modal.close()};
+  if(Object.hasOwn(titles,a)){close();return go(a)}
+  switch(a){
+    case 'refresh':location.reload();return;
+    case 'close':close();return;
+    case 'about':return about();
+    case 'city':return dialog('选择城市','<p class="sub">城市之间的偏好、喜欢和订阅各自保存。</p><div class="chips">'+data.cities.map(x=>btn('switch',esc(x.name),'chip',x.id,c.id===x.id)).join('')+'</div>');
+    case 'switch':close();return openCity(v);
+    case 'tag':return go('all',{tag:filters.tag===v?'':v});
+    case 'detail':return detail(+v);
+    case 'more':limit+=9;return render();
+    case 'love':{
+      const like=!p.stars.includes(v);
+      p.stars=toggle(p.stars,v);if(like)p.hidden=p.hidden.filter(id=>id!==v);
+      close();observe();render();return toast(like?'已喜欢 · 相关标签的推荐权重已提高':'已取消喜欢 · 标签权重已重算');
+    }
+    case 'hide':p.hidden=toggle(p.hidden,v);close();save();render();return toast('已更新推荐。「全城」仍保留所有活动。');
+    case 'prefs':return prefs();
+    case 'interest':draft.interests=toggle(draft.interests,v);b.classList.toggle('on');return;
+    case 'save':Object.assign(p,opts(),{interests:draft.interests,campus:$('#campus').checked});save();close();return go('forYou');
+    case 'reset':{
+      const {interests,area,when,budget,campus}=empty();
+      Object.assign(p,{interests,area,when,budget,campus});save();close();return go('forYou');
+    }
+    case 'restore':p.hidden=[];save();close();return go('forYou');
+    case 'clear':
+      if(confirm('清除当前城市的偏好、喜欢、隐藏记录、关注和动态？')){
+        p=empty();save();close();go('forYou');
+      }return;
+    case 'filter':return dialog('筛选活动',options(filters)+'<p class="sub">在全城目录中筛选。指定预算后会排除费用未知的活动。</p><div class="bar">'+btn('apply','应用筛选','primary')+btn('all','重置','pale')+'</div>');
+    case 'apply':{const o=opts();close();return go('all',{q:filters.q,tag:filters.tag,...o})}
+    case 'watch':p.watches=toggle(p.watches,filters.q);observe(filters.q);render();return toast(p.watches.includes(filters.q)?'已关注这次搜索':'已取消关注');
+    case 'updates':return updates();
+    case 'remove':p.watches=p.watches.filter(q=>q!==v);observe();return updates();
+    case 'replay':close();return go('all',{q:v});
+    case 'calendar':return calendar(v);
+    case 'one':sourceRows=[items[+v]];return brief('one');
+    case 'brief':sourceRows=null;return brief(filters.q||filters.tag||filters.budget>=0||filters.area!=='不限'||filters.when!=='不限'?'current':
+      ['saved','forYou'].includes(filters.mode)?filters.mode:filters.mode==='campus'?'current':'recent');
+    case 'group':return brief(v,shareCount);
+    case 'copy':case 'share':case 'txt':return transfer(a);
+  }
+});
+openCity(read('city'));
+window.addEventListener('storage',e=>{
+  if(e.key===prefix+'user.'+c.id){p=profile();render()}
+});
+function tick(){
+  if(document.hidden||modal.open||clock===now())return;
+  const d=now();const newDay=clock.slice(0,10)!==d.slice(0,10);
+  clock=d;E=window.CityEngine.create(c,d);if(newDay)observe();render();
+}
+setInterval(tick,60000);
+document.addEventListener('visibilitychange',tick);
+// The only automatic network request is version metadata on this same site.
+if(/^https?:$/.test(location.protocol)){
+  async function version(){
+    if(document.hidden)return;
+    try{
+      const r=await fetch('./version.json',{cache:'no-store',mode:'same-origin',credentials:'omit',redirect:'error'});
+      if(r.ok){
+        const {version}=await r.json();
+        if(/^[a-f0-9]{16}$/.test(version)&&version!==data.version)$('#fresh').hidden=false;
+      }
+    }catch{/* Offline reading stays available. */}
+  }
+  version();setInterval(version,300000);
+}
+})();

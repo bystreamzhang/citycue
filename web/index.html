@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14614f">
+<meta name="description" content="城里见 CityCue，浏览城市活动，发现周末去处。选标签、点喜欢，在自己的设备上生成推荐和可分享清单。">
+<title>城里见 CityCue · 城市活动指南</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head><body>
+<header><div class="frame top">
+<button class="logo" data-act="forYou" aria-label="城里见 首页"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="13" fill="#12614f"/><circle cx="26" cy="14" r="6" fill="#ffbd5a"/><path d="M7 23c8-10 16 13 28-1M9 29c6-7 13 11 24-1" stroke="white" fill="none" stroke-width="3" stroke-linecap="round"/></svg><b>城里见</b><em>CityCue</em></button>
+<button id="city" class="loc" data-act="city"></button>
+<nav id="nav" aria-label="活动频道"></nav>
+<div class="tools"><button class="round" data-act="updates" id="updates" aria-label="订阅与动态"><span data-icon="bell"></span></button><button class="pale" data-act="prefs"><span data-icon="tune"></span>我的偏好</button></div>
+</div></header>
+<main class="frame">
+<div class="status" id="mem" hidden>浏览器不允许本地存储，偏好和喜欢只能保留到关闭本页。</div>
+<div class="status" id="fresh" hidden>城市内容已更新。<button data-act="refresh">查看新版</button></div>
+<section id="hero"><div class="overline" id="day"></div>
+<h1 id="headline">今天，去哪玩？</h1>
+<p id="intro">从展览到现场演出，选一件想做的事。</p>
+<form id="find"><span data-icon="search"></span><input id="q" type="search" autocomplete="off" aria-label="搜索全城活动" maxlength="150" placeholder="搜活动、场地或时间"><button class="primary" type="submit">搜全城</button></form>
+</section>
+<div class="filters" id="filters"></div>
+<section><div class="sectionHead"><h2 id="head"></h2><div class="tools"><button id="sub" data-act="watch" hidden>关注搜索</button><button class="primary" data-act="brief"><span data-icon="list"></span>生成活动清单</button></div></div>
+<div id="caption"></div>
+<div id="rows" aria-live="polite"></div>
+<div id="more"></div></section>
+<footer><div><b>城里见 CityCue</b><span id="edition"></span></div><button data-act="about">数据来源与隐私</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请在浏览器启用 JavaScript，查看活动和生成推荐。</noscript>
+<script type="application/json" id="publicData">/*CATALOG*/</script>
+<!--SCRIPTS-->
+</body></html>
