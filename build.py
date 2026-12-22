@@ -11,6 +11,14 @@ ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
 
 
+def embedded(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False).replace("<", "\\u003c")
+
+
+def atlas_data():
+    return {path.stem[6:]:catalog.parse(path.read_bytes()) for path in sorted(WEB.glob("atlas-*.json"))}
+
+
 def render(data):
     def read(name):
         return (WEB / name).read_text(encoding="utf-8")
@@ -26,6 +34,7 @@ def render(data):
         raise ValueError("Unexpected script delimiter")
     markup = read("index.html").replace("/*STYLE*/", style).replace(
         "<!--SCRIPTS-->", "\n".join("<script>" + code + "</script>" for code in scripts))
+    markup = markup.replace("/*ATLAS*/", embedded(atlas_data()))
     version = hashlib.sha256((markup + encoded).encode()).hexdigest()[:16]
     payload = json.dumps({**data, "version": version}, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     return markup.replace("/*CATALOG*/", payload.replace("<", "\\u003c")), version

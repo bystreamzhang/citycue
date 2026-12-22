@@ -1,4 +1,4 @@
-// Web Mercator projection. Only request visible OSM tiles after the user opens the map.
+// WGS84 points and local artwork share one projection. Nothing is fetched.
 (function(){
 'use strict';
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -8,8 +8,8 @@ function fit(points,width,height){
   const pl=points.map(x=>proj(x.geo));
   if(!pl.length)return null;
   const bounds=[0,1].map(i=>[Math.min(...pl.map(o=>o[i])),Math.max(...pl.map(o=>o[i]))]);
-  let z=15;
-  while(z>6&&bounds.some(([l,r],i)=>(r-l)*scale(z)>(i?height:width)-104))z--;
+  const span=bounds.map(([a,b])=>b-a);
+  const z=clamp(Math.log2(Math.min(Math.max(96,width-110)/(256*span[0]),Math.max(96,height-105)/(256*span[1]))),6,12.6);
   return {z,center:bounds.map(([l,r])=>(l+r)/2)};
 }
 function groups(points,s,w,h){
@@ -23,32 +23,84 @@ function groups(points,s,w,h){
   }
   return out;
 }
+function basemap(atlas,state,w,h,pins){
+  const d=scale(state.z);
+  const xy=([lon,lat])=>proj({lon,lat}).map((n,i)=>Math.round((n-state.center[i])*d+(i?h:w)/2));
+  const lines=(key,closed=false)=>(atlas[key]||[]).map(section=>
+    'M'+section.map(pt=>xy(pt).join(' ')).join('L')+(closed?'Z':'')).join('');
+  const layer=(key,fill,outline,size,extra='',closed=false)=>{
+    const points=lines(key,closed);
+    return points?'<path fill="'+fill+'" stroke="'+outline+'" stroke-width="'+size+'" '+extra+' d="'+points+'"/>':'';
+  };
+  const factor=clamp(2**((state.z-10)*0.28),0.72,2.2);
+  const shapes=layer('park','#cfe6c3','#c1deb9',1,'',true)+
+    layer('water','#a7dbea','#94cddf',1,'',true)+layer('river','none','#a7dbea',3.6*factor)+layer('land','#f6f2e7','none',0,'',true)+
+    layer('minor','none','#fffefc',2.4*factor)+layer('road','none','#e1d6b9',5.2*factor)+
+    layer('road','none','#fffef7',3.8*factor)+layer('rail','none','#afa99e',1.5*factor,'stroke-dasharray="5 4"');
+  // Reserve the controls, north arrow and all activity buttons before placing text.
+  const taken=[[0,0,66,143],[w-55,0,w,61],[0,h-48,w,h],
+    ...pins.map(p=>[p.x-21,p.y-21,p.x+21,p.y+21])];
+  const labels=[],seen=new Set();
+  function write(x,y,name,kind,move){
+    const sz=kind==='district'?(w>450?16:14):kind==='venue'?12:13;
+    const half=name.length*sz/2+4;
+    if(seen.has(name))return;
+    const opts=move?[[x,y+30],[x,y-30],[x+half+21,y],[x-half-21,y]]:[[x,y]];
+    for(const [cx,cy] of opts){
+      const a=cx-half,b=cy-sz/2-4,u=cx+half,v=cy+sz/2+4;
+      if(a<3||u>w-3||b<3||v>h-3||taken.some(([l,t,r,k])=>a<r&&u>l&&b<k&&v>t))continue;
+      labels.push('<text x="'+cx+'" y="'+cy+'" class="label-'+esc(kind)+'" font-size="'+sz+'">'+esc(name)+'</text>');
+      seen.add(name);taken.push([a,b,u,v]);break;
+    }
+  }
+  const towns=(atlas.labels||[]).filter(e=>e[4]<=Math.round(state.z)).sort((a,b)=>a[4]-b[4]);
+  const label=entry=>write(...xy(entry),entry[2],entry[3],false);
+  towns.filter(e=>e[3]==='district'||e[3]==='water').forEach(label);
+  for(const p of pins){
+    const names=new Set(p.entries.map(o=>o.geo.label.split(' · ')[0]));
+    if(names.size===1){
+      const name=names.values().next().value;
+      if(name.length<=14)write(p.x,p.y,name,'venue',true);
+    }
+  }
+  towns.filter(e=>e[3]!=='district'&&e[3]!=='water').forEach(label);
+  return '<svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 '+w+' '+h+'" stroke-linejoin="round" stroke-linecap="round">'+
+    shapes+'<g text-anchor="middle" dominant-baseline="central" stroke="#fffdf6" stroke-width="3.4" paint-order="stroke" font-weight="600">'+labels.join('')+'</g></svg>';
+}
 function mount(root,items,select,city){
   const positions=items.map((e,i)=>({e,i,geo:e.geo})).filter(o=>o.geo);
   const count=items.length-positions.length;
-  const online=location.protocol==='https:'||location.protocol==='http:';
+  const atlas=JSON.parse($('#atlasData')?.textContent||'{}')[city.id]||{};
   const row=({e,i,geo})=>'<button class="place" data-act="detail" data-value="'+i+'"><b>'+esc(e.title)+'</b><span>'+
     esc(geo?(geo.precision==='area'?'约在 · ':'')+geo.label:'位置待核实 · '+e.place)+'</span></button>';
   const all=items.map((e,i)=>row({e,i,geo:e.geo})).join('');
   root.innerHTML='<div class="atlas"><div class="mapbox" id="mapbox" role="region" aria-label="'+esc(city.name)+'活动地图">'+
-    '<div id="tiles"></div><div id="pins"></div><div id="offlineMap" hidden>底图暂不可用 · 按经纬度显示点位</div>'+
+    '<div id="drawing"></div><div id="pins"></div><span class="north" aria-hidden="true">北</span>'+
     '<div class="mapbuttons"><button id="zin" aria-label="放大">＋</button><button id="zout" aria-label="缩小">−</button><button id="zhome">全览</button></div>'+
-    '<a class="attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>'+
+    '<div class="mapcredit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://mapcarta.com/" target="_blank" rel="noopener noreferrer">Mapcarta</a></div><div class="mapname">'+esc(city.name)+' · 活动示意图</div><div class="keymap">场馆<i></i>大致位置</div></div>'+
     '<div class="rail"><div id="maphead"></div><div id="routes"></div></div></div>';
   const box=$('#mapbox');if(!box)return ()=>{};
   const info=$('#maphead'),routes=$('#routes');
   function showAll(){
-    info.innerHTML='<b>'+positions.length+' 项已定位</b>'+(count?' · '+count+' 项待核实':'');
+    info.innerHTML='<b>'+positions.length+' 项已定位</b>'+(count?' · '+count+' 项未标点':'');
     routes.innerHTML=all;routes.scrollTop=0;
   }
   showAll();
   if(!positions.length){box.innerHTML='<div class="empty">暂无已核实的位置</div>';return ()=>{}}
-  let w=box.clientWidth,h=box.clientHeight, state=fit(positions,w,h), drag=null, generation=0;
-  const tiles=$('#tiles'),pins=$('#pins'),banner=$('#offlineMap');
+  let w=box.clientWidth,h=box.clientHeight, state=fit(positions,w,h), drag=null;
+  const drawing=$('#drawing'),pins=$('#pins');
+  const pts=positions.map(o=>proj(o.geo));
+  const edges=[0,1].map(i=>[Math.min(...pts.map(p=>p[i])),Math.max(...pts.map(p=>p[i]))]);
+  const home=()=>fit(positions,w,h);
   function draw(){
-    const {z,center}=state, d=scale(z), left=center[0]*d-w/2,top=center[1]*d-h/2;
-    const token=++generation;
+    if(!(w&&h))return;
+    const min=home().z;
+    state.z=clamp(state.z,min,14);
+    state.center=state.center.map((v,i)=>clamp(v,edges[i][0],edges[i][1]));
+    $('#zin').disabled=state.z>=14;
+    $('#zout').disabled=state.z<=min;
     const gs=groups(positions,state,w,h);
+    drawing.innerHTML=basemap(atlas,state,w,h,gs);
     pins.innerHTML=gs.map(({x,y,entries},i)=>{
       const label=entries.length>1?entries.length+' 项活动':entries[0].e.title;
       const kind=entries.length>1?'group':entries[0].geo.precision;
@@ -60,30 +112,18 @@ function mount(root,items,select,city){
       const entries=gs[Number(b.dataset.point)].entries;
       if(entries.length===1)return select(entries[0].i);
       routes.innerHTML=entries.map(row).join('');routes.scrollTop=0;
-      info.innerHTML='<b>这里有 '+entries.length+' 项</b><button id="allpins">显示全部</button>';
-      $('#allpins').onclick=showAll;
+      pins.querySelectorAll('.pin').forEach(node=>node.classList.toggle('chosen',node===b));
+      const focus=fit(entries,w,h);
+      const expand=state.z<14 && entries.some(o=>o.geo.lon!==entries[0].geo.lon||o.geo.lat!==entries[0].geo.lat);
+      info.innerHTML='<b>这里有 '+entries.length+' 项</b>'+(expand?'<button id="nearby">放大此处</button>':'')+'<button id="allpins">显示全部</button>';
+      if(expand)$('#nearby').onclick=()=>{state={center:focus.center,z:Math.min(14,Math.max(state.z+1,focus.z))};draw();$('#nearby').hidden=true};
+      $('#allpins').onclick=()=>{showAll();draw()};
       if(w<620)info.scrollIntoView({block:'nearest'});
     };
-    const show=online;
-    banner.hidden=show;
-    const batch=document.createDocumentFragment();
-    if(show){
-      for(let y=Math.floor(top/256);y<=Math.floor((top+h-1)/256);y++){
-        for(let x=Math.floor(left/256);x<=Math.floor((left+w-1)/256);x++){
-          if(x<0||y<0||x>=2**z||y>=2**z)continue;
-          const img=document.createElement('img');
-          img.width=img.height=256;img.alt='';img.draggable=false;
-          img.style.left=(x*256-left)+'px';img.style.top=(y*256-top)+'px';
-          img.referrerPolicy='strict-origin-when-cross-origin';
-          img.onerror=()=>{img.hidden=true;if(token===generation)banner.hidden=false};
-          img.src='https://tile.openstreetmap.org/'+z+'/'+x+'/'+y+'.png';batch.append(img);
-        }
-      }
-    }
-    tiles.replaceChildren(batch);
+
   }
   function zoom(step){
-    state.z=clamp(state.z+step,6,18);draw();
+    state.z+=step;draw();
   }
   $('#zin').onclick=()=>zoom(1);$('#zout').onclick=()=>zoom(-1);
   $('#zhome').onclick=()=>{state=fit(positions,w,h);showAll();draw()};
@@ -93,12 +133,12 @@ function mount(root,items,select,city){
   };
   box.onpointermove=ev=>{
     if(!drag||drag.id!==ev.pointerId)return;
-    tiles.style.transform=pins.style.transform='translate('+(ev.clientX-drag.x)+'px,'+(ev.clientY-drag.y)+'px)';
+    drawing.style.transform=pins.style.transform='translate('+(ev.clientX-drag.x)+'px,'+(ev.clientY-drag.y)+'px)';
   };
   box.onpointerup=box.onpointercancel=ev=>{
     if(!drag||drag.id!==ev.pointerId)return;
     const delta=[ev.clientX-drag.x,ev.clientY-drag.y];drag=null;
-    tiles.style.transform=pins.style.transform='';
+    drawing.style.transform=pins.style.transform='';
     state.center=state.center.map((v,i)=>clamp(v-delta[i]/scale(state.z),0,1));draw();
   };
   const observer=new ResizeObserver(()=>{
@@ -106,7 +146,7 @@ function mount(root,items,select,city){
     w=box.clientWidth;h=box.clientHeight;state=fit(positions,w,h);draw();
   });
   observer.observe(box);draw();
-  return ()=>{observer.disconnect();generation++};
+  return ()=>observer.disconnect();
 }
-window.CityMap={proj,fit,groups,mount};
+window.CityMap={proj,fit,groups,basemap,mount};
 })();

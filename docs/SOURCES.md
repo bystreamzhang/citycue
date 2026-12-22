@@ -38,6 +38,6 @@
 
 福州由维护者 Agent 核验 [福建省文旅厅演出信息](https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/)、[福州市文旅局](https://wlj.fuzhou.gov.cn/)、[东南网专题](https://www.fjsen.com/zhuanti/node_320202.htm)、秀动等公开来源。武汉的五类列表采集器仍可单独运行。福州不调用武汉适配器。
 
-- 地图用 WGS84。场馆与近似区域分开标注。每个点保留定位依据。底图和部分坐标来自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，地图衍生数据适用 ODbL。地图只在网站地图模式下请求可见图块。离线仅提供相对位置示意。
+- 地图用 WGS84。场馆与近似区域分开标注。每个点保留定位依据。示意图坐标参考 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) 和 [Mapcarta](https://mapcarta.com/)，地图衍生数据适用 ODbL。[武汉](../web/atlas-wuhan.json)与[福州](../web/atlas-fuzhou.json)分别保存按公开锚点手绘的概略水系、街道、绿地和地名。武汉参考[城市地物](https://mapcarta.com/15963448)，福州参考[城市地物](https://mapcarta.com/W481562223)及维基百科的桥梁、车站坐标。内置矢量示意图仅供查看相对位置，未绘制行政边界，无导航功能。活动更新后自动重新计算点位。
 - 配图按主办方海报、活动资料图、场地配图、内置插画的顺序选用。只使用公开宣传资料，并保留图源和署名。原图版权归原作者所有。需要纠错或移除可通过项目 issue 联系维护者。图源覆盖不等于缓存下载成功率。下载统计见每次构建日志。
 - 体验来自公开游记、点评、访谈、观众留言等。以简短转述呈现，保留出处、时间和原链接。往届、其他场次或场馆反馈不代表本期实况。平台要求登录、原文无法打开、日期不确定时不采纳。

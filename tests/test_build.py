@@ -33,5 +33,17 @@ class StaticRelease(unittest.TestCase):
             self.assertNotIn('LUOYU_MODEL',page)
             self.assertNotIn('/api/',page)
             self.assertEqual(page.count("fetch("),1)
+            self.assertNotIn("tile.openstreetmap",page)
+            atlas=json.loads(re.search(r'id="atlasData">(.*?)</script>',page,re.S)[1])
+            for name in ("wuhan","fuzhou"):
+                self.assertTrue(atlas[name]["water"])
+                self.assertTrue(atlas[name]["labels"])
+                for layer in ("land","water","park","river","road","minor","rail"):
+                    for segment in atlas[name][layer]:
+                        self.assertGreaterEqual(len(segment), 3 if layer in ("land","water","park") else 2)
+                        for x,y in segment:
+                            self.assertTrue(110 < x < 125 and 20 < y < 35)
+                for x,y,text,kind,z in atlas[name]["labels"]:
+                    self.assertTrue(text and kind in ("district","poi","water","park") and 6<=z<=15)
             self.assertIn("fetch('./version.json'",page)
             self.assertIn("credentials:'omit'",page)

@@ -73,6 +73,7 @@ function openCity(id){
   $('#headline').textContent='今天，'+c.name+'去哪玩？';
   $('#q').placeholder=c.id==='wuhan'?'周末光谷免费展览':'搜活动、场地或时间';
   $('#edition').textContent=c.name+'站 · 资料更新于 '+c.updated;
+  $('#listed').textContent=c.events.length+' 条公开记录';
   observe();go('forYou');
 }
 function go(mode,extra={}){
@@ -137,7 +138,12 @@ function render(){
     personal?btn('prefs',ic('spark',16)+(p.interests.length||saved?'查看推荐依据':'选兴趣标签'),'link') :
     mode==='saved'?btn('calendar','导出喜欢的日程','link'):'';
   if(releaseMap){releaseMap();releaseMap=null}
-  $('#layout').innerHTML=ic(mapOn?'list':'pin',16)+(mapOn?'列表':'地图');
+  $('#layout').innerHTML=mapOn?ic('list',19)+'列表':
+    '<svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true" stroke-linejoin="round">'+
+    '<path d="M2 8 9 5l8 3 7-3v15l-7 3-8-3-7 3Z" fill="#fffdf4" stroke="#116753" stroke-width="1.7"/>'+
+    '<path d="M9 5v15l8 3V8Z" fill="#93d5b6"/><path d="m3 16 6-4 8 5 6-4" fill="none" stroke="#3a998b" stroke-width="1.4"/>'+
+    '<path d="M16 15S10.5 9.7 10.5 6a5.5 5.5 0 1 1 11 0c0 3.7-5.5 9-5.5 9Z" fill="#df5f26" stroke="#fff" stroke-width="1.1"/>'+
+    '<circle cx="16" cy="6" r="2" fill="white"/></svg>地图';
   $('#layout').setAttribute?.('aria-pressed',String(mapOn));
   $('#rows').className=mapOn?'mapview':'';
   $('#more').hidden=mapOn;
@@ -238,7 +244,7 @@ function about(){
   const src=[...new Set(c.events.map(e=>e.source))];
   dialog('数据来源与隐私','<p>'+esc(c.name)+' · '+c.events.length+' 条公开记录 · '+esc(c.updated)+' 更新</p>'+
     '<p>'+esc(src.join('、'))+'</p><p>维护者在后台整理公开资料。点击活动详情可查看原文与核对日期。门票、余位和临时调整以主办方为准。</p>'+
-    '<p>按北京时间筛选。地图加载 OpenStreetMap 图块，部分宣传图来自原站。</p>'+
+    '<p>按北京时间筛选。地图是内置示意图，部分宣传图来自原站。</p>'+
     '<p>偏好、点赞和订阅只保存在本机。外部分享由你发起。</p>'+
     '<p>在「我的偏好」中可以按城市清除记录。无痕模式或禁用存储时，关闭页面可能会丢失记录。</p>'+
     '<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/bystreamzhang/citycue">项目源码与更新记录</a></p>');
@@ -297,17 +303,30 @@ document.addEventListener('click',async ev=>{
   }
 });
 openCity(read('city'));
+function countLocal(){
+  const last=read('opens');
+  const next=Number.isSafeInteger(last)&&last>=0?last+1:1;
+  write('opens',next);
+  if(!unsaved.has('opens'))$('#localOpens').textContent='本机访问 '+next.toLocaleString('zh-CN')+' 次';
+}
+if(!document.hidden)countLocal();
+else document.addEventListener('visibilitychange',()=>{if(!document.hidden)countLocal()},{once:true});
 window.addEventListener('storage',e=>{
   if(e.key===prefix+'user.'+c.id){p=profile();render()}
 });
 function tick(){
   if(document.hidden||modal.open||clock===now())return;
   const d=now();const newDay=clock.slice(0,10)!==d.slice(0,10);
-  clock=d;E=window.CityEngine.create(c,d);if(newDay)observe();render();
+  clock=d;E=window.CityEngine.create(c,d);if(newDay)observe();
+  if(mapOn&&!newDay){
+    const next=E.list(p,filters);
+    if(items.length===next.length&&items.every((e,i)=>next[i].id===e.id))return;
+  }
+  render();
 }
 setInterval(tick,60000);
 document.addEventListener('visibilitychange',tick);
-// The only automatic network request is version metadata on this same site.
+// Poll same-origin version metadata. Polling never triggers a visitor count.
 if(/^https?:$/.test(location.protocol)){
   async function version(){
     if(document.hidden)return;

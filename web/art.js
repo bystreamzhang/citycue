@@ -1,6 +1,8 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const paths={
+people:'M12 21v-2a5 5 0 0 0-5-5H6a5 5 0 0 0-5 5v2M10.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M15 3.5a4 4 0 0 1 0 7.5M16 14a6 6 0 0 1 6 6v1',
+views:'M2 12Q12-4 22 12Q12 28 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
 copy:'M8 8h13v13H8zM16 5V3H3v13h2',
 share:'M4 12v8h16v-8M12 15V3m-5 5 5-5 5 5',
 list:'M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1',
