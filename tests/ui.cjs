@@ -295,6 +295,16 @@ async function run() {
     const removed=boot({db:a.db,data});await removed.act('updates');
     assert.match(removed.dialog(),/已移出目录，请核实 · 南岸音乐会/);
   });
+  await test('local visits count page opens only, never change cities or interact with the network',async()=>{
+    const a=boot();assert.equal(a.get('localOpens').textContent,'本机访问 1 次');
+    await changeCity(a,'other');
+    assert.equal(a.get('listed').textContent,'1 条公开记录');
+    assert.equal(a.get('localOpens').textContent,'本机访问 1 次');
+    assert.equal(a.calls.net.length,0);
+    const b=boot({db:a.db});
+    assert.equal(b.get('localOpens').textContent,'本机访问 2 次');
+    assert.equal(boot({blocked:true}).get('localOpens').textContent,'');
+  });
   await test('map switch, article, credited image and review period',async()=>{
     const data=fixture(),e=data.cities[0].events[0];
     e.geo={label:'示例馆',lat:30.59,lon:114.33,precision:'area',source:e.url};
@@ -302,6 +312,8 @@ async function run() {
     e.reviews=[{platform:'观众访谈',url:e.url,date:'2025-05-01',period:'previous',summary:'示例回顾'}];
     const a=boot({data});
     a.search('甲馆');await a.act('map');assert.match(a.body(),/id="mapbox"/);
+    assert.match(a.body(),/活动示意图/);assert.match(a.body(),/id="zcore"/);
+    assert.ok(a.body().indexOf('id="zin"')<a.body().indexOf('id="mapbox"'));
     await a.act('map');assert.match(a.body(),/a.jpg/);
     await a.act('detail',0);
     assert.match(a.dialog(),/往届活动/);assert.match(a.dialog(),/大致区域/);

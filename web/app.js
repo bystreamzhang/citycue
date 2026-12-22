@@ -245,7 +245,7 @@ function about(){
   dialog('数据来源与隐私','<p>'+esc(c.name)+' · '+c.events.length+' 条公开记录 · '+esc(c.updated)+' 更新</p>'+
     '<p>'+esc(src.join('、'))+'</p><p>维护者在后台整理公开资料。点击活动详情可查看原文与核对日期。门票、余位和临时调整以主办方为准。</p>'+
     '<p>按北京时间筛选。地图是内置示意图，部分宣传图来自原站。</p>'+
-    '<p>偏好、点赞和订阅只保存在本机。外部分享由你发起。</p>'+
+    '<p>访问次数仅统计当前浏览器打开首页的次数。访问次数、偏好、点赞和订阅都保存在本机。</p>'+
     '<p>在「我的偏好」中可以按城市清除记录。无痕模式或禁用存储时，关闭页面可能会丢失记录。</p>'+
     '<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/bystreamzhang/citycue">项目源码与更新记录</a></p>');
 }

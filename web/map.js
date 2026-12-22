@@ -37,8 +37,8 @@ function basemap(atlas,state,w,h,pins){
     layer('water','#a7dbea','#94cddf',1,'',true)+layer('river','none','#a7dbea',3.6*factor)+layer('land','#f6f2e7','none',0,'',true)+
     layer('minor','none','#fffefc',2.4*factor)+layer('road','none','#e1d6b9',5.2*factor)+
     layer('road','none','#fffef7',3.8*factor)+layer('rail','none','#afa99e',1.5*factor,'stroke-dasharray="5 4"');
-  // Reserve the controls, north arrow and all activity buttons before placing text.
-  const taken=[[0,0,66,143],[w-55,0,w,61],[0,h-48,w,h],
+  // Reserve all activity buttons before placing labels.
+  const taken=[
     ...pins.map(p=>[p.x-21,p.y-21,p.x+21,p.y+21])];
   const labels=[],seen=new Set();
   function write(x,y,name,kind,move){
@@ -46,6 +46,7 @@ function basemap(atlas,state,w,h,pins){
     const half=name.length*sz/2+4;
     if(seen.has(name))return;
     const opts=move?[[x,y+30],[x,y-30],[x+half+21,y],[x-half-21,y]]:[[x,y]];
+    if(kind==='district')opts.push([x,y-18],[x,y+18],[x-19,y],[x+19,y]);
     for(const [cx,cy] of opts){
       const a=cx-half,b=cy-sz/2-4,u=cx+half,v=cy+sz/2+4;
       if(a<3||u>w-3||b<3||v>h-3||taken.some(([l,t,r,k])=>a<r&&u>l&&b<k&&v>t))continue;
@@ -74,10 +75,15 @@ function mount(root,items,select,city){
   const row=({e,i,geo})=>'<button class="place" data-act="detail" data-value="'+i+'"><b>'+esc(e.title)+'</b><span>'+
     esc(geo?(geo.precision==='area'?'约在 · ':'')+geo.label:'位置待核实 · '+e.place)+'</span></button>';
   const all=items.map((e,i)=>row({e,i,geo:e.geo})).join('');
-  root.innerHTML='<div class="atlas"><div class="mapbox" id="mapbox" role="region" aria-label="'+esc(city.name)+'活动地图">'+
-    '<div id="drawing"></div><div id="pins"></div><span class="north" aria-hidden="true">北</span>'+
-    '<div class="mapbuttons"><button id="zin" aria-label="放大">＋</button><button id="zout" aria-label="缩小">−</button><button id="zhome">全览</button></div>'+
-    '<div class="mapcredit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://mapcarta.com/" target="_blank" rel="noopener noreferrer">Mapcarta</a></div><div class="mapname">'+esc(city.name)+' · 活动示意图</div><div class="keymap">场馆<i></i>大致位置</div></div>'+
+  root.innerHTML='<div class="atlas"><div class="mapcolumn">'+
+    '<div class="mapbar"><div class="mapname">'+esc(city.name)+' · 活动示意图</div>'+
+    '<div class="mapbuttons" role="group" aria-label="地图范围与缩放">'+
+    '<button id="zcore">城区</button><button id="zhome">全览</button>'+
+    '<button id="zout" aria-label="缩小">−</button><button id="zin" aria-label="放大">＋</button></div></div>'+
+    '<div class="mapbox" id="mapbox" role="region" aria-label="'+esc(city.name)+'活动地图">'+
+    '<div id="drawing"></div><div id="pins"></div></div>'+
+    '<div class="maplegend"><div class="keymap">场馆<i></i>大致位置</div>'+
+    '<div class="mapcredit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://mapcarta.com/" target="_blank" rel="noopener noreferrer">Mapcarta</a></div></div></div>'+
     '<div class="rail"><div id="maphead"></div><div id="routes"></div></div></div>';
   const box=$('#mapbox');if(!box)return ()=>{};
   const info=$('#maphead'),routes=$('#routes');
@@ -86,12 +92,16 @@ function mount(root,items,select,city){
     routes.innerHTML=all;routes.scrollTop=0;
   }
   showAll();
-  if(!positions.length){box.innerHTML='<div class="empty">暂无已核实的位置</div>';return ()=>{}}
+  if(!positions.length){box.parentNode.querySelector('.mapbuttons').hidden=true;box.innerHTML='<div class="empty">暂无已核实的位置</div>';return ()=>{}}
   let w=box.clientWidth,h=box.clientHeight, state=fit(positions,w,h), drag=null;
   const drawing=$('#drawing'),pins=$('#pins');
   const pts=positions.map(o=>proj(o.geo));
   const edges=[0,1].map(i=>[Math.min(...pts.map(p=>p[i])),Math.max(...pts.map(p=>p[i]))]);
   const home=()=>fit(positions,w,h);
+  const bounds={wuhan:[114.18,30.46,114.48,30.67],fuzhou:[119.26,26.02,119.36,26.115]}[city.id];
+  const core=positions.filter(({geo:g})=>bounds&&g.lon>=bounds[0]&&g.lon<=bounds[2]&&g.lat>=bounds[1]&&g.lat<=bounds[3]);
+  $('#zcore').hidden=!core.length||core.length===positions.length;
+  $('#zcore').onclick=()=>{state=fit(core,w,h);showAll();draw()};
   function draw(){
     if(!(w&&h))return;
     const min=home().z;
@@ -100,6 +110,11 @@ function mount(root,items,select,city){
     $('#zin').disabled=state.z>=14;
     $('#zout').disabled=state.z<=min;
     const gs=groups(positions,state,w,h);
+    if(!$('#allpins')){
+      const inView=gs.reduce((sum,g)=>sum+g.entries.length,0);
+      if(inView<positions.length)info.innerHTML='<b>图内 '+inView+' 项 · 共定位 '+positions.length+' 项</b>';
+      else info.innerHTML='<b>'+positions.length+' 项已定位</b>'+(count?' · '+count+' 项未标点':'');
+    }
     drawing.innerHTML=basemap(atlas,state,w,h,gs);
     pins.innerHTML=gs.map(({x,y,entries},i)=>{
       const label=entries.length>1?entries.length+' 项活动':entries[0].e.title;
@@ -143,7 +158,7 @@ function mount(root,items,select,city){
   };
   const observer=new ResizeObserver(()=>{
     if(box.clientWidth===w&&box.clientHeight===h)return;
-    w=box.clientWidth;h=box.clientHeight;state=fit(positions,w,h);draw();
+    w=box.clientWidth;h=box.clientHeight;state=home();showAll();draw();
   });
   observer.observe(box);draw();
   return ()=>observer.disconnect();
