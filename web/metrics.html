@@ -28,6 +28,19 @@ a,summary,button{touch-action:manipulation}
 footer{padding:23px 0 40px;color:#58716a;font-size:.9rem}
 .code{font:13px/1.4 monospace;overflow-wrap:anywhere}
 .status{display:inline-block;color:var(--ink);background:#dfefe9;border-radius:20px;padding:4px 10px;font-size:.82rem}
+#traffic{margin:16px 0 0;font-variant-numeric:tabular-nums}
+#traffic h2{margin:0}#traffic p{margin-top:6px}
+.trafficBody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin:16px 0 0}
+.trafficTotals{display:flex;gap:12px 24px;justify-content:space-between;flex-wrap:wrap}
+.trafficTotals b{display:block;font-size:1.55rem;overflow-wrap:anywhere;line-height:1.45}
+.pv,.uv{display:flex;align-items:center;gap:6px}
+.pv:before,.uv:before{content:"";width:16px;border-top:3px solid var(--ink)}
+.uv:before{border-top:3px dashed #a05020}
+#trend{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px;font-size:.76rem;color:var(--soft)}
+#trend .axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right;line-height:1;height:84px}
+#trend svg{width:100%;height:84px;display:block}
+#traffic [hidden]{display:none}#traffic summary{color:var(--ink)}
+@media(max-width:820px){.trafficBody{grid-template-columns:minmax(0,1fr);gap:12px}.trafficTotals{justify-content:flex-start;gap:10px 18px}.trafficTotals b{font-size:1.25rem}}
 @media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.kpis .panel{padding:15px}.kpis b{font-size:1.49rem}.kpis,.cols{gap:10px}section{padding:15px}.inputs{gap:6px}.inputs label{font-size:.8rem}}
 </style></head>
 <body><header><div class="top wrap"><a class="brand" href="./">城里见 CityCue</a><a href="https://github.com/bystreamzhang/citycue/actions">发布记录</a></div></header>
@@ -47,9 +60,28 @@ footer{padding:23px 0 40px;color:#58716a;font-size:.9rem}
 <section><div class="bar"><h2>运行记录</h2><p>选择日期可查看该批次</p></div>
 <div class="scroll"><table><thead><tr><th>结束时间</th><th>方式</th><th>状态</th><th>新增</th><th>修订</th><th>撤销</th><th>复核</th><th>耗时</th><th>Token</th><th>估价 USD</th></tr></thead><tbody id="history"></tbody></table></div>
 <p>用量和耗时按整次运行统计，切换城市时不会拆分。缺失字段显示为「—」。只更新核对日计作复核。</p></section>
+<section id="traffic" aria-labelledby="visitTitle">
+<div class="bar"><h2 id="visitTitle">首页访问</h2><a href="https://github.com/bystreamzhang/citycue/blob/master/metrics/traffic.json">全部快照</a></div>
+<p id="visitStamp">等待首条记录。发布时每天最多保存一次全站汇总，实时计数请看首页底部。</p>
+<div id="visitData" hidden>
+<div class="trafficBody">
+<div class="trafficTotals">
+<div><h3 class="pv">累计访问</h3><b id="visitPV"></b></div>
+<div><h3 class="uv">估算访客</h3><b id="visitUV"></b></div>
+<div><h3>上次记录后新增</h3><b id="visitDelta"></b></div>
+</div>
+<div id="trend" hidden></div>
+</div>
+<details><summary id="visitLabel">查看历史记录</summary>
+<div class="scroll"><table aria-label="首页流量快照"><thead><tr><th>记录时间（北京）</th><th>累计访问</th><th>估算累计访客</th><th>访问增量</th></tr></thead>
+<tbody id="visitRows"></tbody></table></div>
+<p>访客按网络及浏览器信息近似去重。增量为相邻两次记录的访问次数之差，间隔可能超过一天。</p></details>
+</div>
+</section>
 <footer>最近 90 批 · <a href="https://github.com/bystreamzhang/citycue/tree/master/metrics/runs">完整归档</a> · <a href="https://github.com/bystreamzhang/citycue/blob/master/docs/METRICS.md">指标定义</a></footer>
 </main>
 <script type="application/json" id="runs">/*RUNS*/</script>
+<script type="application/json" id="trafficData">/*TRAFFIC*/</script>
 <script>
 const $=id=>document.getElementById(id),rows=JSON.parse($('runs').textContent);
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -99,4 +131,38 @@ $('export').onclick=()=>{
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));a.download='CityCue-runs.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 };
 draw();
+function drawTraffic(history){
+  if(!history.length)return;
+  const last=history.length-1,current=history[last];
+  const increase=i=>{
+    if(!i)return '—';
+    const change=history[i].pv-history[i-1].pv;
+    return change<0?'计数回退':change===0?'0':'+'+show(change);
+  };
+  $('visitStamp').textContent='全站合计 · '+stamp(current.at)+' 北京时间 · 不随城市和批次切换';
+  $('visitData').hidden=false;
+  $('visitPV').textContent=show(current.pv);
+  $('visitUV').textContent=show(current.uv);
+  $('visitDelta').textContent=increase(last);
+  $('visitLabel').textContent='查看最近 '+history.length+' 条记录';
+  $('visitRows').innerHTML=history.map((r,i)=>'<tr><td>'+esc(stamp(r.at))+'</td><td>'+show(r.pv)+
+    '</td><td>'+show(r.uv)+'</td><td>'+increase(i)+'</td></tr>').reverse().join('');
+  if(!last)return;
+  const series=history.slice(-30),first=series[0],start=Date.parse(first.at);
+  const span=Date.parse(current.at)-start,peak=Math.max(1,...series.flatMap(r=>[r.pv,r.uv]));
+  if(!(span>0))return;
+  const points=key=>series.map(r=>{
+    const x=100*(Date.parse(r.at)-start)/span,y=78-72*r[key]/peak;
+    return x.toFixed(3)+','+y.toFixed(3);
+  }).join(' ');
+  const from=esc(first.at.slice(0,10)),to=esc(current.at.slice(0,10));
+  $('trend').hidden=false;
+  $('trend').innerHTML='<div class="axis"><span>'+show(peak)+'</span><span>0</span></div><div>'+
+    '<svg viewBox="0 0 100 84" preserveAspectRatio="none" role="img" aria-label="'+from+' 至 '+to+' 的累计访问与估算访客趋势，具体数值见历史记录">'+
+    '<path d="M0 6H100M0 42H100M0 78H100" stroke="#dce7e1" vector-effect="non-scaling-stroke"/>'+
+    '<polyline points="'+points('pv')+'" fill="none" stroke="#0b5d4a" stroke-width="2.4" vector-effect="non-scaling-stroke"/>'+
+    '<polyline points="'+points('uv')+'" fill="none" stroke="#a05020" stroke-width="2.2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>'+
+    '</svg><div class="bar"><span>'+from+'</span><span>'+to+'</span></div></div>';
+}
+drawTraffic(JSON.parse($('trafficData').textContent));
 </script></body></html>

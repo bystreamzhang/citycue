@@ -29,7 +29,13 @@
 <div id="rows" aria-live="polite"></div>
 <div id="more"></div></section>
 <footer><div class="edition"><b>城里见 CityCue</b><span id="edition"></span></div>
-<div id="traffic"><span><span data-icon="book"></span><b id="listed"></b></span><span id="localOpens"></span></div>
+<div id="traffic" aria-live="polite">
+<span><span data-icon="book"></span><b id="listed"></b></span>
+<span id="localOpens"></span>
+<span id="uvInfo" hidden title="首页累计访客，按网络和浏览器信息估算"><span data-icon="people"></span>访客约 <b id="visitors"></b> 人</span>
+<span id="pvInfo" hidden title="首页累计访问次数"><span data-icon="views"></span>访问 <b id="views"></b> 次</span>
+<small id="statsNote"></small>
+</div>
 <div class="tools"><a href="./metrics.html" id="report">更新看板</a><button data-act="about">来源与隐私</button></div></footer>
 </main>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog>
@@ -37,5 +43,6 @@
 <noscript>请在浏览器启用 JavaScript，查看活动和生成推荐。</noscript>
 <script type="application/json" id="publicData">/*CATALOG*/</script>
 <script type="application/json" id="atlasData">/*ATLAS*/</script>
+<script type="application/json" id="homeSnapshot">/*LATEST_VISIT*/</script>
 <!--SCRIPTS-->
 </body></html>

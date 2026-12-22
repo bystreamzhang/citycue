@@ -245,7 +245,9 @@ function about(){
   dialog('数据来源与隐私','<p>'+esc(c.name)+' · '+c.events.length+' 条公开记录 · '+esc(c.updated)+' 更新</p>'+
     '<p>'+esc(src.join('、'))+'</p><p>维护者在后台整理公开资料。点击活动详情可查看原文与核对日期。门票、余位和临时调整以主办方为准。</p>'+
     '<p>按北京时间筛选。地图是内置示意图，部分宣传图来自原站。</p>'+
-    '<p>访问次数仅统计当前浏览器打开首页的次数。访问次数、偏好、点赞和订阅都保存在本机。</p>'+
+    '<p>偏好、点赞、订阅和本机访问次数只存在本机。'+esc($('#localOpens').textContent)+'</p>'+
+    '<p>正式首页用 <a href="https://busuanzi.9420.ltd/" target="_blank" rel="noopener noreferrer">不蒜子</a> 汇总两城访问量。服务会收到固定的首页网址、IP 和浏览器信息，用于估算访客。不会发送搜索词、偏好或收藏。</p>'+
+    window.CityVisits.setting()+
     '<p>在「我的偏好」中可以按城市清除记录。无痕模式或禁用存储时，关闭页面可能会丢失记录。</p>'+
     '<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/bystreamzhang/citycue">项目源码与更新记录</a></p>');
 }
@@ -265,6 +267,11 @@ document.addEventListener('click',async ev=>{
     case 'refresh':location.reload();return;
     case 'close':close();return;
     case 'about':return about();
+    case 'visits':{
+      const ok=window.CityVisits.toggle();
+      about();
+      return toast(ok?'已保存，下次打开首页生效':'浏览器未保存设置');
+    }
     case 'city':return dialog('选择城市','<p class="sub">各城偏好独立保存。</p><div class="chips">'+data.cities.map(x=>btn('switch',esc(x.name),'chip',x.id,c.id===x.id)).join('')+'</div>');
     case 'switch':close();return openCity(v);
     case 'tag':return go('all',{tag:filters.tag===v?'':v});
@@ -311,6 +318,7 @@ function countLocal(){
 }
 if(!document.hidden)countLocal();
 else document.addEventListener('visibilitychange',()=>{if(!document.hidden)countLocal()},{once:true});
+window.CityVisits.start();
 window.addEventListener('storage',e=>{
   if(e.key===prefix+'user.'+c.id){p=profile();render()}
 });

@@ -32,17 +32,22 @@ jobs:
             fi
             break
           done
+      - name: Read aggregate homepage counters without counting the build
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        continue-on-error: true
+        run: timeout 12 python3 -m ops.visits
       - name: Validate pending editor packets in a clean checkout
         id: packet
         run: |
           python3 desk.py apply
-          if [ -n "$(git status --porcelain -- metrics/runs)" ]; then echo "pending=true" >> "$GITHUB_OUTPUT"; fi
+          if [ -n "$(git status --porcelain -- metrics/runs metrics/traffic.json)" ]; then echo "pending=true" >> "$GITHUB_OUTPUT"; fi
       - name: Verify catalog, recommendation engine, map and compiled UI
         run: |
           python3 update.py --check
           python3 -m unittest discover -q
           node tests/engine.cjs
           node tests/map.cjs
+          node tests/traffic.cjs
           python3 build.py
           node tests/ui.cjs
       - name: Assemble approved images for the public build
@@ -63,6 +68,7 @@ jobs:
           path: |
             content/*/city.json
             metrics/runs/*.json
+            metrics/traffic.json
             ops/queue.json
           retention-days: 1
 
@@ -82,14 +88,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: verified-records
-      - name: Persist only content, queue and append-only run history
+      - name: Persist only content, queue, run history and aggregate traffic
         id: save
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- 'content/*/city.json' 'metrics/runs/*.json' ops/queue.json
+          git add -- 'content/*/city.json' 'metrics/runs/*.json' metrics/traffic.json ops/queue.json
           git diff --cached --quiet && exit 1
           git commit -m "Record verified CityCue content update and run metrics"
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:master

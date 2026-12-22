@@ -32,7 +32,11 @@ class StaticRelease(unittest.TestCase):
             self.assertNotIn("url(wuhan.svg)",page)
             self.assertNotIn('LUOYU_MODEL',page)
             self.assertNotIn('/api/',page)
-            self.assertEqual(page.count("fetch("),1)
+            self.assertEqual(page.count("fetch("),2)
+            self.assertNotIn("/*LATEST_VISIT*/",page)
+            self.assertIn("https://busuanzi.9420.ltd/api",page)
+            self.assertNotIn("/*TRAFFIC*/",(dest/"metrics.html").read_text("utf8"))
+            self.assertNotIn("busuanzi.9420.ltd/api",(dest/"metrics.html").read_text("utf8"))
             self.assertNotIn("tile.openstreetmap",page)
             atlas=json.loads(re.search(r'id="atlasData">(.*?)</script>',page,re.S)[1])
             for name in ("wuhan","fuzhou"):
