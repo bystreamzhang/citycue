@@ -19,6 +19,19 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - name: Enable a local document token comparison when available
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+        shell: bash
+        run: |
+          for packet in inbox/*.json; do
+            [ -f "$packet" ] || continue
+            [ ! -f "metrics/runs/$(basename "$packet")" ] || continue
+            py="$RUNNER_TEMP/compare/bin/python"
+            if python3 -m venv "$RUNNER_TEMP/compare" && timeout 35 "$py" -m pip install --quiet --only-binary=:all: tiktoken==0.12.0; then
+              echo "CITYCUE_TOKEN_PYTHON=$py" >> "$GITHUB_ENV"
+            fi
+            break
+          done
       - name: Validate pending editor packets in a clean checkout
         id: packet
         run: |

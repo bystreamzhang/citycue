@@ -15,6 +15,7 @@ import sys
 import catalog
 from catalog import update
 import ops
+from ops import brief
 
 ROOT = Path(__file__).resolve().parent
 REVIEW_SITES = {"www.bilibili.com","www.douyin.com","www.xiaohongshu.com","mp.weixin.qq.com",
@@ -46,17 +47,33 @@ def queue(root=None, at=None, limit=5):
     for city in full["cities"]:
         slug=city["id"]
         active=[e for e in city["events"] if ops._live(e,now.isoformat())]
+        def gaps(e):
+            online = e.get("deadline") and any(x in e["place"] for x in ("线上", "邮件", "网络提交"))
+            return [k for k in MEDIA if not e.get(k) and not (online and k == "geo")]
+
+        # Pick different categories and source pages within each urgency band.
+        def topic(e):
+            if e["kind"] in ("讲座","招聘","比赛","活动") or "校园" in e["tags"]:
+                return "校园"
+            return e["kind"]
+
+        kinds, urls = Counter(), Counter()
         def priority(e):
             start=datetime.fromisoformat(e["start"]).date()
             age=(day-datetime.fromisoformat(e["checked"]).date()).days
             urgent=0 <= (start-day).days <= 2 and not e.get("permanent")
-            missing=sum(not e.get(key) for key in MEDIA)
-            return (-(age>=7),-int(urgent and age>=1),-min(age,30),-missing,
+            return (-(age>=7),-int(urgent and age>=1),-min(age,30),kinds[topic(e)],
+                    urls[e["url"]],-len(gaps(e)),
                     fingerprint([e["id"],day.isoformat()]))
         near=[e for e in active if e["start"][:10]<=(day+timedelta(days=13)).isoformat()]
         todo=[]
-        for e in sorted(near,key=priority)[:limit]:
-            todo.append([e["id"],e["title"],e["checked"],e["url"],[k for k in MEDIA if not e.get(k)]])
+        pool=near.copy()
+        for _ in range(min(limit,len(pool))):
+            e=min(pool,key=priority)
+            pool.remove(e)
+            kinds[topic(e)]+=1
+            urls[e["url"]]+=1
+            todo.append([e["id"],e["title"],e["checked"],e["url"],gaps(e)])
         # The index is bounded. Duplicate checks run again on the whole city.
         result["cities"][slug]={
             "sources":SEEDS.get(slug,[]),"next14":dict(Counter(e["kind"] for e in near)),
@@ -126,6 +143,8 @@ def process(path,root=None,at=None):
     if ops.path_for(ops.RUNS,ident).exists():return None
     now=at or datetime.now(catalog.CHINA)
     failure=None
+    original_catalog=catalog.load(root)
+    base=fingerprint(original_catalog)
     usage=start=None
     with TemporaryDirectory(dir=root.parent) as temp:
         after=Path(temp)/"content"
@@ -142,7 +161,7 @@ def process(path,root=None,at=None):
             if packet.get("usage") is not None:
                 ops.usage_info(packet["usage"])
                 usage=packet["usage"]
-            require(packet.get("base")==fingerprint(catalog.load(root)),"stale catalog")
+            require(packet.get("base")==base,"stale catalog")
             failure=packet.get("failure")
             if failure is not None:
                 require(failure in ops.FAILURES and not packet.get("cities"),"invalid failure")
@@ -163,6 +182,8 @@ def process(path,root=None,at=None):
             failure="validation"
             print(f"{ident} rejected: {type(err).__name__}",file=sys.stderr)
         kwargs={"usage":usage,"started_at":start,"finished_at":now,"scope":"agent"}
+        if not ident.startswith("local-"):
+            kwargs["context"]=brief.compare(root.parent/"ops",base,dump(original_catalog))
         if failure:kwargs.update(status="failed",failure=failure)
         run=ops.record_run(root,after,ident,**kwargs)
         if not failure:

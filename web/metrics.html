@@ -37,7 +37,7 @@ footer{padding:23px 0 40px;color:#58716a;font-size:.9rem}
 <div id="kpis" class="kpis"></div>
 <div class="cols">
 <section><h2>内容覆盖</h2><p id="quality"></p><div id="bars"></div></section>
-<section><h2>运行成本</h2><div id="cost"></div>
+<section><h2>运行成本</h2><div id="cost"></div><div id="compare"></div>
 <details id="calculator"><summary>计算等价费用</summary>
 <form id="estimate"><div class="inputs">
 <label>输入含缓存<input type="number" id="i" min="0" placeholder="tokens" required></label><label>缓存命中<input type="number" id="c" min="0" placeholder="tokens" required></label><label>输出<input type="number" id="o" min="0" placeholder="tokens" required></label>
@@ -74,6 +74,15 @@ function draw(index=0){
     '<div class="row"><span>'+key+'</span><b>'+show(v(k))+' / '+show(total)+' · '+percent(v(k),total)+'</b></div><meter aria-label="'+key+'" value="'+(v(k)||0)+'" max="'+(total||1)+'"></meter>').join('');
   $('cost').innerHTML='<div class="code">'+esc(r.id)+'</div>'+[['模型',esc(r.model||'—')],['总 token',show(r.total_tokens)],['输入 / 其中缓存 / 输出',[r.input_tokens,r.cached_tokens,r.output_tokens].map(show).join(' / ')],['等价估价',usd(r.estimated_usd)],['每千 token 新增',r.total_tokens&&v('added')!=null&&r.status!=='failed'?show(Math.round(100000*v('added')/r.total_tokens)/100):'—']].map(([k,t])=>'<div class="row"><span>'+k+'</span><b>'+t+'</b></div>').join('')+
     '<p>'+(r.failure?'失败阶段 · '+esc(r.failure):r.total_tokens==null?'本批没有返回用量。':'仅使用本批已报告的用量。')+'</p>';
+  const ctx=r.context;
+  $('compare').textContent='';
+  if(ctx){
+    const tokens=!!ctx.encoding, unit=tokens?'token':'字节';
+    const small=tokens?ctx.brief_tokens:ctx.brief_bytes, full=tokens?ctx.full_tokens:ctx.full_bytes;
+    const diff=100*(full-small)/full;
+    $('compare').innerHTML='<div class="row"><span>全量 → 摘要</span><b>'+show(full)+' → '+show(small)+' '+unit+'</b></div>'+
+      '<p>输入文档'+(diff>=0?'减少':'增加')+Math.abs(diff).toFixed(1)+'% · '+(tokens?'o200k_base':'UTF-8')+' · 不含检索和对话</p>';
+  }
   $('history').innerHTML=rows.map((item,i)=>'<tr><td><button class="'+(i===index?'dark':'')+'" data-row="'+i+'">'+stamp(item.finished_at)+'</button></td><td>'+mode[item.scope]+'</td><td class="'+(item.failure?'bad':'ok')+'">'+label[item.status]+'</td>'+['added','changed','removed','rechecked'].map(k=>'<td>'+show(value(item,k))+'</td>').join('')+'<td>'+seconds(item.duration_s)+'</td><td>'+show(item.total_tokens)+'</td><td>'+usd(item.estimated_usd)+'</td></tr>').join('');
   const rates=r.rate_per_million||{};
   for(const [id,x] of Object.entries({i:r.input_tokens,c:r.cached_tokens,o:r.output_tokens,ri:rates.input,rc:rates.cached,ro:rates.output}))$(id).value=x??'';

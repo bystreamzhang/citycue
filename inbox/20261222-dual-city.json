@@ -1,0 +1,112 @@
+{
+  "base": "7a3d0aa10c76f810",
+  "started_at": "2026-12-22T14:48:20.056+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "id": "wh-hubei-new-year-20270101",
+          "title": "2027 湖北新年音乐会 · 圣彼得堡爱乐乐团",
+          "kind": "演出",
+          "start": "2027-01-01T19:30",
+          "district": "汉阳区",
+          "place": "武汉琴台音乐厅",
+          "price": 80,
+          "from_price": true,
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261211/202170.shtm",
+          "note": "上半场选自《天鹅湖》和《胡桃夹子》，下半场演奏柴可夫斯基第五交响曲。",
+          "tags": [
+            "古典音乐",
+            "交响乐",
+            "音乐会",
+            "元旦",
+            "室内",
+            "夜场"
+          ],
+          "warning": "部分票档曾显示缺货登记。请向场馆核实余票、入场条件和曲目。",
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 30.56297,
+            "lon": 114.25686,
+            "label": "武汉琴台音乐厅",
+            "source": "https://mapcarta.com/W238806974",
+            "precision": "venue"
+          },
+          "reviews": [
+            {
+              "summary": "一位经常到访的乐迷认可音乐厅的音质和现场氛围。",
+              "url": "https://you.ctrip.com/sight/wuhan145/5681503.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2021-12-21"
+            }
+          ]
+        }
+      ],
+      "edit": {
+        "wh-xtd-feng": {
+          "checked": "2026-12-22",
+          "reviews": [
+            {
+              "summary": "一位夜游访客喜欢灯光下的街区，逛甜品店和书店后还可以找地方坐下听音乐。",
+              "url": "https://you.ctrip.com/sight/wuhan145/142187.html",
+              "platform": "携程点评",
+              "period": "venue",
+              "date": "2025-05-19"
+            }
+          ]
+        }
+      }
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "id": "fz-show-312357",
+          "title": "儿童剧《奇妙萌可之魔法歌舞节》",
+          "kind": "演出",
+          "start": "2026-12-27T19:30",
+          "district": "闽侯县",
+          "place": "福州大学城文化艺术中心 · 上街镇明德路 9 号",
+          "price": 100,
+          "from_price": true,
+          "source": "秀动网",
+          "url": "https://www.showstart.com/event/312357",
+          "extra": "https://www.showstart.com/event/list?cityCode=0&siteId=11052237",
+          "note": "不限身高，儿童也需购票。请预留现场取票时间。",
+          "tags": [
+            "儿童剧",
+            "亲子",
+            "动漫",
+            "音乐",
+            "室内",
+            "夜场"
+          ],
+          "checked": "2026-12-22",
+          "geo": {
+            "lat": 26.04608,
+            "lon": 119.19135,
+            "label": "福州大学城文化艺术中心",
+            "source": "https://mapcarta.com/W1416222942",
+            "precision": "venue"
+          },
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1009/19/00/dcbd47c0e23848f4a6903df1cadbb204_517_918_68843.0x0.jpg",
+            "source": "https://www.showstart.com/event/312357",
+            "credit": "秀动网 · 演出宣传图"
+          }
+        }
+      ],
+      "edit": {
+        "fz-vae-20261226": {
+          "checked": "2026-12-22",
+          "poster": {
+            "url": "https://www.fjsen.com/images/2026-12/10/32294077_ae7208e6-7b0e-44e5-b42f-e76dff83654a_zsize5100548.jpg",
+            "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294077.htm",
+            "credit": "东南网 · 福建文旅生活指南"
+          }
+        }
+      }
+    }
+  }
+}

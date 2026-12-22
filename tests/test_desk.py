@@ -82,3 +82,38 @@ class DailyPackets(TestCase):
         city["events"][0]["geo"]={"lat":26.1,"lon":119.3,"precision":"area","source":"https://example.org","label":"x"}
         with self.assertRaises(ValueError):
             catalog.validate(city,"wuhan")
+
+    def test_priority_rotates_categories_and_ignores_online_map_gaps(self):
+        from collections import Counter
+        file=self.root/"wuhan"/"city.json"
+        city=json.loads(file.read_bytes())
+        example=city["events"][0]
+        city["events"]=[dict(example,id=f"e-{i}",title=f"活动{i}",kind=kind,
+                             place="活动线上报名",deadline=True)
+                        for i,kind in enumerate(["招聘","招聘","招聘","演出","演出","市集"])]
+        file.write_text(json.dumps(city),encoding="utf8")
+        todo=desk.queue(self.root,self.now,3)["cities"]["wuhan"]["todo"]
+        kinds={e["id"]:e["kind"] for e in city["events"]}
+        self.assertEqual(len(Counter(kinds[row[0]] for row in todo)),3)
+        self.assertTrue(all("geo" not in row[-1] for row in todo))
+
+    def test_document_comparison_never_counts_as_usage(self):
+        from ops import brief
+        folder=self.base/"ops"
+        folder.mkdir()
+        (folder/"queue.json").write_text(json.dumps({"base":self.body["base"]}),encoding="utf8")
+        (folder/"EDITOR.txt").write_text("核实",encoding="utf8")
+        with patch.object(brief,"count",return_value=[14,211]):
+            row=self.send()
+        self.assertIsNone(row["total_tokens"])
+        self.assertIsNone(row["estimated_usd"])
+        self.assertEqual(row["context"]["brief_tokens"],14)
+        self.assertEqual(ops.load_runs()[0]["context"]["full_tokens"],211)
+        self.assertIsNone(brief.compare(folder,"wrong-base","{}"))
+        with patch.object(brief,"count",return_value=None):
+            result=brief.compare(folder,self.body["base"],"{}")
+        self.assertIsNone(result["brief_tokens"])
+        self.assertIsNone(result["encoding"])
+        row["context"]["full_tokens"]=-1
+        with self.assertRaises(ValueError):
+            ops.validate(row)

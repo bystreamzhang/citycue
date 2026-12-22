@@ -169,9 +169,18 @@ def usage_info(raw):
 
 
 def validate(row):
-    check(isinstance(row, dict) and row.keys() == set(USAGE) | {
+    check(isinstance(row, dict) and row.keys() - {"context"} == set(USAGE) | {
         "id", "status", "scope", "failure", "started_at", "finished_at", "duration_s",
         "totals", "cities", "estimated_usd"}, "指标字段不完整或有多余字段")
+    if "context" in row:
+        ctx = row["context"]
+        check(isinstance(ctx, dict) and set(ctx) == {"brief_bytes", "full_bytes", "brief_tokens",
+              "full_tokens", "encoding"}, "输入对比字段不符")
+        for key in ("brief", "full"):
+            size, tokens = ctx[key+"_bytes"], ctx[key+"_tokens"]
+            check(_count(size) and size > 0 and ((ctx["encoding"] is None and tokens is None) or
+                  (ctx["encoding"] == "o200k_base" and _count(tokens) and 0 < tokens <= size)),
+                  "输入对比计数有误")
     path_for(RUNS, row["id"])
     check(row["scope"] in SCOPES, "批次类型错误")
     at = _timestamp(row["finished_at"])
@@ -218,20 +227,22 @@ def _record(state, after, failure=None, usage=None, finished_at=None):
     row = dict(id=state["id"], scope=state["scope"], started_at=start, finished_at=end,
                duration_s=duration, status=status, failure=failure, cities=cities,
                totals=totals, **usage_info({} if usage is None else usage))
+    if state.get("context") is not None:
+        row["context"] = state["context"]
     validate(row)
     write_once(path_for(RUNS, row["id"]), row)
     return row
 
 
 def record_run(before, after, run_id, started_at=None, finished_at=None,
-               status=None, usage=None, scope="agent", failure=None):
+               status=None, usage=None, scope="agent", failure=None, context=None):
     """Project a pair of validated catalogues into a single immutable run file."""
     path_for(RUNS, run_id)
     check(status in (None, "failed", "success", "unchanged"), "无效状态")
     check(failure is None or status == "failed", "失败原因仅适用于失败批次")
     if status == "failed":
         failure = failure or "other"
-    state = dict(id=run_id, scope=scope, before=catalog.load(Path(before))["cities"],
+    state = dict(id=run_id, scope=scope, context=context, before=catalog.load(Path(before))["cities"],
                  started_at=None if started_at is None else _beijing(started_at))
     try:
         current = None if failure else catalog.load(Path(after))["cities"]
