@@ -39,7 +39,7 @@ function fixture() {
   ]};
 }
 const flush=()=>new Promise(done=>setImmediate(done));
-function boot({db=new Map(),data=fixture(),online=false,blocked=false,full=false}={}) {
+function boot({db=new Map(),data=fixture(),online=false,production=false,blocked=false,full=false}={}) {
   const dom=new Map(),docListeners={},winListeners={},intervals=new Map();
   const get=id=>dom.get(id)||null;
   const calls={net:[],copied:[],sent:[],downloads:[],reloads:0};
@@ -88,7 +88,7 @@ function boot({db=new Map(),data=fixture(),online=false,blocked=false,full=false
     addEventListener:(key,fn)=>docListeners[key]=fn,createElement:()=>new Element()};
   const navigator={clipboard:{writeText:async s=>calls.copied.push(s)}};
   const app=vm.createContext({
-    document,navigator,Blob,
+    document,navigator,Blob,AbortController,
     Date:class extends Date{static now(){return time}},
     setTimeout:()=>0,clearTimeout(){},setInterval:(fn,ms)=>intervals.set(ms,fn),
     addEventListener:(key,fn)=>winListeners[key]=fn,
@@ -97,15 +97,19 @@ function boot({db=new Map(),data=fixture(),online=false,blocked=false,full=false
       setItem(k,v){if(blocked||full) throw Error('unavailable');db.set(k,v)}
     },
     URL:{createObjectURL(blob){const u='blob:mock'+blobs.size;blobs.set(u,blob);return u},revokeObjectURL:u=>blobs.delete(u)},
-    location:{protocol:online?'https:':'file:',reload:()=>calls.reloads++},
+    location:{protocol:online?'https:':'file:',reload:()=>calls.reloads++,
+      ...(production?{origin:'https://bystreamzhang.github.io',pathname:'/citycue/'}:{})},
     fetch:async (url,options)=>{
       calls.net.push({url,...options});
+      if(url==='https://busuanzi.9420.ltd/api'){
+        return {ok:true,json:async()=>({success:true,data:{page_pv:35,page_uv:19,site_uv:820}})};
+      }
       if(version===null) throw Error('offline');
       return {ok:true,json:async()=>({version})};
     },
     confirm:()=>true
   });
-  app.window=app;
+  app.window=app.self=app.top=app;
   for(const source of scripts) vm.runInContext(source,app,{timeout:5000});
   const act=async (act,value='')=>{
     const active=get('modal').open ? get('modal').innerHTML :
@@ -141,6 +145,22 @@ const searchArt='周末光谷有哪些免费展览';
 const changeCity=async(page,id)=>{await page.act('city');await page.act('switch',id)};
 const likeMusic=async(page)=>{page.search('南岸音乐会');await page.act('love','music')};
 async function run() {
+  await test('one public visit across interactions, privacy switch survives reopening',async()=>{
+    const db=new Map(),opts={db,online:true,production:true};
+    const page=boot(opts);await flush();
+    assert.equal(page.get('visitors').textContent,'19');
+    assert.equal(page.get('views').textContent,'35');
+    assert.ok(page.get('localOpens').hidden);
+    await page.act('all');await page.act('detail',0);await page.act('close');
+    await page.act('map');await page.act('map');await changeCity(page,'other');
+    page.search('乙城');await page.version('1100223344556677');
+    await page.act('about');assert.match(page.dialog(),/关闭本机访问统计/);
+    await page.act('visits');assert.match(page.dialog(),/允许本机参与统计/);
+    assert.equal(page.calls.net.filter(r=>r.method==='POST').length,1);
+    const off=boot(opts);await flush();assert.equal(off.calls.net.filter(r=>r.method==='POST').length,0);
+    await off.act('about');await off.act('visits');
+    assert.equal(boot(opts).calls.net.filter(r=>r.method==='POST').length,1);
+  });
   await test('compiled public catalog starts without a network dependency',async()=>{
     const page=boot({data:catalog});
     assert.ok(page.get('headline').textContent.includes('去哪玩'));
