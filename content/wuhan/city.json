@@ -1,7 +1,7 @@
 {
   "id": "wuhan",
   "name": "武汉",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "hosts": [
     "3g.wuhan.gov.cn",
     "cgw.wuhan.gov.cn",
@@ -452,7 +452,7 @@
         "艺术",
         "需预约"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.49309,
         "lon": 114.47696,
@@ -988,7 +988,16 @@
       "id": "wh-read-cotton",
       "title": "周三夜读 · 新疆棉花是如何生产的？",
       "start": "2026-12-23",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23",
+      "reviews": [
+        {
+          "summary": "有读者觉得馆内资料齐全，适合查阅文献和安静学习。",
+          "url": "https://you.ctrip.com/sight/wuhan145/1493700.html",
+          "date": "2021-12-20",
+          "period": "venue",
+          "platform": "携程"
+        }
+      ]
     },
     {
       "end": "",
@@ -1049,7 +1058,7 @@
         "无需预约",
         "悬疑"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -1083,7 +1092,7 @@
         "Robotaxi",
         "管理"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.51785,
         "lon": 114.41073,
@@ -1117,7 +1126,7 @@
         "2026届",
         "2027届"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.5165,
         "lon": 114.4087,
@@ -1167,6 +1176,79 @@
         "source": "https://huodong.com/event/detail/cqcaxo",
         "credit": "三拜万物市集宣传图 · 活动网转载自大麦"
       }
+    },
+    {
+      "end": "2027-01-03",
+      "district": "硚口区",
+      "price": 0,
+      "closed": [
+        0,
+        1,
+        2
+      ],
+      "note": "本段日历涵盖 12 月 24 至 27 日、12 月 31 日至 1 月 3 日。可在许愿池和节日小屋附近看人工飘雪。",
+      "warning": "每日场次请看商场飘雪日历。免费指在广场观看，不含消费。",
+      "extra": "https://feng.ifeng.com/c/8yiHxHezFmW",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "wh-plaza66-snow-202612",
+      "kind": "休闲",
+      "title": "武汉恒隆广场 · 星然相见小镇飘雪",
+      "place": "武汉恒隆广场 5 号门外广场",
+      "start": "2026-12-24",
+      "tags": [
+        "夜游",
+        "人工飘雪",
+        "摄影",
+        "亲子",
+        "灯光",
+        "户外"
+      ],
+      "source": "武汉本地宝 · 武汉恒隆广场飘雪日历",
+      "url": "https://wh.bendibao.com/xiuxian/20251127/192344_6.shtm",
+      "poster": {
+        "url": "https://x0.ifengimg.com/res/2026/D84C04DE6B81EA92F515D13132B3587676CCBBF3_size308_w480_h569.png",
+        "source": "https://feng.ifeng.com/c/8yiHxHezFmW",
+        "credit": "武汉恒隆广场 · 凤凰网转载"
+      },
+      "geo": {
+        "lat": 30.58059,
+        "lon": 114.26865,
+        "precision": "venue",
+        "label": "武汉恒隆广场",
+        "source": "https://mapcarta.com/zh/W953425518"
+      }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "欣赏《黄河大合唱》纪念专辑，曲目包括《黄河船夫曲》和《保卫黄河》。",
+      "warning": "馆内播放，无需预约，座满即止。",
+      "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "url": "https://wh.bendibao.com/news/2026121/202087_6.shtm",
+      "place": "湖北省图书馆三楼影视观摩厅",
+      "kind": "休闲",
+      "id": "wh-library-listen-20261224",
+      "title": "省图音乐欣赏 · 《黄河大合唱》",
+      "start": "2026-12-24T09:30",
+      "tags": [
+        "音乐",
+        "图书馆",
+        "室内",
+        "无需预约"
+      ]
     },
     {
       "end": "2026-12-24T11:30",
@@ -1348,6 +1430,38 @@
       }
     },
     {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "湖北省图书馆 12 月影视观摩活动，25 日下午放映《人民万岁》。",
+      "warning": "无需预约，现场入座，坐满即止。请在出发前核对省图当日片单。",
+      "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "url": "https://wh.bendibao.com/news/2026121/202087_6.shtm",
+      "place": "湖北省图书馆三楼影视观摩厅",
+      "kind": "休闲",
+      "id": "art-library-202612251430",
+      "title": "省图放映 · 《人民万岁》",
+      "start": "2026-12-25T14:30",
+      "tags": [
+        "电影",
+        "放映",
+        "图书馆",
+        "室内",
+        "无需预约"
+      ]
+    },
+    {
       "end": "2026-12-27",
       "district": "东西湖区",
       "price": 70,
@@ -1483,6 +1597,38 @@
       }
     },
     {
+      "end": "2026-12-26T15:30",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "面向 3 至 6 岁儿童的科学体验，限 30 人。",
+      "warning": "12 月 23 日起在省图公众号报名，25 日 17 点截止，额满即止。",
+      "extra": "",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "id": "wh-lab-mirror",
+      "title": "童趣玩科学 · 哈哈镜",
+      "kind": "休闲",
+      "place": "湖北省图书馆少儿报告厅",
+      "url": "https://wh.bendibao.com/news/2026121/202087.shtm",
+      "tags": [
+        "亲子",
+        "科普",
+        "图书馆",
+        "室内",
+        "需预约"
+      ],
+      "start": "2026-12-26T14:30"
+    },
+    {
       "end": "",
       "district": "",
       "price": null,
@@ -1540,7 +1686,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "from_price": true,
       "geo": {
         "lat": 30.5041,
@@ -1667,7 +1813,7 @@
         "无需预约",
         "喜剧"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -1706,7 +1852,7 @@
       "place": "湖北省图书馆少儿报告厅",
       "url": "https://wh.bendibao.com/news/2026121/202087.shtm",
       "start": "2026-12-27T14:30",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "end": "2026-12-27T22:00",
@@ -1747,6 +1893,69 @@
         "source": "https://huodong.com/event/detail/ydepma",
         "credit": "秀动网 · 活动网"
       }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "湖北省图书馆 12 月影视观摩活动，28 日下午放映《轻于鸿毛》。",
+      "warning": "无需预约，现场入座，坐满即止。请在出发前核对省图当日片单。",
+      "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "url": "https://wh.bendibao.com/news/2026121/202087_6.shtm",
+      "place": "湖北省图书馆三楼影视观摩厅",
+      "kind": "休闲",
+      "id": "art-library-202612281430",
+      "title": "省图放映 · 《轻于鸿毛》",
+      "start": "2026-12-28T14:30",
+      "tags": [
+        "电影",
+        "放映",
+        "图书馆",
+        "室内",
+        "无需预约"
+      ]
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "在省图影视观摩厅听《琴色》，适合安排在上午到馆阅读前。",
+      "warning": "馆内播放，无需预约，座满即止。",
+      "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "url": "https://wh.bendibao.com/news/2026121/202087_6.shtm",
+      "place": "湖北省图书馆三楼影视观摩厅",
+      "kind": "休闲",
+      "id": "wh-library-listen-20261229",
+      "title": "省图音乐欣赏 · 《琴色》",
+      "start": "2026-12-29T09:30",
+      "tags": [
+        "音乐",
+        "图书馆",
+        "室内",
+        "无需预约"
+      ]
     },
     {
       "end": "",
@@ -1807,7 +2016,7 @@
       "id": "wh-read-fox",
       "title": "周三夜读 · 《狐狸，半蹲半走》",
       "start": "2026-12-30",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "end": "2027-01-10T21:00",
@@ -1874,13 +2083,81 @@
         "无需预约",
         "文艺"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
         "label": "湖北省图书馆",
         "source": "https://mapcarta.com/W341360115",
         "precision": "venue"
+      }
+    },
+    {
+      "end": "2027-01-04",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "展出原创诗词、辞赋与楹联等作品共 100 件。元旦期间请先核对开馆安排。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "id": "wh-chufeng-1231",
+      "title": "楚风新韵 · 严学章诗书画作品展",
+      "kind": "展览",
+      "place": "湖北省图书馆 1 号展厅",
+      "url": "https://wh.bendibao.com/news/2026121/202087_5.shtm",
+      "tags": [
+        "阅读",
+        "书法",
+        "诗词",
+        "艺术",
+        "图书馆",
+        "室内",
+        "元旦"
+      ],
+      "start": "2026-12-31"
+    },
+    {
+      "end": "2027-01-03",
+      "district": "黄陂区",
+      "price": null,
+      "closed": [],
+      "note": "招募品类包括糖画、面塑、花灯彩绘、年货和茶饮小吃。",
+      "warning": "实际摊位和开市时段待确认。地图仅标园区附近。",
+      "extra": "",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "wh-ganlu-market-2027",
+      "kind": "市集",
+      "title": "甘露山元旦市集 · 非遗手作与年货",
+      "place": "武汉甘露山文创城",
+      "start": "2026-12-31",
+      "tags": [
+        "跨年",
+        "元旦",
+        "手作",
+        "美食",
+        "非遗",
+        "亲子",
+        "年货"
+      ],
+      "url": "https://wh.bendibao.com/xiuxian/20261221/202355.shtm",
+      "source": "武汉本地宝 · 市集招募公告",
+      "geo": {
+        "lat": 30.882,
+        "lon": 114.394,
+        "precision": "area",
+        "label": "甘露山文创城 · 滑雪场周边",
+        "source": "https://www.amap.com/place/B0H0M5HJMK"
       }
     },
     {
@@ -2003,6 +2280,38 @@
           "period": "venue",
           "date": "2026-03-01"
         }
+      ]
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "「雅韵启新辰」元旦专场，在影视观摩厅欣赏《龙凤呈祥》。",
+      "warning": "馆内播放，无需预约，座满即止。",
+      "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "source": "武汉本地宝 · 湖北省图书馆月历",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "source": "https://mapcarta.com/W341360115",
+        "precision": "venue"
+      },
+      "url": "https://wh.bendibao.com/news/2026121/202087_6.shtm",
+      "place": "湖北省图书馆三楼影视观摩厅",
+      "kind": "休闲",
+      "id": "wh-library-listen-20261231",
+      "title": "省图音乐欣赏 · 《龙凤呈祥》",
+      "start": "2026-12-31T09:30",
+      "tags": [
+        "音乐",
+        "图书馆",
+        "室内",
+        "无需预约",
+        "元旦"
       ]
     },
     {

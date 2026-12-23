@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -294,6 +294,42 @@
         "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/f4c68539e27944945ab534b1effeef3f9.png?288x242=",
         "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
         "credit": "福州城事 · 12 月文旅生活指南"
+      }
+    },
+    {
+      "end": "2026-12-31T20:30",
+      "district": "鼓楼区",
+      "price": 0,
+      "closed": [
+        3
+      ],
+      "note": "从馆藏读物中了解海洋生物、洋流与气候的关系，也能找到海洋人文和生态修复主题选书。",
+      "warning": "无需网上报名。12 月 31 日为周四常规闭馆日，建议最迟 30 日到馆。",
+      "extra": "https://www.fjlib.net/fw/rgzn/kfsj/",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-fjlib-21861",
+      "title": "探索海洋万象 · 海洋文化主题书展",
+      "kind": "展览",
+      "place": "福建省图书馆一楼书展区",
+      "start": "2026-12-01T08:30",
+      "daily": true,
+      "tags": [
+        "阅读",
+        "图书馆",
+        "海洋",
+        "科普",
+        "室内",
+        "无需预约"
+      ],
+      "source": "福建省图书馆",
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21861",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "precision": "venue",
+        "label": "福建省图书馆",
+        "source": "https://mapcarta.com/zh/W1588226915"
       }
     },
     {
@@ -849,6 +885,43 @@
       "district": "鼓楼区",
       "price": null,
       "closed": [],
+      "note": "福州评话伬艺传习所的曲艺惠民演出。25 日一场，26 日上午和下午各一场。",
+      "warning": "参与方式和名额请先向会馆确认。地图标注乌塔，会馆在塔南侧。",
+      "extra": "https://news.fznews.com.cn/fzyw/20261203/6b10c9c1a709b.shtml",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-wuta-202612251030",
+      "title": "乡音送暖 · 雅曲迎冬",
+      "kind": "演出",
+      "place": "乌塔会馆 · 乌塔南侧",
+      "start": "2026-12-25T10:30",
+      "tags": [
+        "非遗",
+        "福州话",
+        "曲艺",
+        "传统文化",
+        "室内"
+      ],
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297345_8af6ca1f-a5c5-43fc-a417-bc8a0aea55f4_zsize0958942.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "geo": {
+        "lat": 26.08045,
+        "lon": 119.29558,
+        "precision": "area",
+        "label": "乌塔南侧一带",
+        "source": "https://zh.wikipedia.org/wiki/%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94"
+      }
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
       "note": "福建人民艺术剧院演出，具体入口在宫巷。请先核对出票情况。",
       "warning": "",
       "extra": "",
@@ -954,7 +1027,7 @@
         "儿童剧",
         "亲子"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
@@ -986,13 +1059,18 @@
         "交响乐",
         "音乐会"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
         "label": "福建大剧院",
         "source": "https://mapcarta.com/W355056704",
         "precision": "venue"
+      },
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297348_f2526ccf-e5b9-4063-8b57-7991a18e9586_zsize1040290.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297348.htm",
+        "credit": "东南网 · 福建文旅生活指南"
       }
     },
     {
@@ -1080,8 +1158,8 @@
       "district": "鼓楼区",
       "price": null,
       "closed": [],
-      "note": "在省图活动列表搜索「彩鱼摇花灯」。12 月 24 日 20 点开放报名，26 日 9 点截止。",
-      "warning": "具体年龄、名额和参加条件请以馆方最新说明为准。",
+      "note": "面向 4 至 10 岁儿童，共 24 个名额。先做音乐律动、共读《西西的杂货店》，再用纸板和黏土制作徽州鱼灯。",
+      "warning": "12 月 24 日 20:00 至 26 日 09:00 在福建省图书馆公众号报名。报名前请阅读馆方的活动影像使用说明。",
       "extra": "",
       "deadline": false,
       "source": "福建省图书馆",
@@ -1094,19 +1172,22 @@
       },
       "id": "fz-fish-lantern",
       "title": "彩鱼摇花灯 · 新年主题少儿活动",
-      "kind": "亲子",
+      "kind": "手作",
       "tags": [
+        "手作",
         "亲子",
+        "绘本",
+        "阅读",
+        "花灯",
         "图书馆",
         "需预约",
         "室内",
-        "新年",
-        "花灯"
+        "新年"
       ],
       "place": "福建省图书馆一楼特殊群体阅览室",
       "start": "2026-12-26T09:30",
-      "url": "https://action.fjlib.net/action/web/publish.do?actionCmd=listSearch&offset=4",
-      "checked": "2026-12-22"
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22081",
+      "checked": "2026-12-23"
     },
     {
       "end": "2026-12-26T11:30",
@@ -1132,7 +1213,7 @@
       ],
       "source": "福建省图书馆",
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21942",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.09664,
         "lon": 119.30802,
@@ -1173,6 +1254,43 @@
       }
     },
     {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "福州评话伬艺传习所的曲艺惠民演出。25 日一场，26 日上午和下午各一场。",
+      "warning": "参与方式和名额请先向会馆确认。地图标注乌塔，会馆在塔南侧。",
+      "extra": "https://news.fznews.com.cn/fzyw/20261203/6b10c9c1a709b.shtml",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-wuta-202612261030",
+      "title": "乡音送暖 · 雅曲迎冬",
+      "kind": "演出",
+      "place": "乌塔会馆 · 乌塔南侧",
+      "start": "2026-12-26T10:30",
+      "tags": [
+        "非遗",
+        "福州话",
+        "曲艺",
+        "传统文化",
+        "室内"
+      ],
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297345_8af6ca1f-a5c5-43fc-a417-bc8a0aea55f4_zsize0958942.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "geo": {
+        "lat": 26.08045,
+        "lon": 119.29558,
+        "precision": "area",
+        "label": "乌塔南侧一带",
+        "source": "https://zh.wikipedia.org/wiki/%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94"
+      }
+    },
+    {
       "end": "2026-12-26T16:00",
       "district": "鼓楼区",
       "price": null,
@@ -1210,6 +1328,43 @@
     },
     {
       "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "福州评话伬艺传习所的曲艺惠民演出。25 日一场，26 日上午和下午各一场。",
+      "warning": "参与方式和名额请先向会馆确认。地图标注乌塔，会馆在塔南侧。",
+      "extra": "https://news.fznews.com.cn/fzyw/20261203/6b10c9c1a709b.shtml",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-wuta-202612261530",
+      "title": "乡音送暖 · 雅曲迎冬",
+      "kind": "演出",
+      "place": "乌塔会馆 · 乌塔南侧",
+      "start": "2026-12-26T15:30",
+      "tags": [
+        "非遗",
+        "福州话",
+        "曲艺",
+        "传统文化",
+        "室内"
+      ],
+      "source": "东南网 · 福建文旅生活指南",
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297345_8af6ca1f-a5c5-43fc-a417-bc8a0aea55f4_zsize0958942.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297345.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "geo": {
+        "lat": 26.08045,
+        "lon": 119.29558,
+        "precision": "area",
+        "label": "乌塔南侧一带",
+        "source": "https://zh.wikipedia.org/wiki/%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94"
+      }
+    },
+    {
+      "end": "",
       "district": "仓山区",
       "price": 318,
       "closed": [],
@@ -1232,7 +1387,7 @@
         "夜场",
         "许嵩"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.02044,
         "lon": 119.27968,
@@ -1441,7 +1596,7 @@
         "京剧",
         "戏曲"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
@@ -1477,7 +1632,7 @@
         "萨克斯",
         "钢琴"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -1631,13 +1786,87 @@
         "音乐会",
         "新年"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
         "label": "福建大剧院",
         "source": "https://mapcarta.com/W355056704",
         "precision": "venue"
+      }
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "福建京剧院在西湖畔的小剧场演出，下午和晚上各有一场。",
+      "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
+      "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-fuming-202612281500",
+      "title": "福建京剧院 · 闽式喜剧坊",
+      "kind": "演出",
+      "place": "福州福茗戏苑 · 湖滨路 28 号",
+      "start": "2026-12-28T15:00",
+      "tags": [
+        "戏剧",
+        "喜剧",
+        "小剧场",
+        "室内",
+        "午场"
+      ],
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "source": "福建省文化和旅游厅",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297347_c10f0f9f-0ea8-4a90-97f6-3d7477d4d1d1_zsize1020152.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "geo": {
+        "lat": 26.09266,
+        "lon": 119.28983,
+        "label": "西湖片区 · 戏苑位于湖滨路",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96"
+      }
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "福建京剧院在西湖畔的小剧场演出，下午和晚上各有一场。",
+      "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
+      "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
+      "deadline": false,
+      "checked": "2026-12-23",
+      "id": "fz-fuming-202612281930",
+      "title": "福建京剧院 · 闽式喜剧坊",
+      "kind": "演出",
+      "place": "福州福茗戏苑 · 湖滨路 28 号",
+      "start": "2026-12-28T19:30",
+      "tags": [
+        "戏剧",
+        "喜剧",
+        "小剧场",
+        "室内",
+        "夜场"
+      ],
+      "url": "https://wlt.fujian.gov.cn/zwgk/sjfb/ychdcx/202612/t20261206_7259163.htm",
+      "source": "福建省文化和旅游厅",
+      "poster": {
+        "url": "https://www.fjsen.com/images/2026-12/10/32297347_c10f0f9f-0ea8-4a90-97f6-3d7477d4d1d1_zsize1020152.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
+        "credit": "东南网 · 福建文旅生活指南"
+      },
+      "geo": {
+        "lat": 26.09266,
+        "lon": 119.28983,
+        "label": "西湖片区 · 戏苑位于湖滨路",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96"
       }
     },
     {
@@ -1777,14 +2006,23 @@
         "非遗",
         "手作"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.05109,
         "lon": 119.30934,
         "label": "中洲岛",
         "source": "https://mapcarta.com/zh/W9211606",
         "precision": "area"
-      }
+      },
+      "reviews": [
+        {
+          "summary": "有游客推荐夜间从解放大桥看岛上的建筑灯光和两岸夜景，适合拍照。",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html",
+          "date": "2026-12-01",
+          "period": "venue",
+          "platform": "携程"
+        }
+      ]
     },
     {
       "end": "2027-01-03",
@@ -1891,7 +2129,7 @@
         "新年",
         "跨年"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -2028,7 +2266,7 @@
       "from_price": true,
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/38139459/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "geo": {
         "lat": 25.72403,
         "lon": 119.31996,
@@ -2036,6 +2274,31 @@
         "source": "https://mapcarta.com/zh/N7483022345",
         "precision": "area"
       }
+    },
+    {
+      "end": "",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "面向社会征集 2 分钟以内的短片。可拍取景地、影院周边生活或自己的观影故事。横竖屏均可，须为不低于 1080P 的 MP4。",
+      "warning": "须在 1 月 3 日结束前完成指定平台发布和邮件报送两步。请查看原文的话题、版权与材料要求。",
+      "extra": "",
+      "deadline": true,
+      "checked": "2026-12-23",
+      "id": "fz-film-short-20270103",
+      "kind": "比赛",
+      "title": "福州「电影＋」短视频创作大赛 · 投稿截止",
+      "start": "2027-01-03",
+      "place": "线上发布作品并邮件提交材料",
+      "tags": [
+        "电影",
+        "短视频",
+        "摄影",
+        "创作",
+        "线上"
+      ],
+      "source": "新闽清 · 华人头条",
+      "url": "https://www.52hrtt.com/fj/n/w/info/G1796611405116"
     },
     {
       "end": "",
