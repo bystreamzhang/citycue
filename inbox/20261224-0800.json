@@ -1,0 +1,530 @@
+{
+  "base": "f92dd26d8c83a0bb",
+  "started_at": "2026-12-24T08:00:04+08:00",
+  "cities": {
+    "wuhan": {
+      "edit": {
+        "job-2470823": {
+          "checked": "2026-12-24"
+        },
+        "wh-citylane-wanwu-2026": {
+          "checked": "2026-12-24"
+        },
+        "wh-420118512026000263": {
+          "checked": "2026-12-24",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/food/wuhan145/133552388.html",
+              "date": "2026-05-30",
+              "summary": "有观众觉得低音震感强，灯光紧跟鼓点，适合专心听演出，场内聊天不方便。"
+            }
+          ]
+        },
+        "wh-polar-snow-2026": {
+          "checked": "2026-12-24"
+        },
+        "job-2472062": {
+          "checked": "2026-12-24"
+        },
+        "wh-dough-1226": {
+          "checked": "2026-12-24"
+        },
+        "wh-show-315484": {
+          "checked": "2026-12-24"
+        },
+        "wh-jinyinhumarket": {
+          "checked": "2026-12-24"
+        }
+      },
+      "new": [
+        {
+          "id": "wh-badminton-20261226",
+          "checked": "2026-12-24",
+          "title": "周末不要宅 · 羽毛球组局",
+          "kind": "运动",
+          "district": "江汉区",
+          "place": "中山公园地铁站集合",
+          "start": "2026-12-26T14:30",
+          "tags": [
+            "运动",
+            "羽毛球",
+            "周末",
+            "交友",
+            "需报名"
+          ],
+          "price": 59,
+          "source": "互友旅行 · 豆瓣同城",
+          "url": "https://www.douban.com/event/37908201/",
+          "geo": {
+            "lat": 30.58452,
+            "lon": 114.26691,
+            "label": "中山公园地铁站 · 集合点",
+            "precision": "venue",
+            "source": "https://mapcarta.com/N11313894961"
+          },
+          "note": "限 20 至 40 岁，6 至 16 人分组打球。请自带球和球拍，现场也可租拍。",
+          "warning": "活动页标注 14:30 开始，正文写 14:40 集合。出发前确认集合时间和球馆，不足 6 人取消退款。"
+        },
+        {
+          "id": "wh-badminton-20261227",
+          "checked": "2026-12-24",
+          "title": "周末不要宅 · 羽毛球组局",
+          "kind": "运动",
+          "district": "江汉区",
+          "place": "中山公园地铁站集合",
+          "start": "2026-12-27T14:30",
+          "tags": [
+            "运动",
+            "羽毛球",
+            "周末",
+            "交友",
+            "需报名"
+          ],
+          "price": 59,
+          "source": "互友旅行 · 豆瓣同城",
+          "url": "https://www.douban.com/event/37908201/",
+          "geo": {
+            "lat": 30.58452,
+            "lon": 114.26691,
+            "label": "中山公园地铁站 · 集合点",
+            "precision": "venue",
+            "source": "https://mapcarta.com/N11313894961"
+          },
+          "note": "限 20 至 40 岁，6 至 16 人分组打球。请自带球和球拍，现场也可租拍。",
+          "warning": "活动页标注 14:30 开始，正文写 14:40 集合。出发前确认集合时间和球馆，不足 6 人取消退款。"
+        },
+        {
+          "id": "wh-qianfu-20261231",
+          "checked": "2026-12-24",
+          "title": "音乐剧《潜伏》武汉站",
+          "kind": "演出",
+          "district": "汉阳区",
+          "place": "武汉琴台大剧院",
+          "start": "2026-12-31T19:30",
+          "tags": [
+            "音乐剧",
+            "谍战",
+            "学生票",
+            "室内",
+            "剧场"
+          ],
+          "price": 180,
+          "from_price": true,
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/2026124/202109.shtm",
+          "geo": {
+            "lat": 30.56343,
+            "lon": 114.25412,
+            "label": "琴台大剧院",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W238806973"
+          },
+          "note": "谍战音乐剧，演出约 135 分钟，中场休息 15 分钟。常规票 180 至 880 元。",
+          "warning": "学生票 100 元，每场限 50 张。本人带学生证和有效身份证件到票务中心购买，限一张，不接受预约或代买。余票需另查。",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/wuhan145/1493468.html",
+              "date": "2023-06-19",
+              "summary": "有观众喜欢月湖边的环境，也提到在后排能听清台上的自然人声。"
+            }
+          ]
+        },
+        {
+          "id": "wh-qianfu-20270101",
+          "checked": "2026-12-24",
+          "title": "音乐剧《潜伏》武汉站",
+          "kind": "演出",
+          "district": "汉阳区",
+          "place": "武汉琴台大剧院",
+          "start": "2027-01-01T19:30",
+          "tags": [
+            "音乐剧",
+            "谍战",
+            "学生票",
+            "室内",
+            "剧场"
+          ],
+          "price": 180,
+          "from_price": true,
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/2026124/202109.shtm",
+          "geo": {
+            "lat": 30.56343,
+            "lon": 114.25412,
+            "label": "琴台大剧院",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W238806973"
+          },
+          "note": "谍战音乐剧，演出约 135 分钟，中场休息 15 分钟。常规票 180 至 880 元。",
+          "warning": "学生票 100 元，每场限 50 张。本人带学生证和有效身份证件到票务中心购买，限一张，不接受预约或代买。余票需另查。",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/wuhan145/1493468.html",
+              "date": "2023-06-19",
+              "summary": "有观众喜欢月湖边的环境，也提到在后排能听清台上的自然人声。"
+            }
+          ]
+        },
+        {
+          "id": "wh-25hour-202612311930",
+          "checked": "2026-12-24",
+          "title": "第25小时 · 跨年演唱会",
+          "kind": "演出",
+          "place": "珞珈山剧院 · 珞狮路 84 号",
+          "district": "洪山区",
+          "start": "2026-12-31T19:30",
+          "end": "2026-12-31T21:30",
+          "price": 180,
+          "from_price": true,
+          "tags": [
+            "跨年",
+            "演唱会",
+            "音乐",
+            "室内",
+            "晚场"
+          ],
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202366.shtm",
+          "geo": {
+            "lat": 30.52897,
+            "lon": 114.34779,
+            "label": "街道口地铁站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N6525493306"
+          },
+          "note": "早场含倒计时预演，21:30 结束。想在现场迎新年请选 22:30 场。",
+          "warning": "地图只标街道口片区，请按剧院名称导航。"
+        },
+        {
+          "id": "wh-25hour-202612312230",
+          "checked": "2026-12-24",
+          "title": "第25小时 · 跨年演唱会",
+          "kind": "演出",
+          "place": "珞珈山剧院 · 珞狮路 84 号",
+          "district": "洪山区",
+          "start": "2026-12-31T22:30",
+          "end": "2027-01-01T00:30",
+          "price": 180,
+          "from_price": true,
+          "tags": [
+            "跨年",
+            "演唱会",
+            "音乐",
+            "室内",
+            "零点倒计时"
+          ],
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202366.shtm",
+          "geo": {
+            "lat": 30.52897,
+            "lon": 114.34779,
+            "label": "街道口地铁站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N6525493306"
+          },
+          "note": "晚场含零点倒计时，次日凌晨结束。请提前安排返程。",
+          "warning": "地图只标街道口片区，请按剧院名称导航。"
+        },
+        {
+          "id": "wh-show-314663",
+          "checked": "2026-12-24",
+          "title": "「此后」刘鸿林与朋友们 · 武汉特别站",
+          "kind": "演出",
+          "district": "江岸区",
+          "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
+          "start": "2026-12-25T20:00",
+          "end": "2026-12-25T23:59",
+          "price": 100,
+          "from_price": true,
+          "tags": [
+            "摇滚",
+            "独立音乐",
+            "实验音乐",
+            "Livehouse"
+          ],
+          "note": "三城巡演武汉站，刘鸿林与春山后潮等乐队同台。预售 100 元，全价 120 元，双人票 188 元。",
+          "warning": "地图标注循礼门站一带，请按场馆名称导航。票档余量以售票页为准。",
+          "url": "https://www.showstart.com/event/314663",
+          "source": "秀动",
+          "geo": {
+            "lat": 30.58725,
+            "lon": 114.28128,
+            "label": "循礼门站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/30678190"
+          }
+        },
+        {
+          "id": "wh-show-317252",
+          "checked": "2026-12-24",
+          "title": "囍舞厅 · 葬爱土迪大乱斗",
+          "kind": "演出",
+          "district": "江岸区",
+          "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
+          "start": "2026-12-26T21:00",
+          "end": "2026-12-27T01:00",
+          "price": 88,
+          "from_price": true,
+          "tags": [
+            "派对",
+            "流行",
+            "周末",
+            "夜生活"
+          ],
+          "note": "周六晚的主题派对，持续至次日凌晨。早鸟票 88 元，预售 108 元，正价 128 元。",
+          "warning": "地图标注循礼门站一带，请按场馆名称导航。票档余量以售票页为准。",
+          "url": "https://www.showstart.com/event/317252",
+          "source": "秀动",
+          "geo": {
+            "lat": 30.58725,
+            "lon": 114.28128,
+            "label": "循礼门站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/30678190"
+          }
+        },
+        {
+          "id": "wh-show-315788",
+          "checked": "2026-12-24",
+          "title": "顶对 TOPPAIR · 冯政与 FAKE 持续输出",
+          "kind": "演出",
+          "district": "江岸区",
+          "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
+          "start": "2026-12-31T19:00",
+          "end": "2026-12-31T20:20",
+          "price": 38,
+          "from_price": true,
+          "tags": [
+            "说唱",
+            "跨年",
+            "Livehouse",
+            "嘻哈"
+          ],
+          "note": "跨年夜的早场说唱演出，20:20 结束。全价票 38 元，双场通票另售。",
+          "warning": "地图标注循礼门站一带，请按场馆名称导航。票档余量以售票页为准。",
+          "url": "https://www.showstart.com/event/315788",
+          "source": "秀动",
+          "geo": {
+            "lat": 30.58725,
+            "lon": 114.28128,
+            "label": "循礼门站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/30678190"
+          }
+        }
+      ]
+    },
+    "fuzhou": {
+      "edit": {
+        "fz-fulishe-improv-20261223": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-313028": {
+          "checked": "2026-12-24"
+        },
+        "fz-fulishe-qiyu-20261224": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-313207": {
+          "checked": "2026-12-24",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html",
+              "date": "2019-10-12",
+              "summary": "有观众听过这里的交响乐演出，对场馆的音响效果印象很好。"
+            }
+          ]
+        },
+        "fz-que-20261225": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-315974": {
+          "checked": "2026-12-24"
+        },
+        "fz-que-20261226": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-305114": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-316546": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-317633": {
+          "checked": "2026-12-24"
+        },
+        "fz-show-307355": {
+          "checked": "2026-12-24",
+          "poster": {
+            "url": "https://www.fjsen.com/images/2026-12/10/32294075_4100c11d-7d26-451e-8c58-a6415c9c7a06_zsize4759736.jpeg",
+            "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294075.htm",
+            "credit": "东南网 · 福建文旅生活指南"
+          }
+        },
+        "fz-fjlib-21942": {
+          "checked": "2026-12-24"
+        },
+        "fz-fish-lantern": {
+          "checked": "2026-12-24"
+        }
+      },
+      "new": [
+        {
+          "id": "fz-fjlib-22121",
+          "checked": "2026-12-24",
+          "title": "八闽书房 · 围炉煮茶，四季书香",
+          "kind": "阅读",
+          "district": "台江区",
+          "place": "春伦茶客厅 · 瀛洲街道江滨路 126-1 号",
+          "start": "2026-12-26T09:30",
+          "end": "2026-12-26T11:00",
+          "tags": [
+            "阅读",
+            "茶文化",
+            "读书会",
+            "需预约",
+            "周末"
+          ],
+          "price": null,
+          "note": "围炉煮茶，聊聊今年读过的书和参加过的活动，再给明年的自己写一张明信片。",
+          "warning": "12 月 24 日 20:00 至 26 日 09:00 可在福建省图书馆公众号报名。线上 10 个名额，已接到邀请的读者无需再报。",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22121",
+          "source": "福建省图书馆",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/food/fuzhou164/151797416.html",
+              "date": "2026-06-01",
+              "summary": "有茶客觉得茶艺师讲解清楚，方便向店员请教茶知识。"
+            }
+          ]
+        },
+        {
+          "id": "fz-fjlib-22041",
+          "checked": "2026-12-24",
+          "title": "东南周末讲坛 · “福”是“建”出来的",
+          "kind": "讲座",
+          "place": "福建省图书馆一楼多功能厅",
+          "district": "鼓楼区",
+          "start": "2026-12-26T09:30",
+          "end": "2026-12-26T11:45",
+          "price": null,
+          "tags": [
+            "讲座",
+            "图书馆",
+            "时政",
+            "周末",
+            "无需预约"
+          ],
+          "note": "东南周末讲坛第 930 期，解读福建省第十二次党代会与未来五年发展部署。馆方说明无需在线报名，可直接参与。",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "precision": "venue",
+            "label": "福建省图书馆",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "source": "福建省图书馆",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22041"
+        },
+        {
+          "id": "fz-show-315559",
+          "checked": "2026-12-24",
+          "title": "流行金曲狂欢夜 · 倒计时预演",
+          "kind": "演出",
+          "district": "台江区",
+          "place": "通透现场 TOMTWO LIVEHOUSE · 左海光年 PARK 店",
+          "start": "2026-12-31T20:00",
+          "end": "2026-12-31T21:30",
+          "price": 88,
+          "from_price": true,
+          "tags": [
+            "跨年",
+            "流行",
+            "金曲",
+            "Livehouse"
+          ],
+          "note": "20:00 场为倒计时预演，早鸟票 88 元，正价票 108 元。",
+          "warning": "本场不含零点倒计时，22:30 的场次请另查票务。地图标注祥坂站附近。",
+          "url": "https://www.showstart.com/event/315559",
+          "source": "秀动",
+          "geo": {
+            "lat": 26.06388,
+            "lon": 119.2813,
+            "label": "祥坂站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N7076285141"
+          }
+        },
+        {
+          "id": "fz-show-314582",
+          "checked": "2026-12-24",
+          "title": "第25小时 · 千禧金曲串烧",
+          "kind": "演出",
+          "district": "晋安区",
+          "place": "唯美客 MAKERLIVE · 福峰路 68 号三盛 i33 城市广场 2 号楼",
+          "start": "2026-12-31T19:30",
+          "end": "2026-12-31T21:30",
+          "price": 98,
+          "from_price": true,
+          "tags": [
+            "流行",
+            "怀旧",
+            "跨年",
+            "Livehouse"
+          ],
+          "note": "从千禧年金曲听起。后区早鸟票 98 元，普通预售票 128 元。",
+          "warning": "该票务页标注 21:30 散场，购票前请看清场次。地图标注象峰站附近。",
+          "url": "https://www.showstart.com/event/314582",
+          "source": "秀动",
+          "geo": {
+            "lat": 26.14528,
+            "lon": 119.3239,
+            "label": "象峰站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N6727006927"
+          }
+        },
+        {
+          "id": "fz-ch8-20261231",
+          "checked": "2026-12-24",
+          "title": "金曲嘉年华 · 跨年倒计时",
+          "kind": "演出",
+          "district": "仓山区",
+          "place": "海艺 × CH8 Livehouse · 海峡文化艺术中心多功能厅",
+          "start": "2026-12-31T22:30",
+          "price": 109,
+          "from_price": true,
+          "tags": [
+            "音乐",
+            "跨年",
+            "金曲",
+            "倒计时",
+            "Livehouse"
+          ],
+          "note": "仅一场，预计约 120 分钟，跨过零点。早鸟票 109 元，正价票 159 元，现场票 199 元。",
+          "warning": "地图标注艺术中心，请先核对多功能厅入口和票档余量，并提前安排凌晨返程。",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/2026128/81638.shtm",
+          "geo": {
+            "lat": 25.99927,
+            "lon": 119.41335,
+            "label": "海峡文化艺术中心",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W1547649656"
+          },
+          "extra": "https://fz.bendibao.com/wangdian/dian/5901543.shtm"
+        }
+      ]
+    }
+  }
+}
