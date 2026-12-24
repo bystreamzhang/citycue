@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -828,7 +828,7 @@
       ],
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/37923047/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.06754,
         "lon": 119.28583,
@@ -866,7 +866,7 @@
       ],
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/38206226/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.06754,
         "lon": 119.28583,
@@ -939,7 +939,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.08559,
         "lon": 119.2916,
@@ -989,7 +989,7 @@
         "久石让",
         "约会"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1001,7 +1001,16 @@
         "url": "https://s2.showstart.com/img/2026/1019/11/30/2ad361329c114a9fb607cbf44b55450f_358_237_6885.0x0.jpg",
         "source": "https://www.showstart.com/event/313207",
         "credit": "秀动网"
-      }
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html",
+          "date": "2019-10-12",
+          "summary": "有观众听过这里的交响乐演出，对场馆的音响效果印象很好。"
+        }
+      ]
     },
     {
       "end": "",
@@ -1100,7 +1109,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/313028",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.14528,
         "lon": 119.3239,
@@ -1187,7 +1196,7 @@
       "place": "福建省图书馆一楼特殊群体阅览室",
       "start": "2026-12-26T09:30",
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22081",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "end": "2026-12-26T11:30",
@@ -1213,7 +1222,7 @@
       ],
       "source": "福建省图书馆",
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21942",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.09664,
         "lon": 119.30802,
@@ -1221,6 +1230,72 @@
         "source": "https://mapcarta.com/zh/W1588226915",
         "precision": "venue"
       }
+    },
+    {
+      "end": "2026-12-26T11:45",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "东南周末讲坛第 930 期，解读福建省第十二次党代会与未来五年发展部署。馆方说明无需在线报名，可直接参与。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-fjlib-22041",
+      "checked": "2026-12-24",
+      "title": "东南周末讲坛 · “福”是“建”出来的",
+      "kind": "讲座",
+      "place": "福建省图书馆一楼多功能厅",
+      "start": "2026-12-26T09:30",
+      "tags": [
+        "讲座",
+        "图书馆",
+        "时政",
+        "周末",
+        "无需预约"
+      ],
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "precision": "venue",
+        "label": "福建省图书馆",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "source": "福建省图书馆",
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22041"
+    },
+    {
+      "end": "2026-12-26T11:00",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "围炉煮茶，聊聊今年读过的书和参加过的活动，再给明年的自己写一张明信片。",
+      "warning": "12 月 24 日 20:00 至 26 日 09:00 可在福建省图书馆公众号报名。线上 10 个名额，已接到邀请的读者无需再报。",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-fjlib-22121",
+      "checked": "2026-12-24",
+      "title": "八闽书房 · 围炉煮茶，四季书香",
+      "kind": "阅读",
+      "place": "春伦茶客厅 · 瀛洲街道江滨路 126-1 号",
+      "start": "2026-12-26T09:30",
+      "tags": [
+        "阅读",
+        "茶文化",
+        "读书会",
+        "需预约",
+        "周末"
+      ],
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22121",
+      "source": "福建省图书馆",
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/food/fuzhou164/151797416.html",
+          "date": "2026-06-01",
+          "summary": "有茶客觉得茶艺师讲解清楚，方便向店员请教茶知识。"
+        }
+      ]
     },
     {
       "end": "",
@@ -1461,7 +1536,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.08559,
         "lon": 119.2916,
@@ -1510,7 +1585,7 @@
         "戏剧",
         "文学"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1707,7 +1782,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/315974",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 26.14528,
         "lon": 119.3239,
@@ -1748,7 +1823,7 @@
         "室内乐",
         "古典"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1933,7 +2008,7 @@
         "交响乐",
         "古典"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1942,9 +2017,9 @@
         "precision": "venue"
       },
       "poster": {
-        "url": "https://s2.showstart.com/img/2026/0812/16/30/f99ed0c7c8e14a8e960b5167f46c2cb2_800_2211_309480.0x0.jpg",
-        "source": "https://www.showstart.com/event/307355",
-        "credit": "秀动网"
+        "url": "https://www.fjsen.com/images/2026-12/10/32294075_4100c11d-7d26-451e-8c58-a6415c9c7a06_zsize4759736.jpeg",
+        "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294075.htm",
+        "credit": "东南网 · 福建文旅生活指南"
       }
     },
     {
@@ -2105,6 +2180,70 @@
       }
     },
     {
+      "end": "2026-12-31T21:30",
+      "district": "晋安区",
+      "price": 98,
+      "closed": [],
+      "note": "从千禧年金曲听起。后区早鸟票 98 元，普通预售票 128 元。",
+      "warning": "该票务页标注 21:30 散场，购票前请看清场次。地图标注象峰站附近。",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-show-314582",
+      "checked": "2026-12-24",
+      "title": "第25小时 · 千禧金曲串烧",
+      "kind": "演出",
+      "place": "唯美客 MAKERLIVE · 福峰路 68 号三盛 i33 城市广场 2 号楼",
+      "start": "2026-12-31T19:30",
+      "from_price": true,
+      "tags": [
+        "流行",
+        "怀旧",
+        "跨年",
+        "Livehouse"
+      ],
+      "url": "https://www.showstart.com/event/314582",
+      "source": "秀动",
+      "geo": {
+        "lat": 26.14528,
+        "lon": 119.3239,
+        "label": "象峰站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6727006927"
+      }
+    },
+    {
+      "end": "2026-12-31T21:30",
+      "district": "台江区",
+      "price": 88,
+      "closed": [],
+      "note": "20:00 场为倒计时预演，早鸟票 88 元，正价票 108 元。",
+      "warning": "本场不含零点倒计时，22:30 的场次请另查票务。地图标注祥坂站附近。",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-show-315559",
+      "checked": "2026-12-24",
+      "title": "流行金曲狂欢夜 · 倒计时预演",
+      "kind": "演出",
+      "place": "通透现场 TOMTWO LIVEHOUSE · 左海光年 PARK 店",
+      "start": "2026-12-31T20:00",
+      "from_price": true,
+      "tags": [
+        "跨年",
+        "流行",
+        "金曲",
+        "Livehouse"
+      ],
+      "url": "https://www.showstart.com/event/315559",
+      "source": "秀动",
+      "geo": {
+        "lat": 26.06388,
+        "lon": 119.2813,
+        "label": "祥坂站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N7076285141"
+      }
+    },
+    {
       "end": "",
       "district": "鼓楼区",
       "price": null,
@@ -2170,6 +2309,39 @@
         "label": "福州海峡文化艺术中心",
         "source": "https://mapcarta.com/W1547649656",
         "precision": "venue"
+      }
+    },
+    {
+      "end": "",
+      "district": "仓山区",
+      "price": 109,
+      "closed": [],
+      "note": "仅一场，预计约 120 分钟，跨过零点。早鸟票 109 元，正价票 159 元，现场票 199 元。",
+      "warning": "地图标注艺术中心，请先核对多功能厅入口和票档余量，并提前安排凌晨返程。",
+      "extra": "https://fz.bendibao.com/wangdian/dian/5901543.shtm",
+      "deadline": false,
+      "id": "fz-ch8-20261231",
+      "checked": "2026-12-24",
+      "title": "金曲嘉年华 · 跨年倒计时",
+      "kind": "演出",
+      "place": "海艺 × CH8 Livehouse · 海峡文化艺术中心多功能厅",
+      "start": "2026-12-31T22:30",
+      "from_price": true,
+      "tags": [
+        "音乐",
+        "跨年",
+        "金曲",
+        "倒计时",
+        "Livehouse"
+      ],
+      "source": "福州本地宝",
+      "url": "https://fz.bendibao.com/xiuxian/2026128/81638.shtm",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "海峡文化艺术中心",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W1547649656"
       }
     },
     {
@@ -2327,7 +2499,7 @@
         "古典",
         "元旦"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
