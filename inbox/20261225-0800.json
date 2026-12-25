@@ -1,0 +1,648 @@
+{
+  "base": "2c48e77c687f29a9",
+  "started_at": "2026-12-25T08:00:28+08:00",
+  "cities": {
+    "wuhan": {
+      "edit": {
+        "wh-mega-game": {
+          "checked": "2026-12-25",
+          "poster": {
+            "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/W020261203355052852660_ORIGIN.png",
+            "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261203_2888435.shtml",
+            "credit": "武汉市商务局 · 次元终焉 MEGA 展会预告"
+          }
+        },
+        "wh-woodwinds-1226": {
+          "checked": "2026-12-25",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/wuhan145/1493700.html",
+              "date": "2024-11-02",
+              "summary": "有读者觉得馆内资料丰富，阅读环境舒适。"
+            }
+          ]
+        },
+        "wh-ranye-20261226": {
+          "checked": "2026-12-25"
+        },
+        "job-2470682": {
+          "checked": "2026-12-25"
+        },
+        "wh-dough-1226": {
+          "checked": "2026-12-25"
+        },
+        "wh-jingchu-15": {
+          "checked": "2026-12-25"
+        },
+        "wh-lab-mirror": {
+          "checked": "2026-12-25"
+        },
+        "wh-lab-balance": {
+          "checked": "2026-12-25"
+        },
+        "wh-show-314663": {
+          "checked": "2026-12-25"
+        },
+        "wh-show-317252": {
+          "checked": "2026-12-25"
+        },
+        "wh-show-315484": {
+          "checked": "2026-12-25"
+        },
+        "wh-show-315788": {
+          "checked": "2026-12-25"
+        },
+        "wh-badminton-20261226": {
+          "checked": "2026-12-25"
+        },
+        "wh-badminton-20261227": {
+          "checked": "2026-12-25"
+        },
+        "wh-citylane-wanwu-2026": {
+          "checked": "2026-12-25"
+        },
+        "job-2472062": {
+          "checked": "2026-12-25"
+        },
+        "job-2470823": {
+          "checked": "2026-12-25"
+        },
+        "wh-polar-snow-2026": {
+          "checked": "2026-12-25"
+        },
+        "wh-xtd-feng": {
+          "checked": "2026-12-25"
+        },
+        "art-library-202612251430": {
+          "checked": "2026-12-25"
+        },
+        "art-library-202612271430": {
+          "checked": "2026-12-25"
+        },
+        "art-library-202612281430": {
+          "checked": "2026-12-25"
+        },
+        "wh-library-listen-20261229": {
+          "checked": "2026-12-25"
+        },
+        "art-library-202612301430": {
+          "checked": "2026-12-25"
+        },
+        "wh-library-listen-20261231": {
+          "checked": "2026-12-25"
+        }
+      },
+      "new": [
+        {
+          "id": "wh-hblib-kids-1226",
+          "checked": "2026-12-25",
+          "title": "童趣大讲堂 · 儿童脊柱矫正",
+          "kind": "讲座",
+          "place": "湖北省图书馆 · 汉江报告厅",
+          "district": "武昌区",
+          "start": "2026-12-26T14:30",
+          "end": "2026-12-26T15:30",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "price": null,
+          "tags": [
+            "讲座",
+            "亲子",
+            "科普",
+            "图书馆",
+            "需预约"
+          ],
+          "note": "面向 6 至 12 岁儿童的科普讲座，计划接待 150 人。",
+          "warning": "省图公众号少儿活动报名截至 12 月 25 日 17:00，额满即止。",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/news/2026121/202087.shtm"
+        },
+        {
+          "id": "wh-hblib-picture-1227",
+          "checked": "2026-12-25",
+          "title": "湖北省图书馆 · 英语绘本屋",
+          "kind": "阅读",
+          "place": "湖北省图书馆 · 英语绘本屋",
+          "district": "武昌区",
+          "start": "2026-12-27",
+          "price": null,
+          "tags": [
+            "绘本",
+            "阅读",
+            "亲子",
+            "英语",
+            "需预约"
+          ],
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "note": "周日的少儿绘本阅读活动，面向 3 岁以上儿童，每场 15 人。",
+          "warning": "12 月 26 日 17:00 前在省图公众号查看具体场次并报名，额满即止。",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/news/2026121/202087.shtm"
+        },
+        {
+          "id": "wh-yangtze-countdown-2026",
+          "checked": "2026-12-25",
+          "title": "长江灯光秀 · 跨年倒计时与迎新特辑",
+          "kind": "休闲",
+          "place": "两江四岸 · 龙王庙一带可观赏",
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "tags": [
+            "灯光秀",
+            "跨年",
+            "摄影",
+            "夜游",
+            "户外"
+          ],
+          "price": null,
+          "source": "武汉市人民政府 · 长江日报",
+          "url": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+          "extra": "https://wh.bendibao.com/jieri/20261224/202391.shtm",
+          "geo": {
+            "lat": 30.56955,
+            "lon": 114.28599,
+            "label": "龙王庙公园一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W177262346"
+          },
+          "note": "12 月 31 日晚，沿江楼宇和桥梁联动倒计时。元旦夜可看迎新特辑。",
+          "warning": "地图只标一处观赏区域，亮灯时段和临时管控请看当日通告。",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/wuhan145/119534.html",
+              "date": "2026-05-01",
+              "summary": "有游客傍晚在龙王庙附近看两江交汇，觉得江景让人放松，公园外乘公交也方便。"
+            }
+          ]
+        },
+        {
+          "id": "wh-qingchuan-20261231",
+          "checked": "2026-12-25",
+          "title": "晴川天地 · 造物有声音乐嘉年华开幕",
+          "kind": "休闲",
+          "district": "汉阳区",
+          "place": "晴川天地 · 汉阳造文化创意公园示范区",
+          "start": "2026-12-31",
+          "tags": [
+            "跨年",
+            "音乐",
+            "工业遗产",
+            "创意园"
+          ],
+          "price": null,
+          "source": "武汉市人民政府 · 长江日报",
+          "url": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+          "geo": {
+            "lat": 30.55924,
+            "lon": 114.26307,
+            "label": "汉阳造园区一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W967195310"
+          },
+          "note": "晴川天地开放首日将启动音乐嘉年华，可以把看演出和逛老厂区安排在一起。",
+          "warning": "演出时刻、入场办法和舞台位置待公布。"
+        },
+        {
+          "id": "wh-forever-love-20261231",
+          "checked": "2026-12-25",
+          "title": "理查德·克莱德曼《爱·永恒》钢琴音乐会",
+          "kind": "演出",
+          "district": "武昌区",
+          "place": "汉秀剧场 · 东湖路 138 号 2 栋",
+          "start": "2026-12-31",
+          "tags": [
+            "钢琴",
+            "音乐会",
+            "电影配乐",
+            "跨年",
+            "室内"
+          ],
+          "price": 180,
+          "from_price": true,
+          "source": "活动网 · 大麦演出信息",
+          "url": "https://huodong.com/event/detail/fauhrc",
+          "extra": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+          "geo": {
+            "lat": 30.55417,
+            "lon": 114.34249,
+            "label": "汉秀剧场",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1088757282"
+          },
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01kLyTiZSxxzJ1VPNW_!!4611686018427383646-0-item_pic.jpg",
+            "source": "https://huodong.com/event/detail/fauhrc",
+            "credit": "《爱·永恒》武汉站 · 活动网"
+          },
+          "note": "节目预告包含《梦中的婚礼》和电影配乐，预计演出约 100 分钟。",
+          "warning": "请在购票前核对开场时间和儿童身高限制。",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/wuhan145/1461184.html",
+              "date": "2026-01-21",
+              "summary": "看过驻场演出的观众提到，剧场紧邻水果湖地铁站，坐地铁到场方便。"
+            }
+          ]
+        },
+        {
+          "checked": "2026-12-25",
+          "id": "wh-alan-20261231",
+          "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
+          "kind": "演出",
+          "start": "2026-12-31T21:00",
+          "price": 380,
+          "from_price": true,
+          "tags": [
+            "演唱会",
+            "粤语",
+            "流行",
+            "怀旧",
+            "跨年"
+          ],
+          "place": "光谷国际网球中心 · 中央球场",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261210/202139.shtm",
+          "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
+          "geo": {
+            "lat": 30.47571,
+            "lon": 114.4564,
+            "label": "光谷国际网球中心中央球场",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W614458026"
+          },
+          "note": "跨年夜 21 点开唱。两场采用不同主题和歌单。",
+          "warning": "公开消息称跨年场已售罄，最新票况请查官方票务平台。"
+        },
+        {
+          "checked": "2026-12-25",
+          "id": "wh-alan-20270102",
+          "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
+          "kind": "演出",
+          "start": "2027-01-02T19:00",
+          "price": 380,
+          "from_price": true,
+          "tags": [
+            "演唱会",
+            "粤语",
+            "流行",
+            "怀旧",
+            "元旦"
+          ],
+          "place": "光谷国际网球中心 · 中央球场",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261210/202139.shtm",
+          "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
+          "geo": {
+            "lat": 30.47571,
+            "lon": 114.4564,
+            "label": "光谷国际网球中心中央球场",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W614458026"
+          },
+          "note": "元旦假期周六晚场，歌单与跨年场不同。",
+          "warning": "实名购票、实名入场。票档为 380 至 1180 元，余票以官方平台为准。"
+        }
+      ]
+    },
+    "fuzhou": {
+      "edit": {
+        "fz-poetry-1226": {
+          "checked": "2026-12-25"
+        },
+        "fz-luozhou-opera-20261226": {
+          "checked": "2026-12-25",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/fuzhou164/112647517.html",
+              "date": "2025-11-02",
+              "summary": "有游客喜欢在古镇慢慢走，沿途逛陈氏五楼、螺洲文庙和帝封江公园。"
+            }
+          ]
+        },
+        "fz-qingkou-sport-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-316914": {
+          "checked": "2026-12-25",
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html",
+              "date": "2019-10-12",
+              "summary": "一位听过交响乐的观众对这里的音响效果评价很好。"
+            }
+          ]
+        },
+        "fz-lihui-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-que-20261225": {
+          "checked": "2026-12-25"
+        },
+        "fz-que-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-zexu-20261225": {
+          "checked": "2026-12-25"
+        },
+        "fz-zexu-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-athens-20261225": {
+          "checked": "2026-12-25"
+        },
+        "fz-trio-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-songtao-20261227": {
+          "checked": "2026-12-25"
+        },
+        "fz-fuming-202612281500": {
+          "checked": "2026-12-25"
+        },
+        "fz-fuming-202612281930": {
+          "checked": "2026-12-25"
+        },
+        "fz-symphony-20261231": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-313028": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-313207": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-315559": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-315974": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-316546": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-312357": {
+          "checked": "2026-12-25"
+        },
+        "fz-show-305114": {
+          "checked": "2026-12-25"
+        },
+        "fz-0528-20261231": {
+          "checked": "2026-12-25"
+        },
+        "fz-0528-20270101": {
+          "checked": "2026-12-25"
+        },
+        "fz-vae-20261226": {
+          "checked": "2026-12-25"
+        },
+        "fz-citylib-reading-20261229": {
+          "checked": "2026-12-25"
+        },
+        "fz-citylib-tea-20261201": {
+          "checked": "2026-12-25"
+        },
+        "fz-yantai-art-20260925": {
+          "checked": "2026-12-25"
+        },
+        "fz-julin-orange-20261114": {
+          "checked": "2026-12-25"
+        }
+      },
+      "new": [
+        {
+          "id": "fz-funrun-20261226",
+          "checked": "2026-12-25",
+          "title": "乐跑榕城 · 5 公里欢乐跑与家庭跑",
+          "kind": "体育",
+          "district": "仓山区",
+          "place": "福州海峡国际会展中心出发",
+          "start": "2026-12-26T08:00",
+          "end": "2026-12-26T09:00",
+          "price": 100,
+          "tags": [
+            "运动",
+            "跑步",
+            "亲子",
+            "户外",
+            "报名已截止"
+          ],
+          "source": "福州市体育局",
+          "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261223_5406996.htm",
+          "extra": "https://fz.bendibao.com/news/2026116/81333.shtm",
+          "note": "从会展中心跑至南江滨西大道海关巷附近。全程约 5 公里，不计时、不排名，9 点关门。",
+          "warning": "报名已结束，100 元为原报名费。7:30 起部分路段管制，请勿进入封闭赛道。",
+          "geo": {
+            "lat": 26.03058,
+            "lon": 119.360384,
+            "label": "福州海峡国际会展中心",
+            "precision": "venue",
+            "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E6%B5%B7%E5%B3%A1%E5%9B%BD%E9%99%85%E4%BC%9A%E5%B1%95%E4%B8%AD%E5%BF%83"
+          }
+        },
+        {
+          "id": "fz-marathon-20261227",
+          "checked": "2026-12-25",
+          "title": "2026 福州马拉松 · 全马与半马",
+          "kind": "体育",
+          "district": "鼓楼区",
+          "place": "五一广场起跑",
+          "start": "2026-12-27T07:30",
+          "price": null,
+          "tags": [
+            "运动",
+            "马拉松",
+            "半马",
+            "跑步",
+            "户外",
+            "报名已截止"
+          ],
+          "source": "福州市体育局",
+          "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261223_5406996.htm",
+          "extra": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202612/t20261221_7270561.htm",
+          "note": "7:30 首枪起跑，全程与半程选手按分区出发。起点设在五一广场。",
+          "warning": "南门兜站 G、H、M、N 口自当日运营开始至外围道路管制结束关闭。地图仅指示广场片区，观赛请遵守现场管制。",
+          "geo": {
+            "lat": 26.07671,
+            "lon": 119.30345,
+            "label": "五一广场与福建大剧院一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/W355056704"
+          }
+        },
+        {
+          "id": "fz-show-311028",
+          "checked": "2026-12-25",
+          "title": "危房改造「香火」巡演 · 福州站",
+          "kind": "演出",
+          "district": "台江区",
+          "place": "回响·福气厂 · 苍霞路 13 号青年广场 02-1 铺",
+          "start": "2026-12-26T20:00",
+          "end": "2026-12-26T22:00",
+          "price": 55,
+          "from_price": true,
+          "tags": [
+            "摇滚",
+            "Livehouse",
+            "学生票",
+            "周末"
+          ],
+          "source": "秀动",
+          "url": "https://www.showstart.com/event/311028",
+          "extra": "https://www.douban.com/event/38073520/",
+          "note": "摇滚乐队周六晚场。学生票 55 元，预售票 88 元，全价票 108 元，双人票 158 元。",
+          "warning": "请核对学生票资格与票档余量。"
+        },
+        {
+          "id": "fz-love-20261231",
+          "checked": "2026-12-25",
+          "title": "跨年·聆听2027 · 世界十大经典爱情名曲音乐会",
+          "kind": "演出",
+          "district": "仓山区",
+          "place": "福州海峡文化艺术中心 · 音乐厅",
+          "start": "2026-12-31T19:30",
+          "price": null,
+          "tags": [
+            "音乐会",
+            "跨年",
+            "古典",
+            "室内"
+          ],
+          "source": "福州城事 · 华人头条",
+          "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "extra": "https://news.fznews.com.cn/fzyw/20261201/6b0e25e8b5982.shtml",
+          "note": "预告曲目包括《D 大调卡农》和萨克斯与乐队版《告别时刻》。",
+          "warning": "同晚歌剧厅另有音乐剧，请核对票面厅名。",
+          "geo": {
+            "lat": 25.99927,
+            "lon": 119.41335,
+            "label": "海峡文化艺术中心",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W1547649656"
+          }
+        },
+        {
+          "id": "fz-piano-20270101",
+          "checked": "2026-12-25",
+          "title": "菊次郎的夏天 · 久石让轻音乐之旅钢琴音乐会",
+          "kind": "演出",
+          "district": "鼓楼区",
+          "place": "福建会堂 · 华林路 11 号",
+          "start": "2027-01-01T13:30",
+          "end": "2027-01-01T15:00",
+          "price": 28,
+          "from_price": true,
+          "tags": [
+            "钢琴",
+            "音乐会",
+            "电影配乐",
+            "元旦",
+            "午场"
+          ],
+          "source": "秀动",
+          "url": "https://www.showstart.com/event/303951",
+          "extra": "https://www.douban.com/event/37923909/",
+          "note": "元旦午后场，演奏久石让的音乐作品。",
+          "warning": "28 元为秀动限时折扣价，豆瓣标注原价 80 元起。请核对现价。地图标注西湖片区，导航请用福建会堂。",
+          "geo": {
+            "lat": 26.1022,
+            "lon": 119.2842,
+            "label": "福州西湖片区",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W481562223"
+          },
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/fuzhou164/133552006.html",
+              "date": "2024-10-17",
+              "summary": "有观众喜欢会堂靠近西湖公园的环境。"
+            }
+          ]
+        },
+        {
+          "id": "fz-beyond-20261231",
+          "checked": "2026-12-25",
+          "title": "真的爱你 · 致敬 BEYOND 黄家驹纪念演唱会",
+          "kind": "演出",
+          "district": "鼓楼区",
+          "place": "福建会堂 · 华林路 11 号",
+          "start": "2026-12-31T19:30",
+          "end": "2026-12-31T21:30",
+          "price": 100,
+          "from_price": true,
+          "tags": [
+            "摇滚",
+            "怀旧",
+            "致敬演出",
+            "跨年"
+          ],
+          "source": "豆瓣同城",
+          "url": "https://www.douban.com/event/37923714/",
+          "extra": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+          "note": "跨年夜的纪念专场，演出预计在 21:30 结束。",
+          "warning": "地图仅标注西湖片区，请按福建会堂导航。",
+          "geo": {
+            "lat": 26.1022,
+            "lon": 119.2842,
+            "label": "福州西湖片区",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W481562223"
+          },
+          "reviews": [
+            {
+              "period": "venue",
+              "platform": "携程",
+              "url": "https://you.ctrip.com/sight/fuzhou164/133552006.html",
+              "date": "2024-10-17",
+              "summary": "有观众喜欢会堂靠近西湖公园的环境。"
+            }
+          ]
+        },
+        {
+          "id": "fz-whynot-20270101",
+          "checked": "2026-12-25",
+          "title": "WhyNot 双脚离地 · 中文说唱派对福州站",
+          "kind": "演出",
+          "district": "闽侯县",
+          "place": "上升气流 · 明德路与广兴路交叉口西南 160 米",
+          "start": "2027-01-01T19:30",
+          "end": "2027-01-01T22:30",
+          "price": 128,
+          "from_price": true,
+          "tags": [
+            "说唱",
+            "派对",
+            "元旦",
+            "音乐"
+          ],
+          "source": "豆瓣同城",
+          "url": "https://www.douban.com/event/38200386/",
+          "note": "元旦晚间的中文说唱派对，秀动场馆目录列出的地址为福州大学城艺术中心二楼 LIVE 厅。",
+          "extra": "https://www.showstart.com/venue/list?cityCode=591&t=1797918362287"
+        }
+      ]
+    }
+  }
+}
