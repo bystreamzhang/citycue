@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -99,7 +99,7 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.04768,
         "lon": 119.30741,
@@ -244,7 +244,7 @@
       ],
       "source": "闽清县人民政府",
       "url": "https://www.fzmq.gov.cn/xjwz/zwgk/gzdt/202611/t20261120_5395516.htm",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.40016,
         "lon": 118.77184,
@@ -282,7 +282,7 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.06001,
         "lon": 119.27858,
@@ -939,7 +939,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.08559,
         "lon": 119.2916,
@@ -989,7 +989,7 @@
         "久石让",
         "约会"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1036,7 +1036,7 @@
         "儿童剧",
         "亲子"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
@@ -1068,7 +1068,7 @@
         "交响乐",
         "音乐会"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -1109,7 +1109,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/313028",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.14528,
         "lon": 119.3239,
@@ -1148,7 +1148,7 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.8978,
         "lon": 119.37432,
@@ -1160,6 +1160,38 @@
         "url": "https://picture01.52hrttpic.com/image/infoImage/202612/03/fc8a5058eafff489db534814ac837520e.png?288x242=",
         "source": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
         "credit": "福州城事 · 12 月文旅生活指南"
+      }
+    },
+    {
+      "end": "2026-12-26T09:00",
+      "district": "仓山区",
+      "price": 100,
+      "closed": [],
+      "note": "从会展中心跑至南江滨西大道海关巷附近。全程约 5 公里，不计时、不排名，9 点关门。",
+      "warning": "报名已结束，100 元为原报名费。7:30 起部分路段管制，请勿进入封闭赛道。",
+      "extra": "https://fz.bendibao.com/news/2026116/81333.shtm",
+      "deadline": false,
+      "id": "fz-funrun-20261226",
+      "checked": "2026-12-25",
+      "title": "乐跑榕城 · 5 公里欢乐跑与家庭跑",
+      "kind": "体育",
+      "place": "福州海峡国际会展中心出发",
+      "start": "2026-12-26T08:00",
+      "tags": [
+        "运动",
+        "跑步",
+        "亲子",
+        "户外",
+        "报名已截止"
+      ],
+      "source": "福州市体育局",
+      "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261223_5406996.htm",
+      "geo": {
+        "lat": 26.03058,
+        "lon": 119.360384,
+        "label": "福州海峡国际会展中心",
+        "precision": "venue",
+        "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E6%B5%B7%E5%B3%A1%E5%9B%BD%E9%99%85%E4%BC%9A%E5%B1%95%E4%B8%AD%E5%BF%83"
       }
     },
     {
@@ -1319,14 +1351,23 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.98536,
         "lon": 119.34361,
         "label": "螺洲镇",
         "source": "https://mapcarta.com/15949218",
         "precision": "area"
-      }
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/fuzhou164/112647517.html",
+          "date": "2025-11-02",
+          "summary": "有游客喜欢在古镇慢慢走，沿途逛陈氏五楼、螺洲文庙和帝封江公园。"
+        }
+      ]
     },
     {
       "end": "",
@@ -1399,7 +1440,7 @@
       "place": "福建省图书馆三楼报告厅",
       "start": "2026-12-26T15:00",
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22061",
-      "checked": "2026-12-22"
+      "checked": "2026-12-25"
     },
     {
       "end": "",
@@ -1462,7 +1503,7 @@
         "夜场",
         "许嵩"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.02044,
         "lon": 119.27968,
@@ -1500,7 +1541,7 @@
       ],
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/38001999/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.08947,
         "lon": 119.295,
@@ -1536,7 +1577,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.08559,
         "lon": 119.2916,
@@ -1585,7 +1626,7 @@
         "戏剧",
         "文学"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1633,7 +1674,7 @@
         "合唱",
         "闽语"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1645,7 +1686,16 @@
         "url": "https://s2.showstart.com/img/2026/1125/11/30/775bf33c7b304790bfb70bab2192c102_1280_818_118160.0x0.jpg",
         "source": "https://www.showstart.com/event/316914",
         "credit": "秀动网"
-      }
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html",
+          "date": "2019-10-12",
+          "summary": "一位听过交响乐的观众对这里的音响效果评价很好。"
+        }
+      ]
     },
     {
       "end": "",
@@ -1671,7 +1721,7 @@
         "京剧",
         "戏曲"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
@@ -1679,6 +1729,31 @@
         "source": "https://mapcarta.com/W311521711",
         "precision": "area"
       }
+    },
+    {
+      "end": "2026-12-26T22:00",
+      "district": "台江区",
+      "price": 55,
+      "closed": [],
+      "note": "摇滚乐队周六晚场。学生票 55 元，预售票 88 元，全价票 108 元，双人票 158 元。",
+      "warning": "请核对学生票资格与票档余量。",
+      "extra": "https://www.douban.com/event/38073520/",
+      "deadline": false,
+      "id": "fz-show-311028",
+      "checked": "2026-12-25",
+      "title": "危房改造「香火」巡演 · 福州站",
+      "kind": "演出",
+      "place": "回响·福气厂 · 苍霞路 13 号青年广场 02-1 铺",
+      "start": "2026-12-26T20:00",
+      "from_price": true,
+      "tags": [
+        "摇滚",
+        "Livehouse",
+        "学生票",
+        "周末"
+      ],
+      "source": "秀动",
+      "url": "https://www.showstart.com/event/311028"
     },
     {
       "end": "",
@@ -1707,13 +1782,46 @@
         "萨克斯",
         "钢琴"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
         "label": "福建大剧院",
         "source": "https://mapcarta.com/W355056704",
         "precision": "venue"
+      }
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "7:30 首枪起跑，全程与半程选手按分区出发。起点设在五一广场。",
+      "warning": "南门兜站 G、H、M、N 口自当日运营开始至外围道路管制结束关闭。地图仅指示广场片区，观赛请遵守现场管制。",
+      "extra": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202612/t20261221_7270561.htm",
+      "deadline": false,
+      "id": "fz-marathon-20261227",
+      "checked": "2026-12-25",
+      "title": "2026 福州马拉松 · 全马与半马",
+      "kind": "体育",
+      "place": "五一广场起跑",
+      "start": "2026-12-27T07:30",
+      "tags": [
+        "运动",
+        "马拉松",
+        "半马",
+        "跑步",
+        "户外",
+        "报名已截止"
+      ],
+      "source": "福州市体育局",
+      "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261223_5406996.htm",
+      "geo": {
+        "lat": 26.07671,
+        "lon": 119.30345,
+        "label": "五一广场与福建大剧院一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W355056704"
       }
     },
     {
@@ -1741,7 +1849,7 @@
         "室内",
         "夜场"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.04608,
         "lon": 119.19135,
@@ -1782,7 +1890,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/315974",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.14528,
         "lon": 119.3239,
@@ -1823,7 +1931,7 @@
         "室内乐",
         "古典"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1861,7 +1969,7 @@
         "音乐会",
         "新年"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -1879,7 +1987,7 @@
       "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
       "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "id": "fz-fuming-202612281500",
       "title": "福建京剧院 · 闽式喜剧坊",
       "kind": "演出",
@@ -1916,7 +2024,7 @@
       "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
       "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "id": "fz-fuming-202612281930",
       "title": "福建京剧院 · 闽式喜剧坊",
       "kind": "演出",
@@ -1968,7 +2076,7 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.06001,
         "lon": 119.27858,
@@ -2139,6 +2247,47 @@
       }
     },
     {
+      "end": "2026-12-31T21:30",
+      "district": "鼓楼区",
+      "price": 100,
+      "closed": [],
+      "note": "跨年夜的纪念专场，演出预计在 21:30 结束。",
+      "warning": "地图仅标注西湖片区，请按福建会堂导航。",
+      "extra": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+      "deadline": false,
+      "id": "fz-beyond-20261231",
+      "checked": "2026-12-25",
+      "title": "真的爱你 · 致敬 BEYOND 黄家驹纪念演唱会",
+      "kind": "演出",
+      "place": "福建会堂 · 华林路 11 号",
+      "start": "2026-12-31T19:30",
+      "from_price": true,
+      "tags": [
+        "摇滚",
+        "怀旧",
+        "致敬演出",
+        "跨年"
+      ],
+      "source": "豆瓣同城",
+      "url": "https://www.douban.com/event/37923714/",
+      "geo": {
+        "lat": 26.1022,
+        "lon": 119.2842,
+        "label": "福州西湖片区",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W481562223"
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/fuzhou164/133552006.html",
+          "date": "2024-10-17",
+          "summary": "有观众喜欢会堂靠近西湖公园的环境。"
+        }
+      ]
+    },
+    {
       "end": "2026-12-31T20:40",
       "district": "鼓楼区",
       "price": 99,
@@ -2177,6 +2326,37 @@
         "url": "https://www.fjsen.com/images/2026-12/10/32292034_f2c22ec5-8f2d-4544-8585-227805b18d87.png",
         "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32292034.htm",
         "credit": "东南网 · 福建文旅生活指南"
+      }
+    },
+    {
+      "end": "",
+      "district": "仓山区",
+      "price": null,
+      "closed": [],
+      "note": "预告曲目包括《D 大调卡农》和萨克斯与乐队版《告别时刻》。",
+      "warning": "同晚歌剧厅另有音乐剧，请核对票面厅名。",
+      "extra": "https://news.fznews.com.cn/fzyw/20261201/6b0e25e8b5982.shtml",
+      "deadline": false,
+      "id": "fz-love-20261231",
+      "checked": "2026-12-25",
+      "title": "跨年·聆听2027 · 世界十大经典爱情名曲音乐会",
+      "kind": "演出",
+      "place": "福州海峡文化艺术中心 · 音乐厅",
+      "start": "2026-12-31T19:30",
+      "tags": [
+        "音乐会",
+        "跨年",
+        "古典",
+        "室内"
+      ],
+      "source": "福州城事 · 华人头条",
+      "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "海峡文化艺术中心",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W1547649656"
       }
     },
     {
@@ -2221,7 +2401,7 @@
       "extra": "",
       "deadline": false,
       "id": "fz-show-315559",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "流行金曲狂欢夜 · 倒计时预演",
       "kind": "演出",
       "place": "通透现场 TOMTWO LIVEHOUSE · 左海光年 PARK 店",
@@ -2268,7 +2448,7 @@
         "新年",
         "跨年"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -2302,7 +2482,7 @@
         "跨年",
         "夜场"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -2383,6 +2563,48 @@
       }
     },
     {
+      "end": "2027-01-01T15:00",
+      "district": "鼓楼区",
+      "price": 28,
+      "closed": [],
+      "note": "元旦午后场，演奏久石让的音乐作品。",
+      "warning": "28 元为秀动限时折扣价，豆瓣标注原价 80 元起。请核对现价。地图标注西湖片区，导航请用福建会堂。",
+      "extra": "https://www.douban.com/event/37923909/",
+      "deadline": false,
+      "id": "fz-piano-20270101",
+      "checked": "2026-12-25",
+      "title": "菊次郎的夏天 · 久石让轻音乐之旅钢琴音乐会",
+      "kind": "演出",
+      "place": "福建会堂 · 华林路 11 号",
+      "start": "2027-01-01T13:30",
+      "from_price": true,
+      "tags": [
+        "钢琴",
+        "音乐会",
+        "电影配乐",
+        "元旦",
+        "午场"
+      ],
+      "source": "秀动",
+      "url": "https://www.showstart.com/event/303951",
+      "geo": {
+        "lat": 26.1022,
+        "lon": 119.2842,
+        "label": "福州西湖片区",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W481562223"
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/fuzhou164/133552006.html",
+          "date": "2024-10-17",
+          "summary": "有观众喜欢会堂靠近西湖公园的环境。"
+        }
+      ]
+    },
+    {
       "end": "",
       "district": "仓山区",
       "price": 80,
@@ -2406,7 +2628,7 @@
         "室内",
         "元旦"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -2414,6 +2636,31 @@
         "source": "https://mapcarta.com/W1547649656",
         "precision": "venue"
       }
+    },
+    {
+      "end": "2027-01-01T22:30",
+      "district": "闽侯县",
+      "price": 128,
+      "closed": [],
+      "note": "元旦晚间的中文说唱派对，秀动场馆目录列出的地址为福州大学城艺术中心二楼 LIVE 厅。",
+      "warning": "",
+      "extra": "https://www.showstart.com/venue/list?cityCode=591&t=1797918362287",
+      "deadline": false,
+      "id": "fz-whynot-20270101",
+      "checked": "2026-12-25",
+      "title": "WhyNot 双脚离地 · 中文说唱派对福州站",
+      "kind": "演出",
+      "place": "上升气流 · 明德路与广兴路交叉口西南 160 米",
+      "start": "2027-01-01T19:30",
+      "from_price": true,
+      "tags": [
+        "说唱",
+        "派对",
+        "元旦",
+        "音乐"
+      ],
+      "source": "豆瓣同城",
+      "url": "https://www.douban.com/event/38200386/"
     },
     {
       "end": "2027-01-02T17:00",

@@ -1,7 +1,7 @@
 {
   "id": "wuhan",
   "name": "武汉",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "hosts": [
     "3g.wuhan.gov.cn",
     "cgw.wuhan.gov.cn",
@@ -594,7 +594,7 @@
         "汉口",
         "户外"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.61013,
         "lon": 114.30607,
@@ -673,7 +673,7 @@
         "汉口",
         "元旦"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "daily": true,
       "geo": {
         "lat": 30.5821,
@@ -1162,7 +1162,7 @@
         "约会"
       ],
       "source": "活动网 · 大麦票务信息",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "url": "https://huodong.com/event/detail/cqcaxo",
       "geo": {
         "lat": 30.54879,
@@ -1360,7 +1360,7 @@
         "本科生",
         "研究生"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "end": "2026-12-30",
@@ -1388,7 +1388,7 @@
         "巡游"
       ],
       "source": "武汉本地宝",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
       "geo": {
         "lat": 30.6667,
@@ -1429,7 +1429,7 @@
         "双选会",
         "2027届"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.5165,
         "lon": 114.4087,
@@ -1447,7 +1447,7 @@
       "warning": "无需预约，现场入座，坐满即止。请在出发前核对省图当日片单。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -1480,7 +1480,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-show-314663",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "「此后」刘鸿林与朋友们 · 武汉特别站",
       "kind": "演出",
       "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
@@ -1529,7 +1529,7 @@
         "室内",
         "3D打印"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "from_price": true,
       "geo": {
         "lat": 30.67317,
@@ -1537,6 +1537,11 @@
         "label": "武汉客厅",
         "source": "https://mapcarta.com/W1319391700",
         "precision": "area"
+      },
+      "poster": {
+        "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/W020261203355052852660_ORIGIN.png",
+        "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261203_2888435.shtml",
+        "credit": "武汉市商务局 · 次元终焉 MEGA 展会预告"
       }
     },
     {
@@ -1570,7 +1575,7 @@
       },
       "source": "武汉市群众艺术馆 · 延期通知",
       "url": "https://whsqyg.hbqyg.cn/engine2/d/1077716/1329728/0/296763068.html?p=207608&t=3911541&v=20260407",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "end": "",
@@ -1603,7 +1608,16 @@
       "place": "湖北省图书馆长江报告厅",
       "url": "https://wh.bendibao.com/news/2026121/202087_2.shtm",
       "start": "2026-12-26T09:30",
-      "checked": "2026-12-22"
+      "checked": "2026-12-25",
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/wuhan145/1493700.html",
+          "date": "2024-11-02",
+          "summary": "有读者觉得馆内资料丰富，阅读环境舒适。"
+        }
+      ]
     },
     {
       "end": "2026-12-26T18:00",
@@ -1628,7 +1642,7 @@
         "考研",
         "2027届"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.5165,
         "lon": 114.4087,
@@ -1647,7 +1661,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-badminton-20261226",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "周末不要宅 · 羽毛球组局",
       "kind": "运动",
       "place": "中山公园地铁站集合",
@@ -1674,11 +1688,43 @@
       "district": "武昌区",
       "price": null,
       "closed": [],
+      "note": "面向 6 至 12 岁儿童的科普讲座，计划接待 150 人。",
+      "warning": "省图公众号少儿活动报名截至 12 月 25 日 17:00，额满即止。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-hblib-kids-1226",
+      "checked": "2026-12-25",
+      "title": "童趣大讲堂 · 儿童脊柱矫正",
+      "kind": "讲座",
+      "place": "湖北省图书馆 · 汉江报告厅",
+      "start": "2026-12-26T14:30",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "tags": [
+        "讲座",
+        "亲子",
+        "科普",
+        "图书馆",
+        "需预约"
+      ],
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/news/2026121/202087.shtm"
+    },
+    {
+      "end": "2026-12-26T15:30",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
       "note": "面向 3 至 6 岁儿童的科学体验，限 30 人。",
       "warning": "12 月 23 日起在省图公众号报名，25 日 17 点截止，额满即止。",
       "extra": "",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -1795,7 +1841,7 @@
       ],
       "source": "大麦 · 活动网",
       "url": "https://huodong.com/event/detail/ipyutw",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.5858,
         "lon": 114.31733,
@@ -1820,7 +1866,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-show-317252",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "囍舞厅 · 葬爱土迪大乱斗",
       "kind": "演出",
       "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
@@ -1841,6 +1887,38 @@
         "precision": "area",
         "source": "https://mapcarta.com/30678190"
       }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "周日的少儿绘本阅读活动，面向 3 岁以上儿童，每场 15 人。",
+      "warning": "12 月 26 日 17:00 前在省图公众号查看具体场次并报名，额满即止。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-hblib-picture-1227",
+      "checked": "2026-12-25",
+      "title": "湖北省图书馆 · 英语绘本屋",
+      "kind": "阅读",
+      "place": "湖北省图书馆 · 英语绘本屋",
+      "start": "2026-12-27",
+      "tags": [
+        "绘本",
+        "阅读",
+        "亲子",
+        "英语",
+        "需预约"
+      ],
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/news/2026121/202087.shtm"
     },
     {
       "end": "",
@@ -1918,7 +1996,7 @@
         "无需预约",
         "喜剧"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -1937,7 +2015,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-badminton-20261227",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "周末不要宅 · 羽毛球组局",
       "kind": "运动",
       "place": "中山公园地铁站集合",
@@ -1989,7 +2067,7 @@
       "place": "湖北省图书馆少儿报告厅",
       "url": "https://wh.bendibao.com/news/2026121/202087.shtm",
       "start": "2026-12-27T14:30",
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     },
     {
       "end": "2026-12-27T22:00",
@@ -2016,7 +2094,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/315484",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.58801,
         "lon": 114.28166,
@@ -2040,7 +2118,7 @@
       "warning": "无需预约，现场入座，坐满即止。请在出发前核对省图当日片单。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2072,7 +2150,7 @@
       "warning": "馆内播放，无需预约，座满即止。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2220,7 +2298,7 @@
         "无需预约",
         "文艺"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -2262,6 +2340,53 @@
         "元旦"
       ],
       "start": "2026-12-31"
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": 180,
+      "closed": [],
+      "note": "节目预告包含《梦中的婚礼》和电影配乐，预计演出约 100 分钟。",
+      "warning": "请在购票前核对开场时间和儿童身高限制。",
+      "extra": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+      "deadline": false,
+      "id": "wh-forever-love-20261231",
+      "checked": "2026-12-25",
+      "title": "理查德·克莱德曼《爱·永恒》钢琴音乐会",
+      "kind": "演出",
+      "place": "汉秀剧场 · 东湖路 138 号 2 栋",
+      "start": "2026-12-31",
+      "tags": [
+        "钢琴",
+        "音乐会",
+        "电影配乐",
+        "跨年",
+        "室内"
+      ],
+      "from_price": true,
+      "source": "活动网 · 大麦演出信息",
+      "url": "https://huodong.com/event/detail/fauhrc",
+      "geo": {
+        "lat": 30.55417,
+        "lon": 114.34249,
+        "label": "汉秀剧场",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1088757282"
+      },
+      "poster": {
+        "url": "https://img.alicdn.com/bao/uploaded/i3/2251059038/O1CN01kLyTiZSxxzJ1VPNW_!!4611686018427383646-0-item_pic.jpg",
+        "source": "https://huodong.com/event/detail/fauhrc",
+        "credit": "《爱·永恒》武汉站 · 活动网"
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/wuhan145/1461184.html",
+          "date": "2026-01-21",
+          "summary": "看过驻场演出的观众提到，剧场紧邻水果湖地铁站，坐地铁到场方便。"
+        }
+      ]
     },
     {
       "end": "2027-01-03",
@@ -2421,6 +2546,78 @@
     },
     {
       "end": "",
+      "district": "汉阳区",
+      "price": null,
+      "closed": [],
+      "note": "晴川天地开放首日将启动音乐嘉年华，可以把看演出和逛老厂区安排在一起。",
+      "warning": "演出时刻、入场办法和舞台位置待公布。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-qingchuan-20261231",
+      "checked": "2026-12-25",
+      "title": "晴川天地 · 造物有声音乐嘉年华开幕",
+      "kind": "休闲",
+      "place": "晴川天地 · 汉阳造文化创意公园示范区",
+      "start": "2026-12-31",
+      "tags": [
+        "跨年",
+        "音乐",
+        "工业遗产",
+        "创意园"
+      ],
+      "source": "武汉市人民政府 · 长江日报",
+      "url": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+      "geo": {
+        "lat": 30.55924,
+        "lon": 114.26307,
+        "label": "汉阳造园区一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W967195310"
+      }
+    },
+    {
+      "end": "2027-01-01",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "12 月 31 日晚，沿江楼宇和桥梁联动倒计时。元旦夜可看迎新特辑。",
+      "warning": "地图只标一处观赏区域，亮灯时段和临时管控请看当日通告。",
+      "extra": "https://wh.bendibao.com/jieri/20261224/202391.shtm",
+      "deadline": false,
+      "id": "wh-yangtze-countdown-2026",
+      "checked": "2026-12-25",
+      "title": "长江灯光秀 · 跨年倒计时与迎新特辑",
+      "kind": "休闲",
+      "place": "两江四岸 · 龙王庙一带可观赏",
+      "start": "2026-12-31",
+      "tags": [
+        "灯光秀",
+        "跨年",
+        "摄影",
+        "夜游",
+        "户外"
+      ],
+      "source": "武汉市人民政府 · 长江日报",
+      "url": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261224_2902487.shtml",
+      "geo": {
+        "lat": 30.56955,
+        "lon": 114.28599,
+        "label": "龙王庙公园一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W177262346"
+      },
+      "reviews": [
+        {
+          "period": "venue",
+          "platform": "携程",
+          "url": "https://you.ctrip.com/sight/wuhan145/119534.html",
+          "date": "2026-05-01",
+          "summary": "有游客傍晚在龙王庙附近看两江交汇，觉得江景让人放松，公园外乘公交也方便。"
+        }
+      ]
+    },
+    {
+      "end": "",
       "district": "武昌区",
       "price": null,
       "closed": [],
@@ -2428,7 +2625,7 @@
       "warning": "馆内播放，无需预约，座满即止。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2497,7 +2694,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-show-315788",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "title": "顶对 TOPPAIR · 冯政与 FAKE 持续输出",
       "kind": "演出",
       "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
@@ -2708,6 +2905,39 @@
         "label": "武商 MALL · 武广附近",
         "source": "https://mapcarta.com/W953425519",
         "precision": "area"
+      }
+    },
+    {
+      "end": "",
+      "district": "",
+      "price": 380,
+      "closed": [],
+      "note": "跨年夜 21 点开唱。两场采用不同主题和歌单。",
+      "warning": "公开消息称跨年场已售罄，最新票况请查官方票务平台。",
+      "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
+      "deadline": false,
+      "checked": "2026-12-25",
+      "id": "wh-alan-20261231",
+      "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
+      "kind": "演出",
+      "start": "2026-12-31T21:00",
+      "from_price": true,
+      "tags": [
+        "演唱会",
+        "粤语",
+        "流行",
+        "怀旧",
+        "跨年"
+      ],
+      "place": "光谷国际网球中心 · 中央球场",
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261210/202139.shtm",
+      "geo": {
+        "lat": 30.47571,
+        "lon": 114.4564,
+        "label": "光谷国际网球中心中央球场",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W614458026"
       }
     },
     {
@@ -2996,6 +3226,39 @@
           "period": "venue"
         }
       ]
+    },
+    {
+      "end": "",
+      "district": "",
+      "price": 380,
+      "closed": [],
+      "note": "元旦假期周六晚场，歌单与跨年场不同。",
+      "warning": "实名购票、实名入场。票档为 380 至 1180 元，余票以官方平台为准。",
+      "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
+      "deadline": false,
+      "checked": "2026-12-25",
+      "id": "wh-alan-20270102",
+      "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
+      "kind": "演出",
+      "start": "2027-01-02T19:00",
+      "from_price": true,
+      "tags": [
+        "演唱会",
+        "粤语",
+        "流行",
+        "怀旧",
+        "元旦"
+      ],
+      "place": "光谷国际网球中心 · 中央球场",
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261210/202139.shtm",
+      "geo": {
+        "lat": 30.47571,
+        "lon": 114.4564,
+        "label": "光谷国际网球中心中央球场",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W614458026"
+      }
     },
     {
       "end": "2027-01-02T21:00",
