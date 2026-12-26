@@ -1,7 +1,7 @@
 {
   "id": "wuhan",
   "name": "武汉",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "hosts": [
     "3g.wuhan.gov.cn",
     "cgw.wuhan.gov.cn",
@@ -594,7 +594,7 @@
         "汉口",
         "户外"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "geo": {
         "lat": 30.61013,
         "lon": 114.30607,
@@ -1388,7 +1388,7 @@
         "巡游"
       ],
       "source": "武汉本地宝",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
       "geo": {
         "lat": 30.6667,
@@ -1805,7 +1805,7 @@
         "夜场",
         "室内"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "from_price": true,
       "geo": {
         "lat": 30.5041,
@@ -1945,7 +1945,7 @@
         "室内"
       ],
       "source": "武汉市人民政府 · 城市日历",
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "url": "https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/t20261218_2896739.shtml",
       "geo": {
         "lat": 30.52155,
@@ -2261,7 +2261,7 @@
         "户外",
         "逛吃"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "daily": true,
       "geo": {
         "lat": 30.6403,
@@ -2342,6 +2342,36 @@
       "start": "2026-12-31"
     },
     {
+      "end": "2027-01-01",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "广场安排鱼灯巡游、川剧变脸和舞蹈，跨年零点亮灯。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-dream-countdown-20261231",
+      "title": "武商梦时代 · 鳌鱼巡游与零点激光倒数",
+      "kind": "休闲",
+      "start": "2026-12-31",
+      "place": "武商梦时代户外广场",
+      "tags": [
+        "休闲",
+        "户外",
+        "跨年"
+      ],
+      "checked": "2026-12-26",
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261221/202361.shtm",
+      "geo": {
+        "lat": 30.53285,
+        "lon": 114.33505,
+        "label": "宝通寺站一带",
+        "source": "https://mapcarta.com/N6525493307",
+        "precision": "area"
+      }
+    },
+    {
       "end": "",
       "district": "武昌区",
       "price": 180,
@@ -2397,7 +2427,7 @@
       "warning": "实际摊位和开市时段待确认。地图仅标园区附近。",
       "extra": "",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "id": "wh-ganlu-market-2027",
       "kind": "市集",
       "title": "甘露山元旦市集 · 非遗手作与年货",
@@ -2585,7 +2615,7 @@
       "extra": "https://wh.bendibao.com/jieri/20261224/202391.shtm",
       "deadline": false,
       "id": "wh-yangtze-countdown-2026",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "title": "长江灯光秀 · 跨年倒计时与迎新特辑",
       "kind": "休闲",
       "place": "两江四岸 · 龙王庙一带可观赏",
@@ -2675,7 +2705,7 @@
         "演出",
         "年猪宴"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "geo": {
         "lat": 30.33,
         "lon": 114.378,
@@ -2694,7 +2724,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-show-315788",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "title": "顶对 TOPPAIR · 冯政与 FAKE 持续输出",
       "kind": "演出",
       "place": "MAO Livehouse 武汉 · 铭新街 88 号通城印巷 7 号楼",
@@ -2785,6 +2815,37 @@
       }
     },
     {
+      "end": "2027-01-01T00:00",
+      "district": "东西湖区",
+      "price": null,
+      "closed": [],
+      "note": "19:30 节庆舞台亮灯，20:00 有户外火秀，21:00 转入室内大马戏。",
+      "warning": "12 月 31 日为跨年专场，购票前请核对票种所含项目。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-polar-countdown-20261231",
+      "title": "武汉极地海洋度假区 · 冰雪跨年专场",
+      "kind": "休闲",
+      "start": "2026-12-31T19:30",
+      "place": "武汉极地海洋度假区",
+      "tags": [
+        "休闲",
+        "跨年",
+        "亲子",
+        "户外"
+      ],
+      "checked": "2026-12-26",
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
+      "geo": {
+        "lat": 30.66582,
+        "lon": 114.2731,
+        "label": "武汉极地海洋度假区",
+        "source": "https://mapcarta.com/zh/W457956873",
+        "precision": "venue"
+      }
+    },
+    {
       "end": "",
       "district": "汉阳区",
       "price": 180,
@@ -2854,7 +2915,7 @@
         "拍照",
         "倒计时"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "geo": {
         "lat": 30.962,
         "lon": 114.4548,
@@ -2897,7 +2958,7 @@
         "户外"
       ],
       "source": "武汉本地宝",
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "url": "https://wh.bendibao.com/xiuxian/20261221/202359.shtm",
       "geo": {
         "lat": 30.58223,
@@ -3006,6 +3067,61 @@
         "precision": "area",
         "source": "https://mapcarta.com/N6525493306"
       }
+    },
+    {
+      "end": "2027-01-01T00:30",
+      "district": "武昌区",
+      "price": 128,
+      "closed": [],
+      "note": "东湖路181号楚天181文化创意产业园6号楼一层，演出包含跨年倒计时。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "跨年"
+      ],
+      "checked": "2026-12-26",
+      "from_price": true,
+      "id": "wh-chizhao-20261231",
+      "title": "最美好的相遇 · 跨年倒计时演唱会",
+      "start": "2026-12-31T22:30",
+      "place": "看见展演 CHIZHAO LIVEHOUSE",
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261210/202142.shtm"
+    },
+    {
+      "end": "2026-12-31T23:59",
+      "district": "江岸区",
+      "price": 198,
+      "closed": [],
+      "note": "铭新街88号通城印巷7号楼，三至四层。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "跨年"
+      ],
+      "checked": "2026-12-26",
+      "from_price": true,
+      "place": "MAO Livehouse 武汉",
+      "geo": {
+        "lat": 30.58725,
+        "lon": 114.28128,
+        "label": "循礼门站一带",
+        "source": "https://mapcarta.com/30678190",
+        "precision": "area"
+      },
+      "source": "秀动",
+      "id": "wh-show-315809",
+      "title": "顶对 TOPPAIR · 特雷西、LilAsian、三千与小梨",
+      "start": "2026-12-31T22:40",
+      "url": "https://www.showstart.com/event/315809"
     },
     {
       "end": "2027-01-01T11:00",
@@ -3359,6 +3475,36 @@
           "period": "venue"
         }
       ]
+    },
+    {
+      "end": "2027-01-08T21:30",
+      "district": "江岸区",
+      "price": 128,
+      "closed": [],
+      "note": "铭新街88号通城印巷7号楼，三至四层。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐"
+      ],
+      "checked": "2026-12-26",
+      "from_price": true,
+      "place": "MAO Livehouse 武汉",
+      "geo": {
+        "lat": 30.58725,
+        "lon": 114.28128,
+        "label": "循礼门站一带",
+        "source": "https://mapcarta.com/30678190",
+        "precision": "area"
+      },
+      "source": "秀动",
+      "id": "wh-show-316672",
+      "title": "DiorGoFlex × 绵阳STAR · 绵阳双子星收官专场",
+      "start": "2027-01-08T20:00",
+      "url": "https://www.showstart.com/event/316672"
     },
     {
       "end": "2027-01-23T21:00",
