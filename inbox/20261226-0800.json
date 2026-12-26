@@ -1,0 +1,381 @@
+{
+  "base": "68f257d6c7553182",
+  "started_at": "2026-12-26T07:58:56+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "id": "wh-dream-countdown-20261231",
+          "title": "武商梦时代 · 鳌鱼巡游与零点激光倒数",
+          "kind": "休闲",
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "place": "武商梦时代户外广场",
+          "district": "武昌区",
+          "tags": [
+            "休闲",
+            "户外",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202361.shtm",
+          "price": null,
+          "geo": {
+            "lat": 30.53285,
+            "lon": 114.33505,
+            "label": "宝通寺站一带",
+            "source": "https://mapcarta.com/N6525493307",
+            "precision": "area"
+          },
+          "note": "广场安排鱼灯巡游、川剧变脸和舞蹈，跨年零点亮灯。"
+        },
+        {
+          "id": "wh-polar-countdown-20261231",
+          "title": "武汉极地海洋度假区 · 冰雪跨年专场",
+          "kind": "休闲",
+          "start": "2026-12-31T19:30",
+          "end": "2027-01-01T00:00",
+          "place": "武汉极地海洋度假区",
+          "district": "东西湖区",
+          "tags": [
+            "休闲",
+            "跨年",
+            "亲子",
+            "户外"
+          ],
+          "checked": "2026-12-26",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
+          "price": null,
+          "geo": {
+            "lat": 30.66582,
+            "lon": 114.2731,
+            "label": "武汉极地海洋度假区",
+            "source": "https://mapcarta.com/zh/W457956873",
+            "precision": "venue"
+          },
+          "note": "19:30 节庆舞台亮灯，20:00 有户外火秀，21:00 转入室内大马戏。",
+          "warning": "12 月 31 日为跨年专场，购票前请核对票种所含项目。"
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "id": "wh-chizhao-20261231",
+          "title": "最美好的相遇 · 跨年倒计时演唱会",
+          "start": "2026-12-31T22:30",
+          "end": "2027-01-01T00:30",
+          "place": "看见展演 CHIZHAO LIVEHOUSE",
+          "district": "武昌区",
+          "source": "武汉本地宝",
+          "url": "https://wh.bendibao.com/xiuxian/20261210/202142.shtm",
+          "price": 128,
+          "note": "东湖路181号楚天181文化创意产业园6号楼一层，演出包含跨年倒计时。"
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "place": "MAO Livehouse 武汉",
+          "district": "江岸区",
+          "geo": {
+            "lat": 30.58725,
+            "lon": 114.28128,
+            "label": "循礼门站一带",
+            "source": "https://mapcarta.com/30678190",
+            "precision": "area"
+          },
+          "source": "秀动",
+          "note": "铭新街88号通城印巷7号楼，三至四层。",
+          "id": "wh-show-315809",
+          "title": "顶对 TOPPAIR · 特雷西、LilAsian、三千与小梨",
+          "start": "2026-12-31T22:40",
+          "end": "2026-12-31T23:59",
+          "url": "https://www.showstart.com/event/315809",
+          "price": 198
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "place": "MAO Livehouse 武汉",
+          "district": "江岸区",
+          "geo": {
+            "lat": 30.58725,
+            "lon": 114.28128,
+            "label": "循礼门站一带",
+            "source": "https://mapcarta.com/30678190",
+            "precision": "area"
+          },
+          "source": "秀动",
+          "note": "铭新街88号通城印巷7号楼，三至四层。",
+          "id": "wh-show-316672",
+          "title": "DiorGoFlex × 绵阳STAR · 绵阳双子星收官专场",
+          "start": "2027-01-08T20:00",
+          "end": "2027-01-08T21:30",
+          "url": "https://www.showstart.com/event/316672",
+          "price": 128
+        }
+      ],
+      "edit": {
+        "wh-junior-ski-2026": {
+          "checked": "2026-12-26"
+        },
+        "wh-420118512026000255": {
+          "checked": "2026-12-26"
+        },
+        "wh-wushang-lion-2026": {
+          "checked": "2026-12-26"
+        },
+        "wh-jiangxali": {
+          "checked": "2026-12-26"
+        },
+        "wh-show-315788": {
+          "checked": "2026-12-26"
+        },
+        "wh-ganlu-market-2027": {
+          "checked": "2026-12-26"
+        },
+        "wh-yangtze-countdown-2026": {
+          "checked": "2026-12-26"
+        },
+        "wh-mulan-countdown": {
+          "checked": "2026-12-26"
+        },
+        "wh-jinyinhumarket": {
+          "checked": "2026-12-26"
+        },
+        "wh-xtd-feng": {
+          "checked": "2026-12-26"
+        },
+        "wh-polar-snow-2026": {
+          "checked": "2026-12-26"
+        }
+      }
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "id": "fz-qiufeng-20261226",
+          "title": "四熹丸子《秋风》巡演 · 福州站",
+          "kind": "演出",
+          "start": "2026-12-26T20:00",
+          "end": "2026-12-26T21:30",
+          "place": "MOLI 茉莉空间",
+          "district": "闽侯县",
+          "tags": [
+            "演出",
+            "音乐"
+          ],
+          "checked": "2026-12-26",
+          "source": "猫眼演出（豆瓣同城）",
+          "url": "https://www.douban.com/event/38203219/",
+          "price": null,
+          "note": "乌龙江南大道30号清华紫光科技园内。",
+          "poster": {
+            "url": "https://img.alicdn.com/imgextra/i3/2251059038/O1CN01oP0UTZ793jI0gnh0_!!2251059038.png_600x600q90.jpg",
+            "source": "https://piao.zalize.com/show/1103163582784/",
+            "credit": "《秋风》巡演（开票雷达收录）"
+          }
+        },
+        {
+          "id": "fz-xiasha-spark-20261231",
+          "title": "下沙 · 海岸星火大会",
+          "kind": "休闲",
+          "start": "2026-12-31",
+          "end": "2027-01-02",
+          "place": "下沙海滨度假村",
+          "district": "长乐区",
+          "tags": [
+            "休闲",
+            "户外",
+            "市集",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/20261224/81714.shtm",
+          "price": null,
+          "note": "12 月 31 日 16:00 至次日 00:10，19:00 起有火壶表演和树洞音乐会。1 月 1 日、2 日均为 16:00–21:00。",
+          "reviews": [
+            {
+              "summary": "游客提到秋冬海边风大，夏天更适合在沙滩多待几天。",
+              "url": "https://you.ctrip.com/sight/fuzhou164/136639013.html",
+              "platform": "携程",
+              "date": "2026-02-11",
+              "period": "venue"
+            }
+          ]
+        },
+        {
+          "id": "fz-minqing-swim-20270101",
+          "title": "闽江流域迎新冬泳 · 闽清邀请赛",
+          "kind": "运动",
+          "start": "2027-01-01",
+          "place": "雄江镇漂浮公园",
+          "district": "闽清县",
+          "tags": [
+            "运动",
+            "户外",
+            "游泳"
+          ],
+          "checked": "2026-12-26",
+          "source": "新闽清（华人头条）",
+          "url": "https://www.52hrtt.com/fj/n/w/info/F1796116035381",
+          "price": null,
+          "note": "元旦上午比赛，设男女 500 米竞速和六人团体接力。",
+          "warning": "仅接受协会、俱乐部组队参赛，报名已于 12 月 10 日截止。",
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/02/g22a0ae9ccef940388f572bf299b45ea6.jpeg?1080x432=",
+            "source": "https://www.52hrtt.com/fj/n/w/info/F1796116035381",
+            "credit": "新闽清"
+          }
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "id": "fz-goodtime-20261231-1930",
+          "title": "美好的时光 · 跨年演唱会",
+          "start": "2026-12-31T19:30",
+          "place": "回响·福气厂",
+          "district": "台江区",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/2026128/81637.shtm",
+          "price": 89.6,
+          "geo": {
+            "lat": 26.05163,
+            "lon": 119.29148,
+            "label": "苍霞街道一带",
+            "source": "https://mapcarta.com/zh/N8264198619",
+            "precision": "area"
+          },
+          "note": "苍霞路13号青年广场02-1铺。"
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "id": "fz-moon-20261231-1930",
+          "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
+          "start": "2026-12-31T19:30",
+          "place": "MOLI 茉莉空间",
+          "district": "闽侯县",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/2026129/81641.shtm",
+          "price": 64,
+          "note": "乌龙江南大道30号清华紫光科技园内。"
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "id": "fz-goodtime-20261231-2230",
+          "title": "美好的时光 · 跨年演唱会",
+          "start": "2026-12-31T22:30",
+          "place": "回响·福气厂",
+          "district": "台江区",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/2026128/81637.shtm",
+          "price": 168,
+          "geo": {
+            "lat": 26.05163,
+            "lon": 119.29148,
+            "label": "苍霞街道一带",
+            "source": "https://mapcarta.com/zh/N8264198619",
+            "precision": "area"
+          },
+          "note": "苍霞路13号青年广场02-1铺。"
+        },
+        {
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "checked": "2026-12-26",
+          "from_price": true,
+          "id": "fz-moon-20261231-2230",
+          "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
+          "start": "2026-12-31T22:30",
+          "place": "MOLI 茉莉空间",
+          "district": "闽侯县",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/2026129/81641.shtm",
+          "price": 117.6,
+          "note": "乌龙江南大道30号清华紫光科技园内。本场含跨年倒计时。"
+        }
+      ],
+      "edit": {
+        "fz-wuta-202612261030": {
+          "checked": "2026-12-26"
+        },
+        "fz-wuta-202612261530": {
+          "checked": "2026-12-26"
+        },
+        "fz-fjlib-21942": {
+          "checked": "2026-12-26"
+        },
+        "fz-fish-lantern": {
+          "checked": "2026-12-26",
+          "warning": "12 月 26 日核对时，省图报名页显示剩余名额为 0。活动面向 4 至 10 岁儿童，地点在一楼特殊群体阅览室。"
+        },
+        "fz-show-315559": {
+          "checked": "2026-12-26"
+        },
+        "fz-show-314582": {
+          "checked": "2026-12-26"
+        },
+        "fz-ch8-20261231": {
+          "checked": "2026-12-26"
+        },
+        "fz-show-305114": {
+          "checked": "2026-12-26"
+        },
+        "fz-show-316914": {
+          "checked": "2026-12-26"
+        },
+        "fz-show-316546": {
+          "checked": "2026-12-26"
+        },
+        "fz-show-307355": {
+          "checked": "2026-12-26"
+        },
+        "fz-love-20261231": {
+          "checked": "2026-12-26"
+        }
+      }
+    }
+  }
+}
