@@ -1,7 +1,7 @@
 {
   "id": "wuhan",
   "name": "武汉",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "hosts": [
     "3g.wuhan.gov.cn",
     "cgw.wuhan.gov.cn",
@@ -1945,7 +1945,7 @@
         "室内"
       ],
       "source": "武汉市人民政府 · 城市日历",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://www.wuhan.gov.cn/ztzl/24zt/csrl/202612/t20261218_2896739.shtml",
       "geo": {
         "lat": 30.52155,
@@ -1968,6 +1968,37 @@
           "date": "2026-05-31"
         }
       ]
+    },
+    {
+      "end": "2026-12-27T11:30",
+      "district": "武昌区",
+      "price": 29.9,
+      "closed": [],
+      "note": "中北路31号凯德1818七楼。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-db-38178243",
+      "title": "亲子舞台剧《星辰之光：奥特觉醒——父与子的抉择》",
+      "kind": "演出",
+      "start": "2026-12-27T10:30",
+      "place": "卢米埃影城演出厅（凯德1818）",
+      "from_price": true,
+      "geo": {
+        "lat": 30.55619,
+        "lon": 114.33587,
+        "label": "楚河汉街站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N2134350584"
+      },
+      "tags": [
+        "演出",
+        "亲子",
+        "舞台剧"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38178243/"
     },
     {
       "end": "",
@@ -1996,7 +2027,7 @@
         "无需预约",
         "喜剧"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -2015,7 +2046,7 @@
       "extra": "",
       "deadline": false,
       "id": "wh-badminton-20261227",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "title": "周末不要宅 · 羽毛球组局",
       "kind": "运动",
       "place": "中山公园地铁站集合",
@@ -2070,6 +2101,67 @@
       "checked": "2026-12-25"
     },
     {
+      "end": "2026-12-27T16:20",
+      "district": "江汉区",
+      "price": 78,
+      "closed": [],
+      "note": "青年路299号华发中城商都9栋三楼。儿童须持票入场。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-db-38219703",
+      "title": "互动亲子科普剧《BOOM! 物理大爆炸》",
+      "kind": "演出",
+      "start": "2026-12-27T15:00",
+      "place": "大江剧场",
+      "from_price": true,
+      "geo": {
+        "lat": 30.60487,
+        "lon": 114.25557,
+        "label": "华发中城荟一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W491378662"
+      },
+      "tags": [
+        "演出",
+        "亲子",
+        "科普"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38219703/"
+    },
+    {
+      "end": "2026-12-27T20:20",
+      "district": "汉阳区",
+      "price": 58,
+      "closed": [],
+      "note": "汉阳大道408号万科未来中心六楼星轶影城。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-db-38167129",
+      "title": "《梁祝》经典音乐会",
+      "kind": "演出",
+      "start": "2026-12-27T19:00",
+      "place": "武汉星轶演出厅",
+      "from_price": true,
+      "geo": {
+        "lat": 30.55597,
+        "lon": 114.237,
+        "label": "五里墩片区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N13484454752"
+      },
+      "tags": [
+        "演出",
+        "音乐"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38167129/"
+    },
+    {
       "end": "2026-12-27T22:00",
       "district": "江岸区",
       "price": 139,
@@ -2094,7 +2186,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/315484",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 30.58801,
         "lon": 114.28166,
@@ -2118,7 +2210,7 @@
       "warning": "无需预约，现场入座，坐满即止。请在出发前核对省图当日片单。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2139,6 +2231,15 @@
         "图书馆",
         "室内",
         "无需预约"
+      ],
+      "reviews": [
+        {
+          "date": "2024-11-02",
+          "summary": "读者认为馆内资料丰富，阅读环境舒适。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/wuhan145/1493700.html"
+        }
       ]
     },
     {
@@ -2150,7 +2251,7 @@
       "warning": "馆内播放，无需预约，座满即止。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2231,7 +2332,7 @@
       "id": "wh-read-fox",
       "title": "周三夜读 · 《狐狸，半蹲半走》",
       "start": "2026-12-30",
-      "checked": "2026-12-23"
+      "checked": "2026-12-27"
     },
     {
       "end": "2027-01-10T21:00",
@@ -2261,7 +2362,7 @@
         "户外",
         "逛吃"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "daily": true,
       "geo": {
         "lat": 30.6403,
@@ -2298,7 +2399,7 @@
         "无需预约",
         "文艺"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 30.55866,
         "lon": 114.32418,
@@ -2316,7 +2417,7 @@
       "warning": "",
       "extra": "",
       "deadline": false,
-      "checked": "2026-12-23",
+      "checked": "2026-12-27",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2655,7 +2756,7 @@
       "warning": "馆内播放，无需预约，座满即止。",
       "extra": "https://feng.ifeng.com/c/8yw0qKJQEwR",
       "deadline": false,
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "source": "武汉本地宝 · 湖北省图书馆月历",
       "geo": {
         "lat": 30.55866,
@@ -2778,6 +2879,68 @@
         "precision": "area",
         "source": "https://mapcarta.com/N6525493306"
       }
+    },
+    {
+      "end": "2026-12-31T21:00",
+      "district": "江汉区",
+      "price": 58,
+      "closed": [],
+      "note": "江汉一路45至47号。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-db-38201614",
+      "title": "弦上清欢 · 岁晚筝鸣古筝重奏音乐会",
+      "kind": "演出",
+      "start": "2026-12-31T19:30",
+      "place": "星现场（璇宫饭店二楼）",
+      "from_price": true,
+      "geo": {
+        "lat": 30.58308,
+        "lon": 114.28628,
+        "label": "江汉路站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/N1419152461"
+      },
+      "tags": [
+        "演出",
+        "音乐",
+        "民乐"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38201614/"
+    },
+    {
+      "end": "",
+      "district": "洪山区",
+      "price": 98,
+      "closed": [],
+      "note": "演出约两小时，98 元为秒杀票档。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-moon-20261231-1930",
+      "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
+      "start": "2026-12-31T19:30",
+      "place": "武汉 VOX LIVEHOUSE",
+      "geo": {
+        "lat": 30.5044,
+        "lon": 114.40163,
+        "label": "光谷意大利风情街一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W1337299583"
+      },
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "跨年"
+      ],
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261221/202369.shtm",
+      "checked": "2026-12-27",
+      "from_price": true
     },
     {
       "end": "",
@@ -3093,6 +3256,37 @@
       "url": "https://wh.bendibao.com/xiuxian/20261210/202142.shtm"
     },
     {
+      "end": "",
+      "district": "洪山区",
+      "price": 98,
+      "closed": [],
+      "note": "演出约两小时，98 元为秒杀票档。本场含跨年倒计时。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-moon-20261231-2230",
+      "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
+      "start": "2026-12-31T22:30",
+      "place": "武汉 VOX LIVEHOUSE",
+      "geo": {
+        "lat": 30.5044,
+        "lon": 114.40163,
+        "label": "光谷意大利风情街一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/W1337299583"
+      },
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "跨年"
+      ],
+      "source": "武汉本地宝",
+      "url": "https://wh.bendibao.com/xiuxian/20261221/202369.shtm",
+      "checked": "2026-12-27",
+      "from_price": true
+    },
+    {
       "end": "2026-12-31T23:59",
       "district": "江岸区",
       "price": 198,
@@ -3247,6 +3441,42 @@
           "date": "2021-12-21"
         }
       ]
+    },
+    {
+      "end": "",
+      "district": "洪山区",
+      "price": 80,
+      "closed": [],
+      "note": "湖北省京剧院演出，剧场在街道口南路6号省京剧院内。",
+      "warning": "儿童须持票，怀抱婴儿谢绝入场。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-jingyun-20270101",
+      "title": "梅花盛会 · 京剧《龙凤呈祥》",
+      "kind": "演出",
+      "start": "2027-01-01T19:30",
+      "place": "京韵大舞台",
+      "tags": [
+        "演出",
+        "戏曲",
+        "京剧"
+      ],
+      "from_price": true,
+      "checked": "2026-12-27",
+      "source": "活动网（大麦）",
+      "url": "https://huodong.com/event/detail/mrayle",
+      "geo": {
+        "lat": 30.53005,
+        "lon": 114.34297,
+        "label": "武珞路街道口一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W1163854998"
+      },
+      "poster": {
+        "url": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN01tnDyV9drEIE24P50_!!4611686018427383646-0-item_pic.jpg",
+        "source": "https://huodong.com/event/detail/mrayle",
+        "credit": "大麦演出海报（活动网收录）"
+      }
     },
     {
       "end": "",
@@ -3425,6 +3655,42 @@
       ]
     },
     {
+      "end": "",
+      "district": "洪山区",
+      "price": 80,
+      "closed": [],
+      "note": "湖北省京剧院演出，剧场在街道口南路6号省京剧院内。",
+      "warning": "儿童须持票，怀抱婴儿谢绝入场。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-jingyun-20270102",
+      "title": "梅花盛会 · 京剧《钟馗嫁妹》《望江亭》",
+      "kind": "演出",
+      "start": "2027-01-02T19:30",
+      "place": "京韵大舞台",
+      "tags": [
+        "演出",
+        "戏曲",
+        "京剧"
+      ],
+      "from_price": true,
+      "checked": "2026-12-27",
+      "source": "活动网（大麦）",
+      "url": "https://huodong.com/event/detail/xuzrly",
+      "geo": {
+        "lat": 30.53005,
+        "lon": 114.34297,
+        "label": "武珞路街道口一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W1163854998"
+      },
+      "poster": {
+        "url": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01yA1PIykMQ3E24P50_!!4611686018427383646-0-item_pic.jpg",
+        "source": "https://huodong.com/event/detail/xuzrly",
+        "credit": "大麦演出海报（活动网收录）"
+      }
+    },
+    {
       "end": "2027-01-03T18:40",
       "district": "洪山区",
       "price": 68,
@@ -3477,6 +3743,73 @@
       ]
     },
     {
+      "end": "",
+      "district": "洪山区",
+      "price": 80,
+      "closed": [],
+      "note": "湖北省京剧院演出，剧场在街道口南路6号省京剧院内。",
+      "warning": "儿童须持票，怀抱婴儿谢绝入场。",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-jingyun-20270103",
+      "title": "梅花盛会 · 京剧《苏三起解》《定军山·阳平关》",
+      "kind": "演出",
+      "start": "2027-01-03T19:30",
+      "place": "京韵大舞台",
+      "tags": [
+        "演出",
+        "戏曲",
+        "京剧"
+      ],
+      "from_price": true,
+      "checked": "2026-12-27",
+      "source": "活动网（大麦）",
+      "url": "https://huodong.com/event/detail/htpbbz",
+      "geo": {
+        "lat": 30.53005,
+        "lon": 114.34297,
+        "label": "武珞路街道口一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W1163854998"
+      },
+      "poster": {
+        "url": "https://img.alicdn.com/bao/uploaded/i1/2251059038/O1CN013ugmNGklHcL24P50_!!4611686018427383646-0-item_pic.jpg",
+        "source": "https://huodong.com/event/detail/htpbbz",
+        "credit": "大麦演出海报（活动网收录）"
+      }
+    },
+    {
+      "end": "2027-01-10",
+      "district": "黄陂区",
+      "price": null,
+      "closed": [],
+      "note": "看师傅磨浆、摊切和晾晒豆丝，逛黄陂十五个街乡的年货摊。现场还有高跷、采莲船等表演。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-mulan-dousi-20270108",
+      "title": "黄陂豆丝大荟暨木兰年货大集",
+      "kind": "市集",
+      "start": "2027-01-08",
+      "place": "罗汉寺街木兰天地街区",
+      "tags": [
+        "市集",
+        "美食",
+        "手作",
+        "民俗"
+      ],
+      "checked": "2026-12-27",
+      "source": "武汉市商务局（长江日报）",
+      "url": "https://sw.wuhan.gov.cn/xwdt/mtbd/202612/t20261225_2903029.shtml",
+      "geo": {
+        "lat": 30.95842,
+        "lon": 114.30452,
+        "label": "罗汉寺街道一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N8909154932"
+      }
+    },
+    {
       "end": "2027-01-08T21:30",
       "district": "江岸区",
       "price": 128,
@@ -3490,7 +3823,7 @@
         "演出",
         "音乐"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "from_price": true,
       "place": "MAO Livehouse 武汉",
       "geo": {
@@ -3505,6 +3838,37 @@
       "title": "DiorGoFlex × 绵阳STAR · 绵阳双子星收官专场",
       "start": "2027-01-08T20:00",
       "url": "https://www.showstart.com/event/316672"
+    },
+    {
+      "end": "2027-01-10",
+      "district": "江汉区",
+      "price": 88,
+      "closed": [],
+      "note": "中山大道818号平安大厦。现场有签售、走秀、才艺表演和互动派对。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "wh-ciyuandan-20270109",
+      "title": "次元蛋 · 二游同人展",
+      "kind": "展览",
+      "start": "2027-01-09",
+      "place": "Happy 站台 C 馆三楼",
+      "tags": [
+        "展览",
+        "动漫",
+        "游戏"
+      ],
+      "from_price": true,
+      "checked": "2026-12-27",
+      "source": "活动网",
+      "url": "https://huodong.com/event/detail/dybnpt",
+      "geo": {
+        "lat": 30.58308,
+        "lon": 114.28628,
+        "label": "江汉路站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/N1419152461"
+      }
     },
     {
       "end": "2027-01-23T21:00",

@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -1828,7 +1828,7 @@
       "extra": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202612/t20261221_7270561.htm",
       "deadline": false,
       "id": "fz-marathon-20261227",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "title": "2026 福州马拉松 · 全马与半马",
       "kind": "体育",
       "place": "五一广场起跑",
@@ -1876,7 +1876,7 @@
         "室内",
         "夜场"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 26.04608,
         "lon": 119.19135,
@@ -1917,7 +1917,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/315974",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 26.14528,
         "lon": 119.3239,
@@ -1958,7 +1958,7 @@
         "室内乐",
         "古典"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -1996,7 +1996,7 @@
         "音乐会",
         "新年"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -2014,7 +2014,7 @@
       "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
       "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
       "deadline": false,
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "id": "fz-fuming-202612281500",
       "title": "福建京剧院 · 闽式喜剧坊",
       "kind": "演出",
@@ -2051,7 +2051,7 @@
       "warning": "地图标注西湖片区，导航请使用戏苑名称。购票及入场方式以剧场公告为准。",
       "extra": "https://www.fjsen.com/zhuanti/2026-12/10/content_32297347.htm",
       "deadline": false,
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "id": "fz-fuming-202612281930",
       "title": "福建京剧院 · 闽式喜剧坊",
       "kind": "演出",
@@ -2143,7 +2143,7 @@
         "交响乐",
         "古典"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -2507,6 +2507,42 @@
       }
     },
     {
+      "end": "2027-01-01T01:00",
+      "district": "仓山区",
+      "price": null,
+      "closed": [],
+      "note": "草坪上有乐队驻唱、川剧变脸和民俗互动，晚上围着篝火倒数迎新。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-liangcuo-camp-202612312000",
+      "title": "梁厝 · 草坪音乐与跨年露营",
+      "kind": "户外",
+      "start": "2026-12-31T20:00",
+      "place": "梁厝街区阿雅营地",
+      "geo": {
+        "lat": 25.99713,
+        "lon": 119.41007,
+        "label": "梁厝站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N9157637260"
+      },
+      "tags": [
+        "户外",
+        "露营",
+        "跨年",
+        "音乐"
+      ],
+      "poster": {
+        "url": "https://picture01.52hrttpic.com/image/infoImage/202612/25/gae472833784841d7ab5179b0467463d2.jpg?1080x805=",
+        "source": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+        "credit": "福州名城元旦预告配图（一线台江转载）"
+      }
+    },
+    {
       "end": "2026-12-31T21:30",
       "district": "台江区",
       "price": 88,
@@ -2563,7 +2599,7 @@
         "新年",
         "跨年"
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -2733,6 +2769,81 @@
       }
     },
     {
+      "end": "2027-01-03",
+      "district": "仓山区",
+      "price": null,
+      "closed": [],
+      "note": "每日 10:00–20:30 安排六场单人体验，由烘焙师指导制作柴窑面包。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-liangcuo-bread-20270101",
+      "title": "柴窑手作 · 新年窑烤面包体验",
+      "kind": "手作",
+      "start": "2027-01-01",
+      "place": "梁厝街区二期 · City Wooloo 此地围炉窑烤面包店",
+      "geo": {
+        "lat": 25.99713,
+        "lon": 119.41007,
+        "label": "梁厝站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N9157637260"
+      },
+      "tags": [
+        "手作",
+        "美食",
+        "烘焙"
+      ],
+      "poster": {
+        "url": "https://picture01.52hrttpic.com/image/infoImage/202612/25/g08e9dfdb65b540b093f2e8621b28f98f.jpg?1080x1343=",
+        "source": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+        "credit": "福州名城元旦预告配图（一线台江转载）"
+      }
+    },
+    {
+      "end": "2027-01-03",
+      "district": "仓山区",
+      "price": null,
+      "closed": [],
+      "note": "每日 10:00–18:00，可逛非遗手作摊，尝闽味小吃和轻食。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-liangcuo-market-20270101",
+      "title": "梁厝 · 古厝新年市集",
+      "kind": "市集",
+      "start": "2027-01-01",
+      "place": "梁厝街区中心广场",
+      "geo": {
+        "lat": 25.99713,
+        "lon": 119.41007,
+        "label": "梁厝站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N9157637260"
+      },
+      "tags": [
+        "市集",
+        "美食",
+        "手作",
+        "非遗"
+      ],
+      "reviews": [
+        {
+          "date": "2025-04-15",
+          "summary": "游客喜欢街区里古建筑和田园交错的景色，认为坐地铁去逛很方便。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/145558867.html"
+        }
+      ]
+    },
+    {
       "end": "",
       "district": "闽清县",
       "price": null,
@@ -2758,6 +2869,71 @@
         "url": "https://picture01.52hrttpic.com/image/infoImage/202612/02/g22a0ae9ccef940388f572bf299b45ea6.jpeg?1080x432=",
         "source": "https://www.52hrtt.com/fj/n/w/info/F1796116035381",
         "credit": "新闽清"
+      }
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "从北口出发，经过南后街75号对面的景观小品，抵达爱心树。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-ribbon-202701010900",
+      "title": "鼓舞绸飞启福年 · 鼓舞与绸带舞",
+      "kind": "户外",
+      "start": "2027-01-01T09:00",
+      "place": "三坊七巷街区北口",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "户外",
+        "演出",
+        "民俗"
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "在古厝前看闽剧和国风舞蹈贺岁汇演。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-minopera-202701011000",
+      "title": "朱紫有戏聚福坊 · 闽剧与国风舞蹈",
+      "kind": "演出",
+      "start": "2027-01-01T10:00",
+      "place": "朱紫坊街区38号广场",
+      "geo": {
+        "lat": 26.080692,
+        "lon": 119.304724,
+        "label": "朱紫坊街区",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%B4%AB%E5%9D%8A"
+      },
+      "tags": [
+        "演出",
+        "戏曲",
+        "非遗"
+      ],
+      "poster": {
+        "url": "https://picture01.52hrttpic.com/image/infoImage/202612/25/gdd771872165f4074b8eff3b9887af5b4.jpg?1080x720=",
+        "source": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+        "credit": "福州名城元旦预告配图（一线台江转载）"
       }
     },
     {
@@ -2836,6 +3012,145 @@
       }
     },
     {
+      "end": "2027-01-01T16:30",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "两岸乐手同台，带来经典歌曲弹唱和吉他快闪。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-guitar-202701011500",
+      "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
+      "kind": "演出",
+      "start": "2027-01-01T15:00",
+      "place": "朱紫坊街区38号广场",
+      "geo": {
+        "lat": 26.080692,
+        "lon": 119.304724,
+        "label": "朱紫坊街区",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%B4%AB%E5%9D%8A"
+      },
+      "tags": [
+        "演出",
+        "音乐",
+        "吉他"
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701011500",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-01T15:00",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "2027-01-01T20:30",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "节目包括器乐、流行弹唱、原创音乐和乐队改编曲目。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-hang-openmic-202701011730",
+      "title": "杭潮艺中人 · 新年开放麦",
+      "kind": "演出",
+      "start": "2027-01-01T17:30",
+      "place": "上下杭杭潮广场欢乐大舞台",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "演出",
+        "音乐",
+        "户外"
+      ]
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "跟着巡游队伍听复古金曲、跳迪斯科。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-retro-202701011900",
+      "title": "上下杭 · 8090 复古花样年华巡游",
+      "kind": "户外",
+      "start": "2027-01-01T19:00",
+      "place": "上下杭金银里广场至龙岭顶广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "户外",
+        "音乐",
+        "巡游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-10-08",
+          "summary": "游客沿三捷河散步时，特别留意到三通桥、两岸古厝和晚风里的红灯笼。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html"
+        }
+      ]
+    },
+    {
       "end": "2027-01-01T22:30",
       "district": "闽侯县",
       "price": 128,
@@ -2859,6 +3174,45 @@
       ],
       "source": "豆瓣同城",
       "url": "https://www.douban.com/event/38200386/"
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "跟着巡游队伍听复古金曲、跳迪斯科。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-retro-202701012000",
+      "title": "上下杭 · 8090 复古花样年华巡游",
+      "kind": "户外",
+      "start": "2027-01-01T20:00",
+      "place": "上下杭金银里广场至龙岭顶广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "户外",
+        "音乐",
+        "巡游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-10-08",
+          "summary": "游客沿三捷河散步时，特别留意到三通桥、两岸古厝和晚风里的红灯笼。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html"
+        }
+      ]
     },
     {
       "end": "2027-01-02T17:00",
@@ -2893,6 +3247,265 @@
       }
     },
     {
+      "end": "2027-01-02T12:00",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "两岸乐手同台，带来经典歌曲弹唱和吉他快闪。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-guitar-202701021030",
+      "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
+      "kind": "演出",
+      "start": "2027-01-02T10:30",
+      "place": "三坊七巷光禄吟台",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "演出",
+        "音乐",
+        "吉他"
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701021100",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-02T11:00",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701021330",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-02T13:30",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701021500",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-02T15:00",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "2027-01-02T17:10",
+      "district": "鼓楼区",
+      "price": 65,
+      "closed": [],
+      "note": "华林路11号西湖宾馆内。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-db-38163373",
+      "title": "互动亲子科学剧《物理秀》中文版",
+      "kind": "演出",
+      "start": "2027-01-02T15:30",
+      "place": "福建会堂",
+      "from_price": true,
+      "geo": {
+        "lat": 26.0926583,
+        "lon": 119.2898333,
+        "label": "西湖公园一带",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96"
+      },
+      "tags": [
+        "演出",
+        "亲子",
+        "科普"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38163373/"
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "跟着巡游队伍听复古金曲、跳迪斯科。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-retro-202701021900",
+      "title": "上下杭 · 8090 复古花样年华巡游",
+      "kind": "户外",
+      "start": "2027-01-02T19:00",
+      "place": "上下杭金银里广场至龙岭顶广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "户外",
+        "音乐",
+        "巡游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-10-08",
+          "summary": "游客沿三捷河散步时，特别留意到三通桥、两岸古厝和晚风里的红灯笼。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "跟着巡游队伍听复古金曲、跳迪斯科。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-retro-202701022000",
+      "title": "上下杭 · 8090 复古花样年华巡游",
+      "kind": "户外",
+      "start": "2027-01-02T20:00",
+      "place": "上下杭金银里广场至龙岭顶广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "户外",
+        "音乐",
+        "巡游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-10-08",
+          "summary": "游客沿三捷河散步时，特别留意到三通桥、两岸古厝和晚风里的红灯笼。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html"
+        }
+      ]
+    },
+    {
       "end": "",
       "district": "",
       "price": null,
@@ -2916,6 +3529,186 @@
       ],
       "source": "新闽清 · 华人头条",
       "url": "https://www.52hrtt.com/fj/n/w/info/G1796611405116"
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701031100",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-03T11:00",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701031330",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-03T13:30",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "跟着线索在庭院里添灯、寻福、赏联、闻曲，体验漆扇和拓印。",
+      "warning": "体验套票收费，含手作材料。未购套票可随行观看，不含材料。",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-huanglou-202701031500",
+      "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
+      "kind": "手作",
+      "start": "2027-01-03T15:00",
+      "place": "三坊七巷黄巷36号小黄楼",
+      "geo": {
+        "lat": 26.08559,
+        "lon": 119.2916,
+        "label": "三坊七巷街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/36863584"
+      },
+      "tags": [
+        "手作",
+        "休闲",
+        "非遗",
+        "剧游"
+      ],
+      "reviews": [
+        {
+          "date": "2026-03-04",
+          "summary": "参观者对楼旁的“雪洞”印象很深，走进去像穿过一条雪山隧道。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "剧情从一封南洋家书展开，讲述老码头商户与街坊的故事。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-mincuo-202701031830",
+      "title": "闽厝叙商 · 实景小剧场",
+      "kind": "演出",
+      "start": "2027-01-03T18:30",
+      "place": "上下杭中平花园广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "演出",
+        "戏剧",
+        "户外"
+      ]
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": null,
+      "closed": [],
+      "note": "剧情从一封南洋家书展开，讲述老码头商户与街坊的故事。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "source": "福州名城（一线台江转载）",
+      "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
+      "checked": "2026-12-27",
+      "id": "fz-mincuo-202701031930",
+      "title": "闽厝叙商 · 实景小剧场",
+      "kind": "演出",
+      "start": "2027-01-03T19:30",
+      "place": "上下杭中平花园广场",
+      "geo": {
+        "lat": 26.05595,
+        "lon": 119.3031,
+        "label": "上下杭街区",
+        "precision": "area",
+        "source": "https://mapcarta.com/N6263766886"
+      },
+      "tags": [
+        "演出",
+        "戏剧",
+        "户外"
+      ]
     },
     {
       "end": "",
@@ -2957,6 +3750,75 @@
         "source": "https://www.showstart.com/event/317633",
         "credit": "秀动网"
       }
+    },
+    {
+      "end": "2027-01-09T20:40",
+      "district": "鼓楼区",
+      "price": 80,
+      "closed": [],
+      "note": "华林路11号西湖宾馆内。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-db-38176806",
+      "title": "《爱乐之城》电影金曲音乐会",
+      "kind": "演出",
+      "start": "2027-01-09T19:30",
+      "place": "福建会堂",
+      "from_price": true,
+      "geo": {
+        "lat": 26.0926583,
+        "lon": 119.2898333,
+        "label": "西湖公园一带",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96"
+      },
+      "tags": [
+        "演出",
+        "音乐"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38176806/",
+      "reviews": [
+        {
+          "date": "2024-10-17",
+          "summary": "观众喜欢会堂紧邻西湖公园的环境。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/133552006.html"
+        }
+      ]
+    },
+    {
+      "end": "2027-01-09T22:00",
+      "district": "仓山区",
+      "price": 288,
+      "closed": [],
+      "note": "南江滨东大道1号海峡文化艺术中心多功能厅。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "id": "fz-db-38174679",
+      "title": "加木「随机播放」巡演 · 福州站",
+      "kind": "演出",
+      "start": "2027-01-09T20:00",
+      "place": "海艺 × CH8 Livehouse",
+      "from_price": true,
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "海峡文化艺术中心",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W1547649656"
+      },
+      "tags": [
+        "演出",
+        "音乐"
+      ],
+      "checked": "2026-12-27",
+      "source": "猫眼演出（豆瓣同城）",
+      "url": "https://www.douban.com/event/38174679/"
     }
   ],
   "cancelled_films": {}
