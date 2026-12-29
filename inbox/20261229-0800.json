@@ -1,0 +1,575 @@
+{
+  "base": "b95ae9ccf65382bd",
+  "started_at": "2026-12-29T07:55:52+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202370.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-29",
+          "price": null,
+          "place": "金银湖万达广场 1 号门外广场",
+          "district": "东西湖区",
+          "geo": {
+            "lat": 30.63913,
+            "lon": 114.17514,
+            "label": "金银湖公园站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N9402056578"
+          },
+          "kind": "户外",
+          "tags": [
+            "非遗",
+            "户外",
+            "跨年"
+          ],
+          "id": "wh-jyh-light-20261230",
+          "title": "金银湖 · 非遗宫灯飞天秀与花火民俗秀",
+          "start": "2026-12-30",
+          "end": "2027-01-01",
+          "note": "两项表演都安排在每日 18:00 至 20:00。"
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202370.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-29",
+          "price": null,
+          "place": "金银湖万达广场 1 号门外广场",
+          "district": "东西湖区",
+          "geo": {
+            "lat": 30.63913,
+            "lon": 114.17514,
+            "label": "金银湖公园站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N9402056578"
+          },
+          "kind": "户外",
+          "tags": [
+            "非遗",
+            "户外",
+            "跨年"
+          ],
+          "id": "wh-jyh-fish-20261231",
+          "title": "金银湖 · 非遗飞天鳌鱼巡游展",
+          "start": "2026-12-31",
+          "end": "2027-01-02",
+          "note": "每日 18:00 至 20:00。12 月 31 日同一广场还有千人祈愿非遗千灯会。"
+        },
+        {
+          "url": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml",
+          "source": "武汉市人民政府",
+          "checked": "2026-12-29",
+          "price": null,
+          "id": "wh-lechaoli-20261231",
+          "title": "乐潮里 · 好势当燃跨年夜",
+          "kind": "市集",
+          "place": "乐潮里街区",
+          "district": "青山区",
+          "tags": [
+            "市集",
+            "跨年",
+            "演出"
+          ],
+          "start": "2026-12-31",
+          "note": "街区举办达人秀总决赛、趣味巡游和互动市集。"
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261218/202309.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-29",
+          "price": 65,
+          "id": "wh-cgf18-20270101",
+          "title": "第十八届 CGF 动漫游戏节",
+          "kind": "展览",
+          "start": "2027-01-01",
+          "end": "2027-01-02",
+          "place": "中国光谷科技会展中心",
+          "district": "洪山区",
+          "from_price": true,
+          "tags": [
+            "动漫",
+            "游戏",
+            "手作",
+            "展览"
+          ],
+          "note": "高新大道 787 号。每日 9:00 至 17:00，有次元观影会、走秀和同人手工摊位。光谷六路站 C1 口有免费接驳车。",
+          "warning": "65 元为早鸟价，预售票 79 元，现场票 89 元。儿童也需全价票。",
+          "reviews": [
+            {
+              "date": "2025-06-17",
+              "summary": "参观者觉得场馆很有科技感，附近还有其他展馆。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/131912848.html"
+            }
+          ]
+        },
+        {
+          "url": "https://huodong.com/event/detail/jwcmol",
+          "source": "活动网（大麦）",
+          "checked": "2026-12-29",
+          "price": 99,
+          "kind": "演出",
+          "tags": [
+            "音乐",
+            "亲子",
+            "演出"
+          ],
+          "from_price": true,
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN016VH17YzjZhI24P50_!!4611686018427383646-0-item_pic.jpg",
+            "source": "https://huodong.com/event/detail/jwcmol",
+            "credit": "大麦（活动网收录）"
+          },
+          "id": "wh-orchestrakids-20270102",
+          "title": "奇妙管弦乐 · 新年亲子音乐会",
+          "start": "2027-01-02T19:30",
+          "place": "湖北剧院",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.54326,
+            "lon": 114.29906,
+            "label": "湖北剧院",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1313792267"
+          },
+          "note": "和声象限室内乐团演奏《孤勇者》《大鱼》等曲目，穿插互动游戏，约 90 分钟。",
+          "warning": "儿童凭票入场，怀抱婴儿谢绝入场。"
+        },
+        {
+          "url": "https://huodong.com/event/detail/uzfkfv",
+          "source": "活动网（大麦）",
+          "checked": "2026-12-29",
+          "price": 50,
+          "kind": "演出",
+          "tags": [
+            "亲子",
+            "演出"
+          ],
+          "from_price": true,
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/i4/2251059038/O1CN01mpVoCO3qR4J24P50_!!4611686018427383646-0-item_pic.jpg",
+            "source": "https://huodong.com/event/detail/uzfkfv",
+            "credit": "大麦（活动网收录）"
+          },
+          "id": "wh-tanghu-snow-20270101",
+          "title": "音乐童话剧《冰雪奇缘之冰雪女王》",
+          "start": "2027-01-01",
+          "end": "2027-01-02",
+          "place": "汤湖戏院",
+          "district": "武汉经开区",
+          "geo": {
+            "lat": 30.4762,
+            "lon": 114.15907,
+            "label": "汤湖公园一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W253986523"
+          },
+          "note": "兴华路 1 号。剧长约 70 分钟，儿童需凭票入场。具体场次请查购票页。",
+          "reviews": [
+            {
+              "date": "2021-10-04",
+              "summary": "游客喜欢戏院旁图书馆的阅读氛围，提到附近有停车场和公交站。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/1483095.html"
+            }
+          ]
+        },
+        {
+          "url": "https://huodong.com/event/detail/yqpkmx",
+          "source": "活动网（秀动）",
+          "checked": "2026-12-29",
+          "price": 298,
+          "id": "wh-redpower-20270102",
+          "title": "Redpower 元旦说唱专场 · 武汉站",
+          "start": "2027-01-02",
+          "kind": "演出",
+          "place": "青山 · 沙丁音乐秀场",
+          "district": "青山区",
+          "from_price": true,
+          "geo": {
+            "lat": 30.64027,
+            "lon": 114.38067,
+            "label": "青山江滩公园一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/W978303820"
+          },
+          "tags": [
+            "演出",
+            "音乐",
+            "说唱"
+          ],
+          "poster": {
+            "url": "https://s2.showstart.com/img/2026/1127/19/30/1330d41cdce8c60d21332a5766128ff6_1280_1920_460669.0x0.jpg",
+            "source": "https://huodong.com/event/detail/yqpkmx",
+            "credit": "秀动（活动网收录）"
+          },
+          "reviews": [
+            {
+              "date": "2025-07-09",
+              "summary": "游客喜欢在青山江滩看日落，也推荐来这里散步和露营。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/5713249.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202365.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-29",
+          "price": 79,
+          "id": "wh-beach11-202612312000",
+          "title": "快乐指南 · 金曲狂欢派对",
+          "kind": "演出",
+          "start": "2026-12-31T20:00",
+          "end": "2026-12-31T21:30",
+          "place": "Beach No.11 Park 武汉",
+          "district": "硚口区",
+          "from_price": true,
+          "tags": [
+            "音乐",
+            "跨年",
+            "派对"
+          ],
+          "note": "倒计时预演。现场由 DJ 和 MC 带动气氛，无歌手到场。79 元为早鸟价。"
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202365.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-29",
+          "price": 79,
+          "id": "wh-beach11-202612312230",
+          "title": "快乐指南 · 金曲狂欢派对",
+          "kind": "演出",
+          "start": "2026-12-31T22:30",
+          "end": "2027-01-01T00:30",
+          "place": "Beach No.11 Park 武汉",
+          "district": "硚口区",
+          "from_price": true,
+          "tags": [
+            "音乐",
+            "跨年",
+            "派对"
+          ],
+          "note": "跨年倒计时。现场由 DJ 和 MC 带动气氛，无歌手到场。79 元为早鸟价。"
+        }
+      ],
+      "edit": {
+        "energy-7571": {
+          "checked": "2026-12-29"
+        },
+        "art-library-202612301430": {
+          "checked": "2026-12-29",
+          "reviews": [
+            {
+              "date": "2021-12-20",
+              "summary": "读者觉得馆内设施齐全、环境优雅，适合学习和查资料。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/1493700.html"
+            }
+          ]
+        },
+        "wh-library-listen-20261229": {
+          "checked": "2026-12-29",
+          "reviews": [
+            {
+              "date": "2021-11-28",
+              "summary": "读者喜欢馆内的自习环境，觉得设施齐全，带爱看书的孩子来也合适。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/1493700.html"
+            }
+          ]
+        },
+        "wh-library-listen-20261231": {
+          "checked": "2026-12-29"
+        },
+        "wh-jinyinhumarket": {
+          "checked": "2026-12-29"
+        },
+        "wh-wushang-lion-2026": {
+          "checked": "2026-12-29"
+        },
+        "wh-alan-20261231": {
+          "checked": "2026-12-29"
+        },
+        "wh-alan-20270102": {
+          "checked": "2026-12-29"
+        },
+        "wh-forever-love-20261231": {
+          "checked": "2026-12-29"
+        },
+        "wh-yangtze-countdown-2026": {
+          "checked": "2026-12-29"
+        },
+        "wh-orchestra": {
+          "checked": "2026-12-29"
+        },
+        "wh-qianfu-20261231": {
+          "checked": "2026-12-29"
+        },
+        "wh-huabohui": {
+          "checked": "2026-12-29"
+        },
+        "wh-mulan-flower-night-2026": {
+          "checked": "2026-12-29"
+        }
+      }
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "url": "https://www.douban.com/event/37697026/",
+          "source": "猫眼演出（豆瓣同城）",
+          "checked": "2026-12-29",
+          "price": 120,
+          "id": "fz-db-37697026",
+          "title": "儿童魔术秀《奇迹先生与大脑袋》",
+          "kind": "演出",
+          "start": "2027-01-02T13:30",
+          "end": "2027-01-02T15:00",
+          "place": "福立社喜剧 · 万象九宜城五楼",
+          "district": "台江区",
+          "from_price": false,
+          "geo": {
+            "lat": 26.06754,
+            "lon": 119.28583,
+            "label": "万象九宜城",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W277986893"
+          },
+          "tags": [
+            "魔术",
+            "亲子",
+            "演出"
+          ],
+          "note": "工业路万象九宜城五楼 425 号。未满 12 岁的儿童须由家长陪同，家长和孩子都要购票。"
+        },
+        {
+          "url": "https://www.douban.com/event/37912867/",
+          "source": "猫眼演出（豆瓣同城）",
+          "checked": "2026-12-29",
+          "price": 98,
+          "id": "fz-db-37912867",
+          "title": "帽子戏法 · 即兴魔术喜剧《魔幻综艺秀》",
+          "kind": "演出",
+          "start": "2027-01-02T20:00",
+          "end": "2027-01-02T21:30",
+          "place": "融侨寰映影城 · 帽子戏法沉浸式魔术剧场",
+          "district": "仓山区",
+          "from_price": true,
+          "tags": [
+            "魔术",
+            "喜剧",
+            "演出"
+          ],
+          "note": "燎原路 136 号融侨水都花园五区 B 栋二、三层。"
+        },
+        {
+          "url": "https://www.douban.com/event/37463545/",
+          "source": "猫眼演出（豆瓣同城）",
+          "checked": "2026-12-29",
+          "price": 180,
+          "id": "fz-db-37463545",
+          "title": "福立社喜剧 · 脱口秀专场《房间流浪者》",
+          "kind": "演出",
+          "start": "2027-01-08T19:30",
+          "end": "2027-01-08T21:00",
+          "place": "福立社喜剧 · 万象九宜城五楼",
+          "district": "台江区",
+          "from_price": true,
+          "geo": {
+            "lat": 26.06754,
+            "lon": 119.28583,
+            "label": "万象九宜城",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W277986893"
+          },
+          "tags": [
+            "脱口秀",
+            "演出"
+          ],
+          "note": "工业路万象九宜城五楼 425 号。"
+        },
+        {
+          "url": "https://www.douban.com/event/38182641/",
+          "source": "猫眼演出（豆瓣同城）",
+          "checked": "2026-12-29",
+          "price": 98,
+          "id": "fz-db-38182641",
+          "title": "迷你心「迷心」冬季巡演 · 福州站",
+          "kind": "演出",
+          "start": "2027-01-08T20:00",
+          "end": "2027-01-08T23:00",
+          "place": "回响之地 · 福州馆",
+          "district": "台江区",
+          "from_price": true,
+          "geo": {
+            "lat": 26.05163,
+            "lon": 119.29148,
+            "label": "苍霞街道一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/N8264198619"
+          },
+          "tags": [
+            "音乐",
+            "演出"
+          ],
+          "note": "苍霞路 13 号青年广场 02-1 铺。"
+        },
+        {
+          "url": "https://www.douban.com/event/38212472/",
+          "source": "猫眼演出（豆瓣同城）",
+          "checked": "2026-12-29",
+          "price": 100,
+          "id": "fz-db-38212472-20270111",
+          "title": "新·国风舞剧《翎衣》",
+          "kind": "演出",
+          "start": "2027-01-11T19:30",
+          "place": "海峡文化艺术中心·歌剧院",
+          "district": "仓山区",
+          "from_price": true,
+          "geo": {
+            "lat": 25.99927,
+            "lon": 119.41335,
+            "label": "海峡文化艺术中心",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W1547649656"
+          },
+          "tags": [
+            "演出",
+            "舞剧"
+          ],
+          "note": "演出约 110 分钟，无中场休息。身高不足 1 米的儿童不能入场。",
+          "reviews": [
+            {
+              "date": "2019-10-12",
+              "summary": "有观众在艺术中心听过交响乐，特别喜欢现场的音响效果。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html"
+            }
+          ]
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/2026129/81642.shtm",
+          "source": "福州本地宝",
+          "checked": "2026-12-29",
+          "price": 99,
+          "id": "fz-tomtwo-202612312230",
+          "title": "流行金曲狂欢夜 · 跨年倒计时",
+          "start": "2026-12-31T22:30",
+          "place": "通透现场 TOMTWO LIVEHOUSE",
+          "district": "台江区",
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "跨年"
+          ],
+          "note": "左海光年 PARK 店。22:30 场票档为 99 元和 129 元。",
+          "from_price": true
+        }
+      ],
+      "edit": {
+        "fz-art-lin-2026": {
+          "checked": "2026-12-29",
+          "reviews": [
+            {
+              "date": "2026-03-05",
+              "summary": "参观者喜欢按时间顺序了解福建历史，建议把博物院和相连的西湖公园安排在一起游览。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/49084.html"
+            }
+          ]
+        },
+        "fz-walk-forest": {
+          "checked": "2026-12-29"
+        },
+        "fz-badminton-20270101": {
+          "checked": "2026-12-29",
+          "reviews": [
+            {
+              "date": "2020-10-29",
+              "summary": "游客从高盖山望向奥体中心，印象最深的是圆形和扇形两座场馆。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/5072699.html"
+            }
+          ]
+        },
+        "fz-yongtai-spa-20261218": {
+          "checked": "2026-12-29"
+        },
+        "fz-fjlib-21801": {
+          "checked": "2026-12-29"
+        },
+        "fz-xiasha-spark-20261231": {
+          "checked": "2026-12-29"
+        },
+        "fz-symphony-20261231": {
+          "checked": "2026-12-29"
+        },
+        "fz-ch8-20261231": {
+          "checked": "2026-12-29"
+        },
+        "fz-moon-20261231-1930": {
+          "checked": "2026-12-29"
+        },
+        "fz-moon-20261231-2230": {
+          "checked": "2026-12-29"
+        },
+        "fz-goodtime-20261231-1930": {
+          "checked": "2026-12-29"
+        },
+        "fz-goodtime-20261231-2230": {
+          "checked": "2026-12-29"
+        },
+        "fz-0528-20261231": {
+          "checked": "2026-12-29"
+        },
+        "fz-0528-20270101": {
+          "checked": "2026-12-29"
+        },
+        "fz-liangcuo-camp-202612312000": {
+          "checked": "2026-12-29"
+        },
+        "fz-liangcuo-bread-20270101": {
+          "checked": "2026-12-29"
+        },
+        "fz-liangcuo-market-20270101": {
+          "checked": "2026-12-29"
+        },
+        "fz-ribbon-202701010900": {
+          "checked": "2026-12-29"
+        },
+        "fz-minopera-202701011000": {
+          "checked": "2026-12-29"
+        },
+        "fz-guitar-202701011500": {
+          "checked": "2026-12-29"
+        },
+        "fz-guitar-202701021030": {
+          "checked": "2026-12-29"
+        },
+        "fz-hang-openmic-202701011730": {
+          "checked": "2026-12-29"
+        },
+        "fz-mincuo-202701031830": {
+          "checked": "2026-12-29"
+        },
+        "fz-mincuo-202701031930": {
+          "checked": "2026-12-29"
+        },
+        "fz-show-315559": {
+          "checked": "2026-12-29"
+        }
+      }
+    }
+  }
+}
