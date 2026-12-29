@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -221,14 +221,23 @@
         "博物馆",
         "文学"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
         "label": "福建博物院",
         "source": "https://mapcarta.com/W311521711",
         "precision": "venue"
-      }
+      },
+      "reviews": [
+        {
+          "date": "2026-03-05",
+          "summary": "参观者喜欢按时间顺序了解福建历史，建议把博物院和相连的西湖公园安排在一起游览。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/49084.html"
+        }
+      ]
     },
     {
       "end": "2027-01-17",
@@ -454,7 +463,7 @@
       ],
       "source": "福建省图书馆",
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=21801",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 26.09664,
         "lon": 119.30802,
@@ -558,7 +567,7 @@
       ],
       "source": "福州市文化和旅游局",
       "url": "https://wlj.fuzhou.gov.cn/zwgk/lyzx/202612/t20261219_5405626.htm",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "reviews": [
         {
           "summary": "一位住客喜欢山景，也提醒大家，她当次入住时室外双层泳池另收费，温泉区当天二次入场也要补票。",
@@ -655,7 +664,7 @@
         "自然",
         "亲子"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 26.16518,
         "lon": 119.27574,
@@ -2341,7 +2350,7 @@
         "市集",
         "跨年"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "source": "福州本地宝",
       "url": "https://fz.bendibao.com/xiuxian/20261224/81714.shtm",
       "reviews": [
@@ -2434,7 +2443,7 @@
         "音乐",
         "跨年"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "from_price": true,
       "id": "fz-goodtime-20261231-1930",
       "title": "美好的时光 · 跨年演唱会",
@@ -2537,7 +2546,7 @@
         "音乐",
         "跨年"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "from_price": true,
       "id": "fz-moon-20261231-1930",
       "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
@@ -2620,7 +2629,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-liangcuo-camp-202612312000",
       "title": "梁厝 · 草坪音乐与跨年露营",
       "kind": "户外",
@@ -2655,7 +2664,7 @@
       "extra": "",
       "deadline": false,
       "id": "fz-show-315559",
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "title": "流行金曲狂欢夜 · 倒计时预演",
       "kind": "演出",
       "place": "通透现场 TOMTWO LIVEHOUSE · 左海光年 PARK 店",
@@ -2702,7 +2711,7 @@
         "新年",
         "跨年"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 26.07671,
         "lon": 119.30345,
@@ -2736,7 +2745,7 @@
         "跨年",
         "夜场"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -2755,7 +2764,7 @@
       "extra": "https://fz.bendibao.com/wangdian/dian/5901543.shtm",
       "deadline": false,
       "id": "fz-ch8-20261231",
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "title": "金曲嘉年华 · 跨年倒计时",
       "kind": "演出",
       "place": "海艺 × CH8 Livehouse · 海峡文化艺术中心多功能厅",
@@ -2864,7 +2873,7 @@
         "音乐",
         "跨年"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "from_price": true,
       "id": "fz-goodtime-20261231-2230",
       "title": "美好的时光 · 跨年演唱会",
@@ -2895,7 +2904,7 @@
         "音乐",
         "跨年"
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "from_price": true,
       "id": "fz-moon-20261231-2230",
       "title": "私奔月球计划 · 流行摇滚民谣跨年演唱会",
@@ -2903,6 +2912,30 @@
       "place": "MOLI 茉莉空间",
       "source": "福州本地宝",
       "url": "https://fz.bendibao.com/xiuxian/2026129/81641.shtm"
+    },
+    {
+      "end": "",
+      "district": "台江区",
+      "price": 99,
+      "closed": [],
+      "note": "左海光年 PARK 店。22:30 场票档为 99 元和 129 元。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/2026129/81642.shtm",
+      "source": "福州本地宝",
+      "checked": "2026-12-29",
+      "id": "fz-tomtwo-202612312230",
+      "title": "流行金曲狂欢夜 · 跨年倒计时",
+      "start": "2026-12-31T22:30",
+      "place": "通透现场 TOMTWO LIVEHOUSE",
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "跨年"
+      ],
+      "from_price": true
     },
     {
       "end": "2027-01-02",
@@ -2928,7 +2961,7 @@
       "from_price": true,
       "source": "福建省体育局",
       "url": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202611/t20261121_7253327.htm",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 26.01831,
         "lon": 119.27968,
@@ -2940,7 +2973,16 @@
         "url": "https://img.alicdn.com/imgextra/i3/2251059038/O1CN01xidxfT58JkF24P4m_%21%212251059038.jpg_600x600q90.jpg",
         "source": "https://piao.zalize.com/show/1107805796070/",
         "credit": "开票雷达 · 羽超福州站票务图"
-      }
+      },
+      "reviews": [
+        {
+          "date": "2020-10-29",
+          "summary": "游客从高盖山望向奥体中心，印象最深的是圆形和扇形两座场馆。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/5072699.html"
+        }
+      ]
     },
     {
       "end": "2027-01-03",
@@ -3022,7 +3064,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-liangcuo-bread-20270101",
       "title": "柴窑手作 · 新年窑烤面包体验",
       "kind": "手作",
@@ -3057,7 +3099,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-liangcuo-market-20270101",
       "title": "梁厝 · 古厝新年市集",
       "kind": "市集",
@@ -3155,7 +3197,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-ribbon-202701010900",
       "title": "鼓舞绸飞启福年 · 鼓舞与绸带舞",
       "kind": "户外",
@@ -3185,7 +3227,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-minopera-202701011000",
       "title": "朱紫有戏聚福坊 · 闽剧与国风舞蹈",
       "kind": "演出",
@@ -3306,7 +3348,7 @@
         "室内",
         "元旦"
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -3326,7 +3368,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-guitar-202701011500",
       "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
       "kind": "演出",
@@ -3427,7 +3469,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-hang-openmic-202701011730",
       "title": "杭潮艺中人 · 新年开放麦",
       "kind": "演出",
@@ -3623,7 +3665,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-guitar-202701021030",
       "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
       "kind": "演出",
@@ -3680,6 +3722,37 @@
           "period": "venue",
           "url": "https://you.ctrip.com/sight/fuzhou164/1481068.html"
         }
+      ]
+    },
+    {
+      "end": "2027-01-02T15:00",
+      "district": "台江区",
+      "price": 120,
+      "closed": [],
+      "note": "工业路万象九宜城五楼 425 号。未满 12 岁的儿童须由家长陪同，家长和孩子都要购票。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/37697026/",
+      "source": "猫眼演出（豆瓣同城）",
+      "checked": "2026-12-29",
+      "id": "fz-db-37697026",
+      "title": "儿童魔术秀《奇迹先生与大脑袋》",
+      "kind": "演出",
+      "start": "2027-01-02T13:30",
+      "place": "福立社喜剧 · 万象九宜城五楼",
+      "from_price": false,
+      "geo": {
+        "lat": 26.06754,
+        "lon": 119.28583,
+        "label": "万象九宜城",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W277986893"
+      },
+      "tags": [
+        "魔术",
+        "亲子",
+        "演出"
       ]
     },
     {
@@ -3861,6 +3934,30 @@
           "period": "venue",
           "url": "https://you.ctrip.com/sight/fuzhou164/1986506.html"
         }
+      ]
+    },
+    {
+      "end": "2027-01-02T21:30",
+      "district": "仓山区",
+      "price": 98,
+      "closed": [],
+      "note": "燎原路 136 号融侨水都花园五区 B 栋二、三层。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/37912867/",
+      "source": "猫眼演出（豆瓣同城）",
+      "checked": "2026-12-29",
+      "id": "fz-db-37912867",
+      "title": "帽子戏法 · 即兴魔术喜剧《魔幻综艺秀》",
+      "kind": "演出",
+      "start": "2027-01-02T20:00",
+      "place": "融侨寰映影城 · 帽子戏法沉浸式魔术剧场",
+      "from_price": true,
+      "tags": [
+        "魔术",
+        "喜剧",
+        "演出"
       ]
     },
     {
@@ -4089,7 +4186,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-mincuo-202701031830",
       "title": "闽厝叙商 · 实景小剧场",
       "kind": "演出",
@@ -4119,7 +4216,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "id": "fz-mincuo-202701031930",
       "title": "闽厝叙商 · 实景小剧场",
       "kind": "演出",
@@ -4231,6 +4328,66 @@
         "source": "https://www.showstart.com/event/317633",
         "credit": "秀动网"
       }
+    },
+    {
+      "end": "2027-01-08T21:00",
+      "district": "台江区",
+      "price": 180,
+      "closed": [],
+      "note": "工业路万象九宜城五楼 425 号。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/37463545/",
+      "source": "猫眼演出（豆瓣同城）",
+      "checked": "2026-12-29",
+      "id": "fz-db-37463545",
+      "title": "福立社喜剧 · 脱口秀专场《房间流浪者》",
+      "kind": "演出",
+      "start": "2027-01-08T19:30",
+      "place": "福立社喜剧 · 万象九宜城五楼",
+      "from_price": true,
+      "geo": {
+        "lat": 26.06754,
+        "lon": 119.28583,
+        "label": "万象九宜城",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W277986893"
+      },
+      "tags": [
+        "脱口秀",
+        "演出"
+      ]
+    },
+    {
+      "end": "2027-01-08T23:00",
+      "district": "台江区",
+      "price": 98,
+      "closed": [],
+      "note": "苍霞路 13 号青年广场 02-1 铺。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/38182641/",
+      "source": "猫眼演出（豆瓣同城）",
+      "checked": "2026-12-29",
+      "id": "fz-db-38182641",
+      "title": "迷你心「迷心」冬季巡演 · 福州站",
+      "kind": "演出",
+      "start": "2027-01-08T20:00",
+      "place": "回响之地 · 福州馆",
+      "from_price": true,
+      "geo": {
+        "lat": 26.05163,
+        "lon": 119.29148,
+        "label": "苍霞街道一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/N8264198619"
+      },
+      "tags": [
+        "音乐",
+        "演出"
+      ]
     },
     {
       "end": "2027-01-09T20:40",
@@ -4365,6 +4522,45 @@
         {
           "date": "2019-10-12",
           "summary": "有观众曾在艺术中心听交响乐，尤其喜欢现场的音响效果。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html"
+        }
+      ]
+    },
+    {
+      "end": "",
+      "district": "仓山区",
+      "price": 100,
+      "closed": [],
+      "note": "演出约 110 分钟，无中场休息。身高不足 1 米的儿童不能入场。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/38212472/",
+      "source": "猫眼演出（豆瓣同城）",
+      "checked": "2026-12-29",
+      "id": "fz-db-38212472-20270111",
+      "title": "新·国风舞剧《翎衣》",
+      "kind": "演出",
+      "start": "2027-01-11T19:30",
+      "place": "海峡文化艺术中心·歌剧院",
+      "from_price": true,
+      "geo": {
+        "lat": 25.99927,
+        "lon": 119.41335,
+        "label": "海峡文化艺术中心",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W1547649656"
+      },
+      "tags": [
+        "演出",
+        "舞剧"
+      ],
+      "reviews": [
+        {
+          "date": "2019-10-12",
+          "summary": "有观众在艺术中心听过交响乐，特别喜欢现场的音响效果。",
           "platform": "携程",
           "period": "venue",
           "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html"
