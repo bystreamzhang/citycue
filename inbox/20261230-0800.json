@@ -1,0 +1,669 @@
+{
+  "base": "8dd2ec132e1ee6ba",
+  "started_at": "2026-12-30T08:03:45+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": 120,
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.56374,
+            "lon": 114.35973,
+            "label": "湖北省博物馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/es/W363656371"
+          },
+          "id": "wh-hbm-calendar-20270101",
+          "title": "元启新岁 · 亲子日历制作",
+          "place": "湖北省博物馆北馆二楼教育前台",
+          "kind": "手作",
+          "tags": [
+            "手作",
+            "亲子",
+            "博物馆"
+          ],
+          "from_price": true,
+          "note": "参观展厅，了解元旦的由来，动手制作新年日历。每日 9:30 场每家庭 120 元，14:00 场 160 元。",
+          "warning": "现场报名，每场 10 组，每组 1 名儿童和最多 2 名成人。",
+          "reviews": [
+            {
+              "date": "2026-11-07",
+              "summary": "参观者喜欢编钟和梁庄王的金饰，提醒越王勾践剑展厅门口可能要排队。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/8977.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": 0,
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.56374,
+            "lon": 114.35973,
+            "label": "湖北省博物馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/es/W363656371"
+          },
+          "id": "wh-hbm-puzzle-20270101",
+          "title": "蓝白之韵 · 元青花文物拼图体验",
+          "place": "湖北省博物馆南馆三楼临展体验区",
+          "kind": "手作",
+          "tags": [
+            "手作",
+            "亲子",
+            "免费",
+            "博物馆"
+          ],
+          "note": "每天 10:30，先认识元青花的器型和纹饰，再合作完成文物拼图。",
+          "warning": "现场报名，每场 10 人。面向 6 至 16 岁青少年及家长、历史文化爱好者。",
+          "reviews": [
+            {
+              "date": "2026-09-18",
+              "summary": "参观者喜欢元青花四爱梅瓶，觉得展厅布局清晰，逛完全馆用了约三小时。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/8977.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": 0,
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "district": "武昌区",
+          "geo": {
+            "lat": 30.56374,
+            "lon": 114.35973,
+            "label": "湖北省博物馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/es/W363656371"
+          },
+          "id": "wh-hbm-chariot-20270101",
+          "title": "车马启新程 · 先秦车马展互动闯关",
+          "place": "湖北省博物馆南馆二楼体验工坊",
+          "kind": "休闲",
+          "tags": [
+            "亲子",
+            "免费",
+            "博物馆"
+          ],
+          "note": "每日 10:00，跟随讲解认识先秦车马配置，再分组玩连连看和闯关游戏。全年龄可参加，现场报名，每组限 15 人。"
+        },
+        {
+          "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+          "source": "湖北省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "district": "武昌区",
+          "place": "湖北省图书馆三楼东区音乐欣赏厅",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "id": "art-library-202701101430",
+          "title": "省图放映 · 《人生开门红》",
+          "kind": "电影",
+          "tags": [
+            "电影",
+            "喜剧"
+          ],
+          "start": "2027-01-10T14:30",
+          "note": "烤肠摊主意外卷入网红绯闻，和主播假扮情侣，闹出一连串笑话。"
+        },
+        {
+          "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+          "source": "湖北省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "district": "武昌区",
+          "place": "湖北省图书馆三楼东区音乐欣赏厅",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "id": "art-library-202701111430",
+          "title": "省图放映 · 《四渡》",
+          "kind": "电影",
+          "tags": [
+            "电影",
+            "历史"
+          ],
+          "start": "2027-01-11T14:30",
+          "note": "影片讲述 1935 年遵义会议后，红军四渡赤水的故事。"
+        },
+        {
+          "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+          "source": "湖北省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "district": "武昌区",
+          "place": "湖北省图书馆三楼东区音乐欣赏厅",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "id": "wh-library-listen-20270112",
+          "title": "省图音乐欣赏 · 柴可夫斯基第六交响曲《悲怆》",
+          "kind": "休闲",
+          "tags": [
+            "音乐",
+            "古典音乐"
+          ],
+          "start": "2027-01-12T09:30",
+          "note": "欣赏中央乐团 1958 年录音的黑胶复刻版。",
+          "poster": {
+            "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261225548009531610_ORIGIN.jpg",
+            "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+            "credit": "中国唱片上海公司（湖北省图书馆预告配图）"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261211/202166.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "wh-joy-f1-20261204",
+          "title": "比美高 F1 赛车模型快闪 · 华中首站",
+          "start": "2026-12-04",
+          "end": "2027-01-31",
+          "kind": "休闲",
+          "tags": [
+            "赛车",
+            "展览",
+            "模型"
+          ],
+          "place": "武汉大悦城 L1 北侧连廊",
+          "geo": {
+            "lat": 30.49056,
+            "lon": 114.49331,
+            "label": "武汉大悦城",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1563810814"
+          },
+          "note": "现场有半尺寸赛车模型、三联屏动态模拟器和上海站圈速挑战。"
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261218/202331.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "place": "木兰草原景区",
+          "district": "黄陂区",
+          "end": "2027-01-03",
+          "id": "wh-mulan-bbq-20261231",
+          "title": "木兰草原 · 赶烤市集",
+          "kind": "市集",
+          "tags": [
+            "市集",
+            "美食",
+            "户外"
+          ],
+          "start": "2026-12-31",
+          "note": "摊位供应锡林郭勒烤肉、热饮、黄陂小吃和暖锅。景区门票及餐食另查。",
+          "reviews": [
+            {
+              "date": "2026-06-01",
+              "summary": "游客带孩子体验了滑草和射箭，觉得坐小火车绕一圈能先了解园内各景点的位置。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/50956.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261218/202331.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "place": "木兰草原景区",
+          "district": "黄陂区",
+          "end": "2027-01-03",
+          "id": "wh-mulan-pig-20270101",
+          "title": "木兰草原 · 小猪别跑欢乐挑战赛",
+          "kind": "休闲",
+          "tags": [
+            "亲子",
+            "户外",
+            "比赛"
+          ],
+          "start": "2027-01-01",
+          "note": "每日 11:00 和 14:00，入园后现场报名，活动不另收费。",
+          "warning": "景区门票另计。极端天气下比赛可能取消。"
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20261221/202350.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "wh-polar-market-20261225",
+          "title": "极地海洋度假区 · 暖冬市集",
+          "start": "2026-12-25",
+          "end": "2027-01-03",
+          "place": "武汉极地海洋度假区",
+          "district": "东西湖区",
+          "geo": {
+            "lat": 30.66582,
+            "lon": 114.2731,
+            "label": "海昌极地海洋世界一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/W457956873"
+          },
+          "kind": "市集",
+          "tags": [
+            "市集",
+            "美食",
+            "亲子"
+          ],
+          "note": "市集有非遗糖画、现磨咖啡、披萨和热奶茶。入园和餐饮费用请分别确认。",
+          "reviews": [
+            {
+              "date": "2026-07-09",
+              "summary": "带孩子游玩的家长觉得游乐设施排队不久，也喜欢小动物馆里的散养动物。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/136262.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20251127/192344_4.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "wh-kic-snow-20261231",
+          "title": "光谷 KIC PARK · 飘雪秀跨年加场",
+          "start": "2026-12-31",
+          "place": "光谷 KIC PARK 创新天地 L1 活力广场",
+          "geo": {
+            "lat": 30.48643,
+            "lon": 114.50638,
+            "label": "KIC PARK 创新天地",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1485369278"
+          },
+          "kind": "休闲",
+          "tags": [
+            "跨年",
+            "户外",
+            "摄影"
+          ],
+          "note": "12 月 31 日为周四特别加场，预告未列明具体时刻。"
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20251127/192344_5.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "wh-qunguang-snow-20261231",
+          "title": "群光广场 · 12 月 31 日飘雪活动",
+          "start": "2026-12-31",
+          "place": "群光户外广场",
+          "geo": {
+            "lat": 30.52756,
+            "lon": 114.34976,
+            "label": "群光广场",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W113819670"
+          },
+          "kind": "休闲",
+          "tags": [
+            "跨年",
+            "摄影",
+            "户外"
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/xiuxian/20251127/192344_8.shtm",
+          "source": "武汉本地宝",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "wh-aeon-snow-20261231",
+          "title": "武汉经开永旺 · 跨年飘雪秀",
+          "start": "2026-12-31",
+          "place": "永旺梦乐城武汉经开 A 馆 7 号门外",
+          "district": "武汉经开区",
+          "geo": {
+            "lat": 30.50634,
+            "lon": 114.20031,
+            "label": "永旺梦乐城武汉经开",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W851875221"
+          },
+          "kind": "休闲",
+          "tags": [
+            "跨年",
+            "户外",
+            "亲子"
+          ],
+          "note": "12 月 31 日安排在 17:00、19:00、20:00 和 22:00。"
+        }
+      ],
+      "edit": {
+        "wh-firefly-sp-2027": {
+          "checked": "2026-12-30",
+          "reviews": [
+            {
+              "date": "2025-09-16",
+              "summary": "参观者说各展馆面积都很大，公交和地铁能直达，场馆也有停车场。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/1508235.html"
+            }
+          ]
+        },
+        "wh-hubei-new-year-20270101": {
+          "checked": "2026-12-30",
+          "poster": {
+            "url": "https://img.alicdn.com/bao/uploaded/https%3A/img.alicdn.com/imgextra/i1/2251059038/O1CN01Sxx4bfhAJmL0gnh0_%21%212251059038.png",
+            "source": "https://huodong.com/event/detail/kvnzqj",
+            "credit": "大麦（活动网收录）"
+          }
+        },
+        "walk-simeitang-railway": {
+          "checked": "2026-12-30",
+          "reviews": [
+            {
+              "date": "2020-07-14",
+              "summary": "游客沿铁路线走到长江二桥下，再折回公园，印象最深的是树下聊天的街坊和湖边的荷叶。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/2026395.html"
+            }
+          ]
+        },
+        "wh-eastlake-newyear-run": {
+          "checked": "2026-12-30"
+        },
+        "wh-mixc-valley-snow-2026": {
+          "checked": "2026-12-30"
+        },
+        "energy-7571": {
+          "checked": "2026-12-30"
+        },
+        "art-library-202612301430": {
+          "checked": "2026-12-30"
+        },
+        "wh-library-listen-20261231": {
+          "checked": "2026-12-30"
+        },
+        "wh-jyh-light-20261230": {
+          "checked": "2026-12-30"
+        },
+        "wh-jinyinhumarket": {
+          "checked": "2026-12-30"
+        },
+        "wh-jyh-fish-20261231": {
+          "checked": "2026-12-30"
+        },
+        "wh-ganlu-market-2027": {
+          "checked": "2026-12-30"
+        },
+        "wh-huabohui": {
+          "checked": "2026-12-30"
+        },
+        "wh-polar-countdown-20261231": {
+          "checked": "2026-12-30"
+        },
+        "wh-mulan-countdown": {
+          "checked": "2026-12-30"
+        }
+      }
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32292035.htm",
+          "source": "东南网 · 福建文旅生活指南",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-kaliubang-mandarin-20261231",
+          "start": "2026-12-31T22:30",
+          "title": "肆笑喜剧 · 本土互动专场《咔遛帮》普通话版",
+          "kind": "演出",
+          "district": "鼓楼区",
+          "place": "东街口大洋百货五楼肆笑空间",
+          "tags": [
+            "演出",
+            "喜剧",
+            "跨年"
+          ],
+          "geo": {
+            "lat": 26.08906,
+            "lon": 119.29451,
+            "label": "东街口站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N9157637257"
+          },
+          "note": "22:30 为普通话场，19:30 另有福州话场。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22163",
+          "source": "福建省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-fjlib-22163",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "展览",
+          "place": "福建省图书馆少儿书展区",
+          "start": "2027-01-01T08:30",
+          "end": "2027-01-31T17:30",
+          "title": "岁首启阅 · 冬日里的小秘密",
+          "tags": [
+            "阅读",
+            "亲子",
+            "科普",
+            "展览"
+          ],
+          "note": "少儿科普书展，从书中认识冰雪、动物冬眠与冬季节气。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22162",
+          "source": "福建省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-fjlib-22162",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "展览",
+          "place": "福建省图书馆一楼书展区",
+          "start": "2027-01-01T08:30",
+          "end": "2027-01-31T20:30",
+          "title": "开卷迎新岁 · 阅见新自我",
+          "tags": [
+            "阅读",
+            "展览",
+            "成长"
+          ],
+          "note": "新年自我成长主题书展，书目涵盖时间管理、情绪调适与个人成长。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22161",
+          "source": "福建省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-fjlib-22161",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "展览",
+          "place": "福建省图书馆一楼书展区",
+          "start": "2027-01-01T08:30",
+          "end": "2027-01-31T20:30",
+          "title": "盘中有乾坤 · 书里寻百味",
+          "tags": [
+            "阅读",
+            "美食",
+            "展览"
+          ],
+          "note": "从烹饪典籍、饮食史料和随笔中了解地方风味、节令饮食与餐桌礼仪。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22201",
+          "source": "福建省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-fjlib-22201",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "阅读",
+          "place": "福建省图书馆一楼多功能厅",
+          "title": "东南周末讲坛 · 从「稳住」到「换轨」",
+          "tags": [
+            "阅读",
+            "讲座",
+            "经济"
+          ],
+          "start": "2027-01-09T09:30",
+          "end": "2027-01-09T11:45",
+          "note": "第 931 期，从就业、收入、住房和民生支出等角度解读 2026 年中央经济工作会议。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22221",
+          "source": "福建省图书馆",
+          "checked": "2026-12-30",
+          "price": null,
+          "id": "fz-fjlib-22221",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "阅读",
+          "place": "福建省图书馆一楼多功能厅",
+          "title": "福建文旅讲坛 · 吃在福州",
+          "tags": [
+            "阅读",
+            "讲座",
+            "美食"
+          ],
+          "start": "2027-01-09T15:00",
+          "end": "2027-01-09T16:30",
+          "note": "第 38 期，讲福州地方菜、风味小吃与饮食礼俗的来历和变化。"
+        }
+      ],
+      "edit": {
+        "fz-water-town-20261231": {
+          "checked": "2026-12-30",
+          "reviews": [
+            {
+              "date": "2025-09-03",
+              "summary": "游客喜欢夜景和烟花，尤其欣赏水上实景演出里水火特效和打铁花的配合。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/minhou2666/5623362.html"
+            },
+            {
+              "date": "2026-05-06",
+              "summary": "一家四口游玩后觉得套票价格偏高，园内特色餐饮的选择也较少。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/minhou2666/5623362.html"
+            }
+          ]
+        },
+        "fz-art-silk-2026": {
+          "checked": "2026-12-30",
+          "reviews": [
+            {
+              "date": "2026-03-05",
+              "summary": "参观者对宋元时期的纺织品和外销瓷印象很深，建议把博物院和西湖公园安排在同一次行程。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/49084.html"
+            }
+          ]
+        },
+        "fz-fuqing-photo-20261217": {
+          "checked": "2026-12-30"
+        },
+        "fz-changle-newyear-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-kaliubang-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-xiasha-spark-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-badminton-20270101": {
+          "checked": "2026-12-30"
+        },
+        "fz-0528-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-0528-20270101": {
+          "checked": "2026-12-30"
+        },
+        "fz-ch8-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-beyond-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-db-38056021": {
+          "checked": "2026-12-30"
+        },
+        "fz-symphony-20261231": {
+          "checked": "2026-12-30"
+        },
+        "fz-db-37924009": {
+          "checked": "2026-12-30"
+        },
+        "fz-fuqing-comic-20270102": {
+          "checked": "2026-12-30"
+        }
+      }
+    }
+  }
+}
