@@ -1,0 +1,143 @@
+{
+  "id": "20261230-0800",
+  "scope": "agent",
+  "started_at": "2026-12-30T08:03:45.000+08:00",
+  "finished_at": "2026-12-30T08:10:46.536+08:00",
+  "duration_s": 421.536,
+  "status": "failed",
+  "failure": "validation",
+  "cities": {
+    "fuzhou": {
+      "name": "福州",
+      "added": 0,
+      "changed": 0,
+      "removed": 0,
+      "rechecked": 0,
+      "events": 126,
+      "active": 90,
+      "upcoming_14d": 90,
+      "hosts": 15,
+      "kinds": 10,
+      "fresh_7d": 77,
+      "geo": 80,
+      "poster": 19,
+      "reviews": 33,
+      "priced": 44
+    },
+    "wuhan": {
+      "name": "武汉",
+      "added": 0,
+      "changed": 0,
+      "removed": 0,
+      "rechecked": 0,
+      "events": 132,
+      "active": 94,
+      "upcoming_14d": 91,
+      "hosts": 20,
+      "kinds": 9,
+      "fresh_7d": 70,
+      "geo": 81,
+      "poster": 33,
+      "reviews": 32,
+      "priced": 60
+    }
+  },
+  "totals": {
+    "events": 258,
+    "active": 184,
+    "upcoming_14d": 181,
+    "hosts": 32,
+    "kinds": 12,
+    "fresh_7d": 147,
+    "geo": 161,
+    "poster": 52,
+    "reviews": 65,
+    "priced": 104,
+    "added": 0,
+    "changed": 0,
+    "removed": 0,
+    "rechecked": 0
+  },
+  "model": null,
+  "input_tokens": null,
+  "cached_tokens": null,
+  "output_tokens": null,
+  "total_tokens": null,
+  "rate_per_million": null,
+  "estimated_usd": null,
+  "mix": {
+    "fuzhou": {
+      "before": {
+        "programs": 65,
+        "free": 6,
+        "priced": 35,
+        "weekend": 35,
+        "topics": {
+          "休闲": 1,
+          "展览": 12,
+          "市集": 3,
+          "户外": 6,
+          "手作": 2,
+          "演出": 38,
+          "运动": 3
+        }
+      },
+      "after": {
+        "programs": 65,
+        "free": 6,
+        "priced": 35,
+        "weekend": 35,
+        "topics": {
+          "休闲": 1,
+          "展览": 12,
+          "市集": 3,
+          "户外": 6,
+          "手作": 2,
+          "演出": 38,
+          "运动": 3
+        }
+      }
+    },
+    "wuhan": {
+      "before": {
+        "programs": 78,
+        "free": 9,
+        "priced": 50,
+        "weekend": 37,
+        "topics": {
+          "休闲": 6,
+          "展览": 11,
+          "市集": 6,
+          "户外": 12,
+          "演出": 31,
+          "电影": 7,
+          "运动": 4,
+          "阅读讲座": 1
+        }
+      },
+      "after": {
+        "programs": 78,
+        "free": 9,
+        "priced": 50,
+        "weekend": 37,
+        "topics": {
+          "休闲": 6,
+          "展览": 11,
+          "市集": 6,
+          "户外": 12,
+          "演出": 31,
+          "电影": 7,
+          "运动": 4,
+          "阅读讲座": 1
+        }
+      }
+    }
+  },
+  "context": {
+    "brief_bytes": 18268,
+    "full_bytes": 229765,
+    "brief_tokens": 6567,
+    "full_tokens": 75219,
+    "encoding": "o200k_base"
+  }
+}
