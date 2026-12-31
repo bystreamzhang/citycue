@@ -1,7 +1,7 @@
 {
   "id": "wuhan",
   "name": "武汉",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "hosts": [
     "3g.wuhan.gov.cn",
     "cgw.wuhan.gov.cn",
@@ -407,7 +407,7 @@
         "亲子"
       ],
       "source": "武汉本地宝",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "url": "https://wh.bendibao.com/xiuxian/20251127/192344_3.shtm",
       "geo": {
         "lat": 30.58727,
@@ -2818,7 +2818,7 @@
       "deadline": false,
       "url": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml",
       "source": "武汉市人民政府",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "id": "wh-lechaoli-20261231",
       "title": "乐潮里 · 好势当燃跨年夜",
       "kind": "市集",
@@ -3521,7 +3521,7 @@
       "warning": "公开消息称跨年场已售罄，最新票况请查官方票务平台。",
       "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
       "deadline": false,
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "id": "wh-alan-20261231",
       "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
       "kind": "演出",
@@ -3794,7 +3794,7 @@
       "deadline": false,
       "url": "https://wh.bendibao.com/xiuxian/20261218/202309.shtm",
       "source": "武汉本地宝",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "id": "wh-cgf18-20270101",
       "title": "第十八届 CGF 动漫游戏节",
       "kind": "展览",
@@ -3815,6 +3815,98 @@
           "period": "venue",
           "url": "https://you.ctrip.com/sight/wuhan145/131912848.html"
         }
+      ]
+    },
+    {
+      "end": "2027-01-03",
+      "district": "武昌区",
+      "price": 120,
+      "closed": [],
+      "note": "了解元旦的由来，动手制作新年日历。每日 9:30 场每家庭 120 元，14:00 场 160 元。",
+      "warning": "现场报名，每场 10 组，每组 1 名儿童和最多 2 名成人。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+      "source": "武汉本地宝",
+      "checked": "2026-12-31",
+      "start": "2027-01-01",
+      "geo": {
+        "lat": 30.56374,
+        "lon": 114.35973,
+        "label": "湖北省博物馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/es/W363656371"
+      },
+      "id": "wh-hbm-calendar-20270101",
+      "title": "元启新岁 · 亲子日历制作",
+      "place": "湖北省博物馆北馆二楼教育前台",
+      "kind": "手作",
+      "tags": [
+        "手作",
+        "亲子",
+        "博物馆"
+      ],
+      "from_price": true
+    },
+    {
+      "end": "2027-01-03",
+      "district": "武昌区",
+      "price": 0,
+      "closed": [],
+      "note": "每日 10:00，认识先秦车马配置，再分组玩连连看和闯关游戏。全年龄可参加，现场报名，每组限 15 人。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+      "source": "武汉本地宝",
+      "checked": "2026-12-31",
+      "start": "2027-01-01",
+      "geo": {
+        "lat": 30.56374,
+        "lon": 114.35973,
+        "label": "湖北省博物馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/es/W363656371"
+      },
+      "id": "wh-hbm-chariot-20270101",
+      "title": "车马启新程 · 先秦车马展互动闯关",
+      "place": "湖北省博物馆南馆二楼体验工坊",
+      "kind": "休闲",
+      "tags": [
+        "亲子",
+        "免费",
+        "博物馆"
+      ]
+    },
+    {
+      "end": "2027-01-03",
+      "district": "武昌区",
+      "price": 0,
+      "closed": [],
+      "note": "每天 10:30，先认识元青花的器型和纹饰，再合作完成文物拼图。",
+      "warning": "现场报名，每场 10 人。面向 6 至 16 岁青少年及家长、历史文化爱好者。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://wh.bendibao.com/jieri/20261229/202416.shtm",
+      "source": "武汉本地宝",
+      "checked": "2026-12-31",
+      "start": "2027-01-01",
+      "geo": {
+        "lat": 30.56374,
+        "lon": 114.35973,
+        "label": "湖北省博物馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/es/W363656371"
+      },
+      "id": "wh-hbm-puzzle-20270101",
+      "title": "蓝白之韵 · 元青花文物拼图体验",
+      "place": "湖北省博物馆南馆三楼临展体验区",
+      "kind": "手作",
+      "tags": [
+        "手作",
+        "亲子",
+        "免费",
+        "博物馆"
       ]
     },
     {
@@ -3899,7 +3991,7 @@
         "source": "https://mapcarta.com/N9366842949",
         "precision": "area"
       },
-      "checked": "2026-12-22"
+      "checked": "2026-12-31"
     },
     {
       "end": "2027-01-03T17:00",
@@ -3928,7 +4020,7 @@
         "周边"
       ],
       "source": "武汉本地宝",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "url": "https://wh.bendibao.com/xiuxian/20261218/202334.shtm",
       "geo": {
         "lat": 30.51315,
@@ -3941,7 +4033,16 @@
         "url": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/FOeuFNbujvcihas.jpg",
         "source": "https://news.17173.com/content/12122026/200449495.shtml",
         "credit": "《泡泡堂》参展宣传图 · 17173 转载"
-      }
+      },
+      "reviews": [
+        {
+          "date": "2025-09-16",
+          "summary": "参观者说各展馆面积都很大，公交和地铁能直达，场馆也有停车场。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/wuhan145/1508235.html"
+        }
+      ]
     },
     {
       "end": "",
@@ -3997,7 +4098,7 @@
         "室内",
         "夜场"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 30.56297,
         "lon": 114.25686,
@@ -4122,7 +4223,7 @@
       ],
       "source": "秀动网",
       "url": "https://www.showstart.com/event/317595",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 30.5041,
         "lon": 114.402,
@@ -4157,7 +4258,7 @@
       "deadline": false,
       "url": "https://huodong.com/event/detail/yqpkmx",
       "source": "活动网（秀动）",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "id": "wh-redpower-20270102",
       "title": "Redpower 元旦说唱专场 · 武汉站",
       "start": "2027-01-02",
@@ -4265,7 +4366,7 @@
       "warning": "实名购票、实名入场。票档为 380 至 1180 元，余票以官方平台为准。",
       "extra": "https://www.sina.cn/news/detail/5378588183363824.html",
       "deadline": false,
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "id": "wh-alan-20270102",
       "title": "谭咏麟「刻骨铭心」巡回演唱会 · 终极篇武汉站",
       "kind": "演出",
@@ -4829,6 +4930,142 @@
         "url": "https://img.alicdn.com/bao/uploaded/i2/2251059038/O1CN01c5DXU2FXDWD1VHUS_!!4611686018427383646-0-item_pic.jpg",
         "source": "https://huodong.com/event/detail/agylun",
         "credit": "大麦演出海报（活动网收录）"
+      }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "烤肠摊主意外卷入网红绯闻，和主播假扮情侣，闹出一连串笑话。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+      "source": "湖北省图书馆",
+      "checked": "2026-12-31",
+      "place": "湖北省图书馆三楼东区音乐欣赏厅",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "id": "wh-hblib-20270110",
+      "title": "省图放映 · 《人生开门红》",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "喜剧"
+      ],
+      "start": "2027-01-10T14:30",
+      "poster": {
+        "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261221578359264654_ORIGIN.jpg",
+        "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+        "credit": "湖北省图书馆影视预告配图"
+      }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "影片讲述 1935 年遵义会议后，红军四渡赤水的故事。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+      "source": "湖北省图书馆",
+      "checked": "2026-12-31",
+      "place": "湖北省图书馆三楼东区音乐欣赏厅",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "id": "wh-hblib-20270111",
+      "title": "省图放映 · 《四渡》",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "历史"
+      ],
+      "start": "2027-01-11T14:30",
+      "poster": {
+        "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261221579716661079_ORIGIN.jpg",
+        "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+        "credit": "湖北省图书馆影视预告配图"
+      }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "欣赏中央乐团 1958 年录音的黑胶复刻版。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+      "source": "湖北省图书馆",
+      "checked": "2026-12-31",
+      "place": "湖北省图书馆三楼东区音乐欣赏厅",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "id": "wh-library-listen-20270112",
+      "title": "省图音乐欣赏 · 柴可夫斯基第六交响曲《悲怆》",
+      "kind": "休闲",
+      "tags": [
+        "音乐",
+        "古典音乐"
+      ],
+      "start": "2027-01-12T09:30",
+      "poster": {
+        "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261225548009531610_ORIGIN.jpg",
+        "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+        "credit": "湖北省图书馆影视预告配图"
+      }
+    },
+    {
+      "end": "",
+      "district": "武昌区",
+      "price": null,
+      "closed": [],
+      "note": "影片根据真实事迹改编，讲述一名志愿军战士跳入冰水营救落水少年的故事。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+      "source": "湖北省图书馆",
+      "checked": "2026-12-31",
+      "place": "湖北省图书馆三楼东区音乐欣赏厅",
+      "geo": {
+        "lat": 30.55866,
+        "lon": 114.32418,
+        "label": "湖北省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W341360115"
+      },
+      "id": "wh-hblib-20270113",
+      "title": "省图放映 · 《勇者无疆》",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "历史"
+      ],
+      "start": "2027-01-13T14:30",
+      "poster": {
+        "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261221581932388014_ORIGIN.jpg",
+        "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_3.shtml",
+        "credit": "湖北省图书馆影视预告配图"
       }
     },
     {

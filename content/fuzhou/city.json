@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -182,7 +182,7 @@
         "博物馆",
         "丝绸之路"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 26.09704,
         "lon": 119.28203,
@@ -194,7 +194,16 @@
         "url": "https://www.fjsen.com/images/2026-12/10/32294147_3a6bb3d2-4ee0-4ecf-bcea-6891f25176a5_zsize3435324.png",
         "source": "https://www.fjsen.com/zhuanti/2026-12/10/content_32294147.htm",
         "credit": "东南网 · 福建文旅生活指南"
-      }
+      },
+      "reviews": [
+        {
+          "date": "2026-03-05",
+          "summary": "参观者对南宋服饰和外销瓷印象很深，建议把博物院和西湖公园安排在同一次行程。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/49084.html"
+        }
+      ]
     },
     {
       "end": "2027-03-12",
@@ -530,7 +539,7 @@
       ],
       "source": "来福清 享清福 · 华人头条",
       "url": "https://www.52hrtt.com/ph/n/w/info/G1797383431480",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 25.72842,
         "lon": 119.34883,
@@ -707,7 +716,7 @@
         "建筑",
         "约会"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -2314,7 +2323,7 @@
         "元旦"
       ],
       "start": "2026-12-31",
-      "checked": "2026-12-22",
+      "checked": "2026-12-31",
       "source": "闽越水镇官方微博",
       "url": "https://weibo.com/2/detail/5376447649677633",
       "geo": {
@@ -2328,7 +2337,16 @@
         "url": "https://wx1.sinaimg.cn/cmw960/0072Wj9Wly1ik1otxkhobj30yi1a0176.jpg",
         "source": "https://weibo.com/2/detail/5376447649677633",
         "credit": "闽越水镇 · 官方微博"
-      }
+      },
+      "reviews": [
+        {
+          "date": "2025-09-03",
+          "summary": "游客喜欢夜景和烟花，尤其欣赏水上实景演出里水火特效和打铁花的配合。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/minhou2666/5623362.html"
+        }
+      ]
     },
     {
       "end": "2027-01-02",
@@ -2350,7 +2368,7 @@
         "市集",
         "跨年"
       ],
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "source": "福州本地宝",
       "url": "https://fz.bendibao.com/xiuxian/20261224/81714.shtm",
       "reviews": [
@@ -2485,7 +2503,7 @@
       ],
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/37658622/",
-      "checked": "2026-12-28",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 26.08947,
         "lon": 119.295,
@@ -2745,7 +2763,7 @@
         "跨年",
         "夜场"
       ],
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -2891,6 +2909,36 @@
     },
     {
       "end": "",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "22:30 为普通话场，19:30 另有福州话场。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.fjsen.com/zhuanti/2026-12/10/content_32292035.htm",
+      "source": "东南网 · 福建文旅生活指南",
+      "checked": "2026-12-31",
+      "id": "fz-kaliubang-mandarin-20261231",
+      "start": "2026-12-31T22:30",
+      "title": "肆笑喜剧 · 本土互动专场《咔遛帮》普通话版",
+      "kind": "演出",
+      "place": "东街口大洋百货五楼肆笑空间",
+      "tags": [
+        "演出",
+        "喜剧",
+        "跨年"
+      ],
+      "geo": {
+        "lat": 26.08906,
+        "lon": 119.29451,
+        "label": "东街口站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N9157637257"
+      }
+    },
+    {
+      "end": "",
       "district": "闽侯县",
       "price": 117.6,
       "closed": [],
@@ -2982,6 +3030,97 @@
           "period": "venue",
           "url": "https://you.ctrip.com/sight/fuzhou164/5072699.html"
         }
+      ]
+    },
+    {
+      "end": "2027-01-31",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "从烹饪典籍、饮食史料和随笔中了解地方风味、节令饮食与餐桌礼仪。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22161",
+      "source": "福建省图书馆",
+      "checked": "2026-12-31",
+      "id": "fz-fjlib-22161",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "展览",
+      "place": "福建省图书馆一楼书展区",
+      "start": "2027-01-01",
+      "title": "盘中有乾坤 · 书里寻百味",
+      "tags": [
+        "阅读",
+        "美食",
+        "展览"
+      ]
+    },
+    {
+      "end": "2027-01-31",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "新年自我成长主题书展，书目涵盖时间管理、情绪调适与个人成长。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22162",
+      "source": "福建省图书馆",
+      "checked": "2026-12-31",
+      "id": "fz-fjlib-22162",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "展览",
+      "place": "福建省图书馆一楼书展区",
+      "start": "2027-01-01",
+      "title": "开卷迎新岁 · 阅见新自我",
+      "tags": [
+        "阅读",
+        "展览",
+        "成长"
+      ]
+    },
+    {
+      "end": "2027-01-31",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "少儿科普书展，从书中认识冰雪、动物冬眠与冬季节气。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22163",
+      "source": "福建省图书馆",
+      "checked": "2026-12-31",
+      "id": "fz-fjlib-22163",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "展览",
+      "place": "福建省图书馆少儿书展区",
+      "start": "2027-01-01",
+      "title": "岁首启阅 · 冬日里的小秘密",
+      "tags": [
+        "阅读",
+        "亲子",
+        "科普",
+        "展览"
       ]
     },
     {
@@ -3348,7 +3487,7 @@
         "室内",
         "元旦"
       ],
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -4388,6 +4527,66 @@
         "音乐",
         "演出"
       ]
+    },
+    {
+      "end": "2027-01-09T11:45",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "第 931 期，从就业、收入、住房和民生支出等角度解读 2026 年中央经济工作会议。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22201",
+      "source": "福建省图书馆",
+      "checked": "2026-12-31",
+      "id": "fz-fjlib-22201",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "阅读",
+      "place": "福建省图书馆一楼多功能厅",
+      "title": "东南周末讲坛 · 从「稳住」到「换轨」",
+      "tags": [
+        "阅读",
+        "讲座",
+        "经济"
+      ],
+      "start": "2027-01-09T09:30"
+    },
+    {
+      "end": "2027-01-09T16:30",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "第 38 期，讲福州地方菜、风味小吃与饮食礼俗的来历和变化。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22221",
+      "source": "福建省图书馆",
+      "checked": "2026-12-31",
+      "id": "fz-fjlib-22221",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "阅读",
+      "place": "福建省图书馆一楼多功能厅",
+      "title": "福建文旅讲坛 · 吃在福州",
+      "tags": [
+        "阅读",
+        "讲座",
+        "美食"
+      ],
+      "start": "2027-01-09T15:00"
     },
     {
       "end": "2027-01-09T20:40",
