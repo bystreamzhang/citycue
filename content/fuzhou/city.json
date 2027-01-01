@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -423,7 +423,7 @@
       ],
       "source": "福建政协 · 华人头条",
       "url": "https://www.52hrtt.com/global/n/w/info/G1796865018066",
-      "checked": "2026-12-22",
+      "checked": "2027-01-01",
       "reviews": [
         {
           "summary": "有观众说，在文庙里看画中的先贤与古厝，再翻阅地方史料，福州的历史变得更具体了。",
@@ -759,7 +759,7 @@
         "城市漫步",
         "美食"
       ],
-      "checked": "2026-12-22",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.08559,
         "lon": 119.2916,
@@ -802,7 +802,7 @@
         "园林",
         "亲子"
       ],
-      "checked": "2026-12-22",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.1022,
         "lon": 119.2842,
@@ -3009,7 +3009,7 @@
       "from_price": true,
       "source": "福建省体育局",
       "url": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202611/t20261121_7253327.htm",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.01831,
         "lon": 119.27968,
@@ -3133,7 +3133,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3172,7 +3172,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3203,7 +3203,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-liangcuo-bread-20270101",
       "title": "柴窑手作 · 新年窑烤面包体验",
       "kind": "手作",
@@ -3238,7 +3238,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-liangcuo-market-20270101",
       "title": "梁厝 · 古厝新年市集",
       "kind": "市集",
@@ -3296,6 +3296,44 @@
       }
     },
     {
+      "end": "2027-01-03",
+      "district": "仓山区",
+      "price": 0,
+      "closed": [],
+      "note": "从一期大门进入。假期有植物快闪市集、种子展、兰花展和水榭闽剧，具体场次看园内安排。",
+      "warning": "须提前在「福州三江口植物园票务系统」微信小程序预约。手作另收 19 至 99 元，以现场公示为准。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261230/81757.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-01",
+      "id": "fz-sanjiangkou-garden-20270101",
+      "title": "三江口植物园 · 二期开园与元旦免票游园",
+      "place": "福州三江口植物园（一期大门）",
+      "kind": "休闲",
+      "tags": [
+        "免费",
+        "亲子",
+        "科普",
+        "市集",
+        "手作",
+        "户外"
+      ],
+      "start": "2027-01-01",
+      "geo": {
+        "lat": 25.97117,
+        "lon": 119.40334,
+        "label": "三江口植物园游客中心",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W1547948804"
+      },
+      "poster": {
+        "url": "https://picture01.52hrttpic.com/image/infoImage/202612/22/g283d8fca2acb404ba38f7e8e384b5bd3.jpeg?759x506=",
+        "source": "https://www.52hrtt.com/fz/n/w/info/G1797383724905",
+        "credit": "福州晚报 · 盆景园（福州城事转载）"
+      }
+    },
+    {
       "end": "",
       "district": "台江区",
       "price": null,
@@ -3305,7 +3343,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3336,7 +3374,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-ribbon-202701010900",
       "title": "鼓舞绸飞启福年 · 鼓舞与绸带舞",
       "kind": "户外",
@@ -3366,7 +3404,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-minopera-202701011000",
       "title": "朱紫有戏聚福坊 · 闽剧与国风舞蹈",
       "kind": "演出",
@@ -3400,7 +3438,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3431,7 +3469,7 @@
       "extra": "https://www.douban.com/event/37923909/",
       "deadline": false,
       "id": "fz-piano-20270101",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "title": "菊次郎的夏天 · 久石让轻音乐之旅钢琴音乐会",
       "kind": "演出",
       "place": "福建会堂 · 华林路 11 号",
@@ -3487,7 +3525,7 @@
         "室内",
         "元旦"
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 25.99927,
         "lon": 119.41335,
@@ -3507,7 +3545,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-guitar-202701011500",
       "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
       "kind": "演出",
@@ -3536,7 +3574,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3568,7 +3606,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701011500",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -3598,6 +3636,46 @@
       ]
     },
     {
+      "end": "",
+      "district": "永泰县",
+      "price": null,
+      "closed": [],
+      "note": "10:00 起可游园，16:00 放映露天电影，18:00 为晚间活动签到时间。",
+      "warning": "景区成人票 38 元，优待票 20 元，套票 138 元。预告未列片名，也未说明观影是否另收费。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81766.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-01",
+      "id": "fz-chibi-cinema-20270101",
+      "title": "乐峰赤壁 · 元旦山野露天电影",
+      "place": "乐峰赤壁景区（葛岭镇赤壁村溪里 35-15）",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "露天电影",
+        "户外",
+        "亲子"
+      ],
+      "start": "2027-01-01T16:00",
+      "geo": {
+        "lat": 25.81074,
+        "lon": 119.06523,
+        "label": "永泰赤壁风景区一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/N2871854249"
+      },
+      "reviews": [
+        {
+          "date": "2025-10-25",
+          "summary": "游客觉得景区面积大，可逛的地方多。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/yongtai2665/139042185.html"
+        }
+      ]
+    },
+    {
       "end": "2027-01-01T20:30",
       "district": "台江区",
       "price": null,
@@ -3608,7 +3686,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-hang-openmic-202701011730",
       "title": "杭潮艺中人 · 新年开放麦",
       "kind": "演出",
@@ -3638,7 +3716,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-retro-202701011900",
       "title": "上下杭 · 8090 复古花样年华巡游",
       "kind": "户外",
@@ -3702,7 +3780,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-retro-202701012000",
       "title": "上下杭 · 8090 复古花样年华巡游",
       "kind": "户外",
@@ -3753,7 +3831,7 @@
       "from_price": true,
       "source": "猫眼演出 · 豆瓣同城",
       "url": "https://www.douban.com/event/38139459/",
-      "checked": "2026-12-23",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 25.72403,
         "lon": 119.31996,
@@ -3804,7 +3882,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-guitar-202701021030",
       "title": "弦音牵两岸 · 坊巷迎新年吉他弹唱音乐会",
       "kind": "演出",
@@ -3834,7 +3912,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701021100",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -3905,7 +3983,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701021330",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -3944,7 +4022,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -3976,7 +4054,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701021500",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -4038,6 +4116,46 @@
     },
     {
       "end": "",
+      "district": "永泰县",
+      "price": null,
+      "closed": [],
+      "note": "10:00 起可游园，16:00 放映露天电影，18:00 为晚间活动签到时间。",
+      "warning": "景区成人票 38 元，优待票 20 元，套票 138 元。预告未列片名，也未说明观影是否另收费。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81766.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-01",
+      "id": "fz-chibi-cinema-20270102",
+      "title": "乐峰赤壁 · 元旦山野露天电影",
+      "place": "乐峰赤壁景区（葛岭镇赤壁村溪里 35-15）",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "露天电影",
+        "户外",
+        "亲子"
+      ],
+      "start": "2027-01-02T16:00",
+      "geo": {
+        "lat": 25.81074,
+        "lon": 119.06523,
+        "label": "永泰赤壁风景区一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/zh/N2871854249"
+      },
+      "reviews": [
+        {
+          "date": "2025-10-25",
+          "summary": "游客觉得景区面积大，可逛的地方多。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/yongtai2665/139042185.html"
+        }
+      ]
+    },
+    {
+      "end": "",
       "district": "台江区",
       "price": null,
       "closed": [],
@@ -4047,7 +4165,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-retro-202701021900",
       "title": "上下杭 · 8090 复古花样年华巡游",
       "kind": "户外",
@@ -4110,7 +4228,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-retro-202701022000",
       "title": "上下杭 · 8090 复古花样年华巡游",
       "kind": "户外",
@@ -4174,7 +4292,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701031100",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -4214,7 +4332,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701031330",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -4253,7 +4371,7 @@
       "extra": "",
       "deadline": false,
       "kind": "演出",
-      "checked": "2026-12-28",
+      "checked": "2027-01-01",
       "geo": {
         "lat": 26.05595,
         "lon": 119.3031,
@@ -4285,7 +4403,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "id": "fz-huanglou-202701031500",
       "title": "黄楼雅集 · 小黄楼沉浸式剧游与手作",
       "kind": "手作",
@@ -4325,7 +4443,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-mincuo-202701031830",
       "title": "闽厝叙商 · 实景小剧场",
       "kind": "演出",
@@ -4355,7 +4473,7 @@
       "deadline": false,
       "source": "福州名城（一线台江转载）",
       "url": "https://www.52hrtt.com/ny/n/w/info/G1797384010293",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "id": "fz-mincuo-202701031930",
       "title": "闽厝叙商 · 实景小剧场",
       "kind": "演出",
