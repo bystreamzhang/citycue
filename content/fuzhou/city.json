@@ -1,7 +1,7 @@
 {
   "id": "fuzhou",
   "name": "福州",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "hosts": [
     "action.fjlib.net",
     "cl.fjsen.com",
@@ -271,7 +271,7 @@
       ],
       "source": "闽清县人民政府",
       "url": "https://www.fzmq.gov.cn/xjwz/zwgk/gzdt/202611/t20261120_5395516.htm",
-      "checked": "2026-12-25",
+      "checked": "2027-01-02",
       "geo": {
         "lat": 26.40016,
         "lon": 118.77184,
@@ -846,7 +846,7 @@
         "建筑",
         "约会"
       ],
-      "checked": "2026-12-22",
+      "checked": "2027-01-02",
       "geo": {
         "lat": 26.04814,
         "lon": 119.31074,
@@ -945,6 +945,36 @@
         "source": "https://www.douban.com/event/38206226/",
         "credit": "猫眼演出 · 豆瓣同城"
       }
+    },
+    {
+      "end": "2027-02-24",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "以原创小狗形象「这狗」为主题的街区陈设展。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-02",
+      "geo": {
+        "lat": 26.050111,
+        "lon": 119.3085,
+        "label": "中洲岛解放大桥一带",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+      },
+      "id": "fz-zhongzhou-dog-20261225",
+      "title": "中洲岛 · 「这狗」主题美陈展",
+      "place": "中洲岛 A 区一楼",
+      "kind": "展览",
+      "tags": [
+        "展览",
+        "插画",
+        "拍照"
+      ],
+      "start": "2026-12-25"
     },
     {
       "end": "",
@@ -1214,7 +1244,7 @@
       ],
       "source": "福州城事 · 12 月文旅生活指南",
       "url": "https://www.52hrtt.com/fz/n/w/info/F1796116133973",
-      "checked": "2026-12-25",
+      "checked": "2027-01-02",
       "geo": {
         "lat": 25.8978,
         "lon": 119.37432,
@@ -2259,46 +2289,33 @@
     },
     {
       "end": "2027-01-03",
-      "district": "仓山区",
+      "district": "连江县",
       "price": null,
       "closed": [],
-      "note": "招募方向包括特色小吃、手作、茶咖和非遗体验。",
-      "warning": "日期来自市集招募公告。最终举办时间和摊位以主办方公告为准。",
-      "extra": "https://mp.weixin.qq.com/s/bCcSIFL4CdJyElT1Bayf9g",
+      "note": "1 月 2 日开放时间为 9:00 至 22:00，1 月 3 日为 9:00 至 17:30。",
+      "warning": "原定跨年夜和元旦的孔明灯放飞环节已取消。",
+      "extra": "",
       "deadline": false,
-      "id": "fz-island-2027",
-      "title": "中洲岛元旦市集",
-      "kind": "市集",
-      "start": "2026-12-31",
-      "place": "中洲岛 · 解放大桥附近",
-      "source": "中洲之星运营管理有限公司 · 福州本地宝转载",
-      "url": "https://fz.bendibao.com/xiuxian/20261126/81514.shtm",
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81765.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-02",
+      "id": "fz-guian-20261231",
+      "title": "贵安欢乐世界 · 元旦游园",
+      "place": "贵安欢乐世界（潘渡镇公园路 1 号）",
+      "kind": "休闲",
       "tags": [
-        "文创",
-        "美食",
-        "夜游",
+        "休闲",
         "亲子",
-        "元旦",
-        "非遗",
-        "手作"
+        "乐园"
       ],
-      "checked": "2026-12-23",
+      "start": "2026-12-31",
       "geo": {
-        "lat": 26.05109,
-        "lon": 119.30934,
-        "label": "中洲岛",
-        "source": "https://mapcarta.com/zh/W9211606",
-        "precision": "area"
-      },
-      "reviews": [
-        {
-          "summary": "有游客推荐夜间从解放大桥看岛上的建筑灯光和两岸夜景，适合拍照。",
-          "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html",
-          "date": "2026-12-01",
-          "period": "venue",
-          "platform": "携程"
-        }
-      ]
+        "lat": 26.24559,
+        "lon": 119.39643,
+        "label": "贵安欢乐世界",
+        "precision": "venue",
+        "source": "https://mapcarta.com/W519541379"
+      }
     },
     {
       "end": "2027-01-03",
@@ -3197,6 +3214,73 @@
       "district": "仓山区",
       "price": null,
       "closed": [],
+      "note": "每日 10:00 至 22:00。二楼星剧场晚间另有电影放映。",
+      "warning": "日期来自市集招募公告。最终举办时间和摊位以主办方公告为准。",
+      "extra": "https://mp.weixin.qq.com/s/bCcSIFL4CdJyElT1Bayf9g",
+      "deadline": false,
+      "id": "fz-island-2027",
+      "title": "中洲岛 · 好好生活烟火小集",
+      "kind": "市集",
+      "start": "2027-01-01",
+      "place": "中洲岛 A 区一楼",
+      "source": "福州本地宝",
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+      "tags": [
+        "文创",
+        "美食",
+        "夜游",
+        "亲子",
+        "元旦",
+        "非遗",
+        "手作"
+      ],
+      "checked": "2027-01-02"
+    },
+    {
+      "end": "2027-01-03",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "每日 10:00 至 21:30，有闽味小吃、文创手作和新年心愿墙。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81768.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-02",
+      "id": "fz-jiangxin-wish-20270101",
+      "title": "爱情岛 · 屿见心愿市集",
+      "place": "福州爱情岛桥下空间·熊抱江心",
+      "kind": "市集",
+      "tags": [
+        "市集",
+        "手作",
+        "美食",
+        "亲子"
+      ],
+      "start": "2027-01-01",
+      "geo": {
+        "lat": 26.0466,
+        "lon": 119.2982,
+        "label": "爱情岛一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/W1313185023"
+      },
+      "reviews": [
+        {
+          "date": "2020-11-20",
+          "summary": "游客沿江心公园走了一圈，推荐停下来拍摄闽江两岸的风景。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/144313572.html"
+        }
+      ]
+    },
+    {
+      "end": "2027-01-03",
+      "district": "仓山区",
+      "price": null,
+      "closed": [],
       "note": "每日 10:00–20:30 安排六场单人体验，由烘焙师指导制作柴窑面包。",
       "warning": "",
       "extra": "",
@@ -3952,7 +4036,7 @@
       "deadline": false,
       "url": "https://www.douban.com/event/37697026/",
       "source": "猫眼演出（豆瓣同城）",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "id": "fz-db-37697026",
       "title": "儿童魔术秀《奇迹先生与大脑袋》",
       "kind": "演出",
@@ -4257,6 +4341,44 @@
       ]
     },
     {
+      "end": "2027-01-02T22:00",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "一楼有烟火小集，观影在二楼。场次片名请查看运营方排期。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-02",
+      "geo": {
+        "lat": 26.050111,
+        "lon": 119.3085,
+        "label": "中洲岛解放大桥一带",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+      },
+      "id": "fz-zhongzhou-film-20270102",
+      "title": "中洲岛 · 江幕观影，岁序留影",
+      "place": "中洲岛 A 区二楼星剧场",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "夜游"
+      ],
+      "start": "2027-01-02T20:00",
+      "reviews": [
+        {
+          "date": "2026-12-01",
+          "summary": "游客推荐入夜后沿解放大桥散步，拍下岛上亮灯的建筑和两岸夜景。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html"
+        }
+      ]
+    },
+    {
       "end": "",
       "district": "",
       "price": null,
@@ -4265,7 +4387,7 @@
       "warning": "须在 1 月 3 日结束前完成指定平台发布和邮件报送两步。请查看原文的话题、版权与材料要求。",
       "extra": "",
       "deadline": true,
-      "checked": "2026-12-23",
+      "checked": "2027-01-02",
       "id": "fz-film-short-20270103",
       "kind": "比赛",
       "title": "福州「电影＋」短视频创作大赛 · 投稿截止",
@@ -4279,7 +4401,12 @@
         "线上"
       ],
       "source": "新闽清 · 华人头条",
-      "url": "https://www.52hrtt.com/fj/n/w/info/G1796611405116"
+      "url": "https://www.52hrtt.com/fj/n/w/info/G1796611405116",
+      "poster": {
+        "url": "https://picture01.52hrttpic.com/image/infoImage/202612/07/gb0d3d5a7e4934ef99fb33ab467d6737e.jpeg?1080x1920=",
+        "source": "https://www.52hrtt.com/fj/n/w/info/G1796611405116",
+        "credit": "福州市委宣传部主办 · 新闽清发布"
+      }
     },
     {
       "end": "",
@@ -4511,7 +4638,7 @@
         "音乐",
         "演出"
       ],
-      "checked": "2026-12-28",
+      "checked": "2027-01-02",
       "source": "猫眼演出（豆瓣同城）",
       "url": "https://www.douban.com/event/38228506/"
     },
@@ -4587,6 +4714,74 @@
       }
     },
     {
+      "end": "2027-01-03T22:00",
+      "district": "",
+      "price": null,
+      "closed": [],
+      "note": "一楼有烟火小集，观影在二楼。场次片名请查看运营方排期。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+      "source": "福州本地宝",
+      "checked": "2027-01-02",
+      "geo": {
+        "lat": 26.050111,
+        "lon": 119.3085,
+        "label": "中洲岛解放大桥一带",
+        "precision": "area",
+        "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+      },
+      "id": "fz-zhongzhou-film-20270103",
+      "title": "中洲岛 · 江幕观影，岁序留影",
+      "place": "中洲岛 A 区二楼星剧场",
+      "kind": "电影",
+      "tags": [
+        "电影",
+        "夜游"
+      ],
+      "start": "2027-01-03T20:00",
+      "reviews": [
+        {
+          "date": "2026-12-01",
+          "summary": "游客推荐入夜后沿解放大桥散步，拍下岛上亮灯的建筑和两岸夜景。",
+          "platform": "携程",
+          "period": "venue",
+          "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html"
+        }
+      ]
+    },
+    {
+      "end": "2027-01-06T17:00",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "从记忆和遗忘的不同价值谈庄子哲学。讲座视频约 101 分钟。",
+      "warning": "无需在线报名，可直接参加。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22261",
+      "source": "福建省图书馆",
+      "checked": "2027-01-02",
+      "id": "fz-fjlib-22261",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "阅读",
+      "tags": [
+        "阅读",
+        "讲座",
+        "哲学"
+      ],
+      "place": "福建省图书馆一楼多功能厅",
+      "title": "十五点放映室 · 相忘于江湖——庄子哲学漫谈",
+      "start": "2027-01-06T15:00"
+    },
+    {
       "end": "2027-01-08T21:00",
       "district": "台江区",
       "price": 180,
@@ -4597,7 +4792,7 @@
       "deadline": false,
       "url": "https://www.douban.com/event/37463545/",
       "source": "猫眼演出（豆瓣同城）",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "id": "fz-db-37463545",
       "title": "福立社喜剧 · 脱口秀专场《房间流浪者》",
       "kind": "演出",
@@ -4627,7 +4822,7 @@
       "deadline": false,
       "url": "https://www.douban.com/event/38182641/",
       "source": "猫眼演出（豆瓣同城）",
-      "checked": "2026-12-29",
+      "checked": "2027-01-02",
       "id": "fz-db-38182641",
       "title": "迷你心「迷心」冬季巡演 · 福州站",
       "kind": "演出",
@@ -4657,7 +4852,7 @@
       "deadline": false,
       "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22201",
       "source": "福建省图书馆",
-      "checked": "2026-12-31",
+      "checked": "2027-01-02",
       "id": "fz-fjlib-22201",
       "geo": {
         "lat": 26.09664,
@@ -4677,18 +4872,18 @@
       "start": "2027-01-09T09:30"
     },
     {
-      "end": "2027-01-09T16:30",
+      "end": "2027-01-09T11:30",
       "district": "鼓楼区",
       "price": null,
       "closed": [],
-      "note": "第 38 期，讲福州地方菜、风味小吃与饮食礼俗的来历和变化。",
-      "warning": "",
+      "note": "视频讲座，从家族、性别、生死与爱四个角度读冰心散文。",
+      "warning": "无需在线报名，可直接参加。",
       "extra": "",
       "deadline": false,
-      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22221",
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22283",
       "source": "福建省图书馆",
-      "checked": "2026-12-31",
-      "id": "fz-fjlib-22221",
+      "checked": "2027-01-02",
+      "id": "fz-fjlib-22283",
       "geo": {
         "lat": 26.09664,
         "lon": 119.30802,
@@ -4697,14 +4892,14 @@
         "source": "https://mapcarta.com/zh/W1588226915"
       },
       "kind": "阅读",
-      "place": "福建省图书馆一楼多功能厅",
-      "title": "福建文旅讲坛 · 吃在福州",
       "tags": [
         "阅读",
         "讲座",
-        "美食"
+        "文学"
       ],
-      "start": "2027-01-09T15:00"
+      "place": "福建省图书馆三楼报告厅",
+      "title": "名师讲座展播 · 冰心散文的生命境界",
+      "start": "2027-01-09T09:30"
     },
     {
       "end": "2027-01-09T20:40",
@@ -4883,6 +5078,97 @@
           "url": "https://you.ctrip.com/sight/fuzhou164/5638367.html"
         }
       ]
+    },
+    {
+      "end": "2027-01-13T17:00",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "从安陆岁月到翰林生涯，回看李白一生的转折。讲座视频约 81 分钟。",
+      "warning": "无需在线报名，可直接参加。",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22262",
+      "source": "福建省图书馆",
+      "checked": "2027-01-02",
+      "id": "fz-fjlib-22262",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "阅读",
+      "tags": [
+        "阅读",
+        "讲座",
+        "文学"
+      ],
+      "place": "福建省图书馆一楼多功能厅",
+      "title": "十五点放映室 · 诗仙李白的凡人生活",
+      "start": "2027-01-13T15:00"
+    },
+    {
+      "end": "2027-01-15T21:30",
+      "district": "台江区",
+      "price": 100,
+      "closed": [],
+      "note": "长汀街 39 号左海光年 PARK 一层 L1-39，靠近 3 号门。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://www.douban.com/event/38223727/",
+      "source": "豆瓣同城 · 猫眼演出",
+      "checked": "2027-01-02",
+      "id": "fz-db-38223727",
+      "title": "比蜜甜 · 6501 乐队巡演暨个人专辑发布福州站",
+      "kind": "演出",
+      "tags": [
+        "演出",
+        "音乐",
+        "乐队"
+      ],
+      "from_price": true,
+      "place": "通透现场 TOMTWO LIVEHOUSE",
+      "start": "2027-01-15T20:00",
+      "geo": {
+        "lat": 26.06389,
+        "lon": 119.28126,
+        "label": "祥坂站一带",
+        "precision": "area",
+        "source": "https://mapcarta.com/N7076285141"
+      }
+    },
+    {
+      "end": "2027-01-30T11:00",
+      "district": "鼓楼区",
+      "price": null,
+      "closed": [],
+      "note": "第 38 期，讲福州地方菜、风味小吃与饮食礼俗的来历和变化。",
+      "warning": "",
+      "extra": "",
+      "deadline": false,
+      "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22221",
+      "source": "福建省图书馆",
+      "checked": "2027-01-02",
+      "id": "fz-fjlib-22221",
+      "geo": {
+        "lat": 26.09664,
+        "lon": 119.30802,
+        "label": "福建省图书馆",
+        "precision": "venue",
+        "source": "https://mapcarta.com/zh/W1588226915"
+      },
+      "kind": "阅读",
+      "place": "福建省图书馆一楼多功能厅",
+      "title": "福建文旅讲坛 · 吃在福州",
+      "tags": [
+        "阅读",
+        "讲座",
+        "美食"
+      ],
+      "start": "2027-01-30T09:30"
     }
   ],
   "cancelled_films": {}
