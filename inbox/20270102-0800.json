@@ -1,0 +1,795 @@
+{
+  "base": "e24aed1d944c8ef3",
+  "started_at": "2027-01-02T08:01:13+08:00",
+  "cities": {
+    "wuhan": {
+      "new": [
+        {
+          "url": "https://www.library.hb.cn/hd/hdyg/ysyg/index_2.shtml",
+          "source": "湖北省图书馆",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "wh-hblib-20270115",
+          "title": "省图放映 · 《热血大陈岛》",
+          "kind": "电影",
+          "tags": [
+            "电影",
+            "历史"
+          ],
+          "start": "2027-01-15T14:30",
+          "place": "湖北省图书馆三楼东区音乐欣赏厅",
+          "district": "武昌区",
+          "note": "影片讲述上世纪五十年代一批青年登上大陈岛，开垦荒地、筑堤抗台的故事。",
+          "geo": {
+            "lat": 30.55866,
+            "lon": 114.32418,
+            "label": "湖北省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W341360115"
+          },
+          "poster": {
+            "url": "https://www.library.hb.cn/hd/hdyg/ysyg/202612/W020261221584379594852_ORIGIN.jpg",
+            "source": "https://www.library.hb.cn/hd/hdyg/ysyg/index_2.shtml",
+            "credit": "湖北省图书馆影视预告配图"
+          }
+        },
+        {
+          "url": "https://www.wuhan.gov.cn/zjwh/whly/202612/t20261225_2903153.shtml",
+          "source": "武汉市人民政府门户网站",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "wh-winter-sports-20261226",
+          "title": "武汉大众冰雪季 · 冰雪运动与体验",
+          "kind": "运动",
+          "tags": [
+            "运动",
+            "滑雪",
+            "亲子"
+          ],
+          "start": "2026-12-26",
+          "end": "2027-01-31",
+          "place": "武汉冰雪中心（主会场）",
+          "district": "汉阳区",
+          "note": "冰雪季期间安排滑冰、滑雪和冰球等赛事。青少年培训等项目的消费券信息可查「汉运动」小程序。",
+          "warning": "日期为整个冰雪季，非每日都有比赛。具体场次和票价请向场馆确认。",
+          "geo": {
+            "lat": 30.52155,
+            "lon": 114.20012,
+            "label": "四新中路站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/N13797871300"
+          },
+          "reviews": [
+            {
+              "date": "2026-10-21",
+              "summary": "体验者喜欢室内真雪滑道和馆内温度，认为设施维护得好，适合一家人来玩。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/148464408.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "id": "wh-nice-milk-20261231",
+          "title": "Nice 奶香节",
+          "place": "中商世界里·销品茂",
+          "tags": [
+            "市集",
+            "美食",
+            "烘焙"
+          ],
+          "note": "每日 11:00 至 21:00，集结 70 多款甜品、烘焙、乳饮、奶酪与冰淇淋等。",
+          "geo": {
+            "lat": 30.59053,
+            "lon": 114.33738,
+            "label": "销品茂",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W419693648"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "id": "wh-wusheng-fest-20261231",
+          "title": "半吊子生活节",
+          "place": "凯德广场·武胜路",
+          "tags": [
+            "市集",
+            "美食",
+            "休闲"
+          ],
+          "note": "逛特色摊位、尝武汉小吃，也有互动游戏。",
+          "geo": {
+            "lat": 30.57124,
+            "lon": 114.26227,
+            "label": "凯德广场武胜路",
+            "precision": "venue",
+            "source": "https://mapcarta.com/N9610809221"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "id": "wh-xianan-craft-20261231",
+          "title": "咸来赴新 · 饰来运转手作市集",
+          "place": "咸安坊外滩广场",
+          "district": "江岸区",
+          "tags": [
+            "市集",
+            "手作",
+            "陶艺",
+            "首饰"
+          ],
+          "note": "每天 11:00 至 21:00，80 多位摊主带来金工、首饰、陶艺和皮具。",
+          "geo": {
+            "lat": 30.58876,
+            "lon": 114.29449,
+            "label": "巴公房子周边街区",
+            "precision": "area",
+            "source": "https://mapcarta.com/W767972191"
+          },
+          "reviews": [
+            {
+              "date": "2026-12-07",
+              "summary": "游客觉得街区不大，适合散步拍照，可顺路逛黎黄陂路和巴公房子。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/2036739.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-02",
+          "id": "wh-yanqingli-cozy-20261231",
+          "title": "延庆里 · Cozy Market 冬日市集",
+          "place": "延庆里",
+          "district": "江岸区",
+          "tags": [
+            "市集",
+            "手作",
+            "阅读",
+            "烘焙"
+          ],
+          "note": "每天 11:30 至 18:30，设二手书区、立体书展和拼布折纸贺卡手作，还有独立设计与烘焙摊位。",
+          "geo": {
+            "lat": 30.59915,
+            "lon": 114.2995,
+            "label": "三阳路中山大道一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W1323390734"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-02",
+          "id": "wh-ifc-journal-20261231",
+          "title": "山海手帐集市 · 武汉站",
+          "place": "越秀 IFC 国金天地 Mall",
+          "district": "江汉区",
+          "tags": [
+            "市集",
+            "手作",
+            "手帐",
+            "文创"
+          ],
+          "note": "每日 11:00 至 20:00，山海手帐集市首次来武汉，集结 130 多位摊主。",
+          "geo": {
+            "lat": 30.58762,
+            "lon": 114.27209,
+            "label": "越秀国际金融汇一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W1321762131"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261218/202331.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "kind": "市集",
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "id": "wh-mulan-bbq-20261231",
+          "title": "木兰草原 · 草原赶烤市集",
+          "place": "木兰草原景区",
+          "district": "黄陂区",
+          "tags": [
+            "市集",
+            "美食",
+            "户外"
+          ],
+          "note": "草原烤肉、热饮与黄陂本地小吃同场。市集持续至 1 月 3 日。",
+          "warning": "市集位于景区内，入园票务请另行确认。",
+          "reviews": [
+            {
+              "date": "2026-08-03",
+              "summary": "带家人出游的游客觉得观光小火车能节省脚力，沿途可下车拍照，但单人票价偏高。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/50956.html"
+            }
+          ]
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": 0,
+          "id": "wh-qingchuan-live-20270102",
+          "title": "晴川天地 · 造物有声音乐嘉年华",
+          "place": "晴川天地节庆广场",
+          "district": "汉阳区",
+          "kind": "演出",
+          "tags": [
+            "音乐",
+            "演出",
+            "免费",
+            "市集"
+          ],
+          "start": "2027-01-02T16:00",
+          "end": "2027-01-02T21:20",
+          "note": "怪兽阿佧、彤之印象、阿依木乐队与曼丁圣殿乐队登台。17:00 至 18:30 为节目间隔。",
+          "geo": {
+            "lat": 30.55924,
+            "lon": 114.26307,
+            "label": "汉阳造东月湖一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W967195310"
+          }
+        },
+        {
+          "url": "https://wh.bendibao.com/jieri/20261230/202431.shtm",
+          "source": "武汉本地宝",
+          "checked": "2027-01-02",
+          "price": 0,
+          "id": "wh-qingchuan-live-20270103",
+          "title": "晴川天地 · 造物有声音乐嘉年华",
+          "place": "晴川天地节庆广场",
+          "district": "汉阳区",
+          "kind": "演出",
+          "tags": [
+            "音乐",
+            "演出",
+            "免费",
+            "市集"
+          ],
+          "start": "2027-01-03T18:30",
+          "end": "2027-01-03T21:30",
+          "note": "爵士蜜蜂、NeverSayGoodbye、踹飞莱依次演出。",
+          "geo": {
+            "lat": 30.55924,
+            "lon": 114.26307,
+            "label": "汉阳造东月湖一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W967195310"
+          }
+        },
+        {
+          "url": "https://huodong.com/event/detail/mzdbgn",
+          "source": "活动网 · 秀动",
+          "checked": "2027-01-02",
+          "price": 77,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-09",
+          "tags": [
+            "演出",
+            "摇滚",
+            "乐队"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-zuiyu-20270109",
+          "title": "醉雨 · 北方之珠第二集冬季南游",
+          "place": "回授 TheFeedback（雄楚大道 908 号）",
+          "note": "五人乐队带来尚未发行的新歌。预售票 77 元，现场票 99 元，双人票 128 元。"
+        },
+        {
+          "url": "https://huodong.com/event/detail/aoyoiw",
+          "source": "活动网 · 秀动",
+          "checked": "2027-01-02",
+          "price": 80,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-09",
+          "tags": [
+            "演出",
+            "音乐"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-shanhefu-20270109",
+          "title": "《山河赋》原创作品巡演音乐会",
+          "place": "武汉琴台音乐厅室内乐厅",
+          "district": "汉阳区",
+          "note": "约 90 分钟，以钢琴独奏、四手联弹和弦乐重奏演绎国风作品。须凭纸质票入场。",
+          "geo": {
+            "lat": 30.56297,
+            "lon": 114.25686,
+            "label": "武汉琴台音乐厅",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W238806974"
+          }
+        },
+        {
+          "url": "https://huodong.com/event/detail/gfjott",
+          "source": "活动网 · 大麦",
+          "checked": "2027-01-02",
+          "price": 380,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-09",
+          "tags": [
+            "演出",
+            "音乐"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-blooming-20270109",
+          "title": "周柏豪 · 绽放之章武汉站",
+          "place": "光谷国际网球中心中央球场",
+          "note": "粉丝见面演唱会，舞台设延伸台和双侧平台。",
+          "geo": {
+            "lat": 30.47558,
+            "lon": 114.45618,
+            "label": "光谷国际网球中心",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W770239781"
+          }
+        },
+        {
+          "url": "https://huodong.com/event/detail/mmatqu",
+          "source": "活动网 · 大麦",
+          "checked": "2027-01-02",
+          "price": 80,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-14",
+          "tags": [
+            "演出",
+            "话剧"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-zbq-20270114",
+          "title": "话剧《枝叶关情·郑板桥》",
+          "place": "武汉琴台大剧院",
+          "district": "汉阳区",
+          "note": "以水墨舞美和木偶呈现郑板桥的故事。约 120 分钟，无中场休息，需换纸质票入场。",
+          "geo": {
+            "lat": 30.56343,
+            "lon": 114.25412,
+            "label": "武汉琴台大剧院",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W238806973"
+          }
+        },
+        {
+          "url": "https://huodong.com/event/detail/mmatqu",
+          "source": "活动网 · 大麦",
+          "checked": "2027-01-02",
+          "price": 80,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-15",
+          "tags": [
+            "演出",
+            "话剧"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-zbq-20270115",
+          "title": "话剧《枝叶关情·郑板桥》",
+          "place": "武汉琴台大剧院",
+          "district": "汉阳区",
+          "note": "以水墨舞美和木偶呈现郑板桥的故事。约 120 分钟，无中场休息，需换纸质票入场。",
+          "geo": {
+            "lat": 30.56343,
+            "lon": 114.25412,
+            "label": "武汉琴台大剧院",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W238806973"
+          }
+        },
+        {
+          "url": "https://huodong.com/event/detail/zbwlol",
+          "source": "活动网 · 大麦",
+          "checked": "2027-01-02",
+          "price": 138,
+          "from_price": true,
+          "kind": "演出",
+          "start": "2027-01-15",
+          "tags": [
+            "演出",
+            "音乐"
+          ],
+          "warning": "开演时间请以票面为准。",
+          "id": "wh-kyra-20270115",
+          "title": "黄之仪 Kyra Zilver · 冷都女二巡武汉站",
+          "place": "武汉 VOX LIVEHOUSE（光谷步行街意大利风情街 5 号楼负一楼）",
+          "note": "VIP 票 19:00 入场，普通票 19:30 入场。演出约 120 分钟。",
+          "geo": {
+            "lat": 30.5044,
+            "lon": 114.40163,
+            "label": "光谷意大利风情街一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/zh/W1337299583"
+          }
+        }
+      ],
+      "edit": {
+        "wh-show-317722": {
+          "checked": "2027-01-02"
+        },
+        "walk-hanyang": {
+          "checked": "2027-01-02"
+        },
+        "art-hubei-blue": {
+          "checked": "2027-01-02"
+        },
+        "walk-simeitang-railway": {
+          "checked": "2027-01-02",
+          "reviews": [
+            {
+              "date": "2024-12-01",
+              "summary": "游客喜欢园内的老火车和秋冬树色，觉得停车不方便，建议乘公交前往。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/wuhan145/2026395.html"
+            }
+          ]
+        },
+        "wh-united-jiang-2026": {
+          "checked": "2027-01-02"
+        },
+        "wh-cgf18-20270101": {
+          "checked": "2027-01-02"
+        },
+        "wh-ganlu-market-2027": {
+          "checked": "2027-01-02"
+        },
+        "wh-intime-journal-20261231": {
+          "checked": "2027-01-02"
+        }
+      }
+    },
+    "fuzhou": {
+      "new": [
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22261",
+          "source": "福建省图书馆",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "fz-fjlib-22261",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "阅读",
+          "tags": [
+            "阅读",
+            "讲座",
+            "哲学"
+          ],
+          "place": "福建省图书馆一楼多功能厅",
+          "warning": "无需在线报名，可直接参加。",
+          "title": "十五点放映室 · 相忘于江湖——庄子哲学漫谈",
+          "start": "2027-01-06T15:00",
+          "end": "2027-01-06T17:00",
+          "note": "从记忆和遗忘的不同价值谈庄子哲学。讲座视频约 101 分钟。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22283",
+          "source": "福建省图书馆",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "fz-fjlib-22283",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "阅读",
+          "tags": [
+            "阅读",
+            "讲座",
+            "文学"
+          ],
+          "place": "福建省图书馆三楼报告厅",
+          "warning": "无需在线报名，可直接参加。",
+          "title": "名师讲座展播 · 冰心散文的生命境界",
+          "start": "2027-01-09T09:30",
+          "end": "2027-01-09T11:30",
+          "note": "视频讲座，从家族、性别、生死与爱四个角度读冰心散文。"
+        },
+        {
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22262",
+          "source": "福建省图书馆",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "fz-fjlib-22262",
+          "district": "鼓楼区",
+          "geo": {
+            "lat": 26.09664,
+            "lon": 119.30802,
+            "label": "福建省图书馆",
+            "precision": "venue",
+            "source": "https://mapcarta.com/zh/W1588226915"
+          },
+          "kind": "阅读",
+          "tags": [
+            "阅读",
+            "讲座",
+            "文学"
+          ],
+          "place": "福建省图书馆一楼多功能厅",
+          "warning": "无需在线报名，可直接参加。",
+          "title": "十五点放映室 · 诗仙李白的凡人生活",
+          "start": "2027-01-13T15:00",
+          "end": "2027-01-13T17:00",
+          "note": "从安陆岁月到翰林生涯，回看李白一生的转折。讲座视频约 81 分钟。"
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+          "source": "福州本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "geo": {
+            "lat": 26.050111,
+            "lon": 119.3085,
+            "label": "中洲岛解放大桥一带",
+            "precision": "area",
+            "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+          },
+          "id": "fz-zhongzhou-film-20270102",
+          "title": "中洲岛 · 江幕观影，岁序留影",
+          "place": "中洲岛 A 区二楼星剧场",
+          "kind": "电影",
+          "tags": [
+            "电影",
+            "夜游"
+          ],
+          "start": "2027-01-02T20:00",
+          "end": "2027-01-02T22:00",
+          "note": "一楼有烟火小集，观影在二楼。场次片名请查看运营方排期。",
+          "reviews": [
+            {
+              "date": "2026-12-01",
+              "summary": "游客推荐入夜后沿解放大桥散步，拍下岛上亮灯的建筑和两岸夜景。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html"
+            }
+          ]
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+          "source": "福州本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "geo": {
+            "lat": 26.050111,
+            "lon": 119.3085,
+            "label": "中洲岛解放大桥一带",
+            "precision": "area",
+            "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+          },
+          "id": "fz-zhongzhou-film-20270103",
+          "title": "中洲岛 · 江幕观影，岁序留影",
+          "place": "中洲岛 A 区二楼星剧场",
+          "kind": "电影",
+          "tags": [
+            "电影",
+            "夜游"
+          ],
+          "start": "2027-01-03T20:00",
+          "end": "2027-01-03T22:00",
+          "note": "一楼有烟火小集，观影在二楼。场次片名请查看运营方排期。",
+          "reviews": [
+            {
+              "date": "2026-12-01",
+              "summary": "游客推荐入夜后沿解放大桥散步，拍下岛上亮灯的建筑和两岸夜景。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/1714401.html"
+            }
+          ]
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm",
+          "source": "福州本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "geo": {
+            "lat": 26.050111,
+            "lon": 119.3085,
+            "label": "中洲岛解放大桥一带",
+            "precision": "area",
+            "source": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A4%A7%E6%A1%A5_%28%E7%A6%8F%E5%B7%9E%29"
+          },
+          "id": "fz-zhongzhou-dog-20261225",
+          "title": "中洲岛 · 「这狗」主题美陈展",
+          "place": "中洲岛 A 区一楼",
+          "kind": "展览",
+          "tags": [
+            "展览",
+            "插画",
+            "拍照"
+          ],
+          "start": "2026-12-25",
+          "end": "2027-02-24",
+          "note": "以原创小狗形象「这狗」为主题的街区陈设展。"
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81768.shtm",
+          "source": "福州本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "fz-jiangxin-wish-20270101",
+          "title": "爱情岛 · 屿见心愿市集",
+          "place": "福州爱情岛桥下空间·熊抱江心",
+          "kind": "市集",
+          "tags": [
+            "市集",
+            "手作",
+            "美食",
+            "亲子"
+          ],
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "note": "每日 10:00 至 21:30，有闽味小吃、文创手作和新年心愿墙。",
+          "geo": {
+            "lat": 26.0466,
+            "lon": 119.2982,
+            "label": "爱情岛一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/W1313185023"
+          },
+          "reviews": [
+            {
+              "date": "2020-11-20",
+              "summary": "游客沿江心公园走了一圈，推荐停下来拍摄闽江两岸的风景。",
+              "platform": "携程",
+              "period": "venue",
+              "url": "https://you.ctrip.com/sight/fuzhou164/144313572.html"
+            }
+          ]
+        },
+        {
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81765.shtm",
+          "source": "福州本地宝",
+          "checked": "2027-01-02",
+          "price": null,
+          "id": "fz-guian-20261231",
+          "title": "贵安欢乐世界 · 元旦游园",
+          "district": "连江县",
+          "place": "贵安欢乐世界（潘渡镇公园路 1 号）",
+          "kind": "休闲",
+          "tags": [
+            "休闲",
+            "亲子",
+            "乐园"
+          ],
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "note": "1 月 2 日开放时间为 9:00 至 22:00，1 月 3 日为 9:00 至 17:30。",
+          "warning": "原定跨年夜和元旦的孔明灯放飞环节已取消。",
+          "geo": {
+            "lat": 26.24559,
+            "lon": 119.39643,
+            "label": "贵安欢乐世界",
+            "precision": "venue",
+            "source": "https://mapcarta.com/W519541379"
+          }
+        },
+        {
+          "url": "https://www.douban.com/event/38223727/",
+          "source": "豆瓣同城 · 猫眼演出",
+          "checked": "2027-01-02",
+          "price": 100,
+          "id": "fz-db-38223727",
+          "title": "比蜜甜 · 6501 乐队巡演暨个人专辑发布福州站",
+          "kind": "演出",
+          "tags": [
+            "演出",
+            "音乐",
+            "乐队"
+          ],
+          "from_price": true,
+          "place": "通透现场 TOMTWO LIVEHOUSE",
+          "district": "台江区",
+          "start": "2027-01-15T20:00",
+          "end": "2027-01-15T21:30",
+          "note": "长汀街 39 号左海光年 PARK 一层 L1-39，靠近 3 号门。",
+          "geo": {
+            "lat": 26.06389,
+            "lon": 119.28126,
+            "label": "祥坂站一带",
+            "precision": "area",
+            "source": "https://mapcarta.com/N7076285141"
+          }
+        }
+      ],
+      "edit": {
+        "fz-film-short-20270103": {
+          "checked": "2027-01-02",
+          "poster": {
+            "url": "https://picture01.52hrttpic.com/image/infoImage/202612/07/gb0d3d5a7e4934ef99fb33ab467d6737e.jpeg?1080x1920=",
+            "source": "https://www.52hrtt.com/fj/n/w/info/G1796611405116",
+            "credit": "福州市委宣传部主办 · 新闽清发布"
+          }
+        },
+        "fz-walk-yan": {
+          "checked": "2027-01-02"
+        },
+        "fz-island-2027": {
+          "checked": "2027-01-02",
+          "title": "中洲岛 · 好好生活烟火小集",
+          "place": "中洲岛 A 区一楼",
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "note": "每日 10:00 至 22:00。二楼星剧场晚间另有电影放映。",
+          "source": "福州本地宝",
+          "url": "https://fz.bendibao.com/xiuxian/20261231/81767.shtm"
+        },
+        "fz-qingkou-sport-20261226": {
+          "checked": "2027-01-02"
+        },
+        "fz-fjlib-22221": {
+          "checked": "2027-01-02",
+          "start": "2027-01-30T09:30",
+          "end": "2027-01-30T11:00",
+          "url": "https://action.fjlib.net/action/web/integral.do?actionCmd=viewSP&id=22221"
+        },
+        "fz-fjlib-22201": {
+          "checked": "2027-01-02"
+        },
+        "fz-db-37697026": {
+          "checked": "2027-01-02"
+        },
+        "fz-db-38228506": {
+          "checked": "2027-01-02"
+        },
+        "fz-db-37463545": {
+          "checked": "2027-01-02"
+        },
+        "fz-db-38182641": {
+          "checked": "2027-01-02"
+        },
+        "fz-julin-orange-20261114": {
+          "checked": "2027-01-02"
+        }
+      }
+    }
+  }
+}
